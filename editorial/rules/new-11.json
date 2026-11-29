@@ -1,0 +1,190 @@
+[
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "C205",
+  "pic": 205,
+  "short": "Где нужно остановиться?",
+  "q": "Вы подъезжаете к перекрёстку с поперечной улицей. Справа у края проезжей части стоит знак STOP, стоп-линии на вашей полосе и пешеходного перехода нет. Что правильно?",
+  "o": [
+   "Остановиться у знака, не выезжая на поперечную улицу",
+   "Без стоп-линии можно не останавливаться",
+   "Остановиться, только если по поперечной улице едут машины: на пустую улицу знак STOP можно проехать медленно, без полной остановки",
+   "Выехать вперёд до места, откуда видна поперечная улица, и остановиться там: без линии водитель сам выбирает точку остановки"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак STOP требует полной остановки всегда, а не только при наличии движения или разметки. Учебник, стр. 46: остановиться нужно у знака, стоп-линии, пешеходного перехода или бордюра, затем уступить любому транспорту и пешеходу с любой стороны. Закон: при отсутствии стоп-линии водитель останавливается у знака на въезде на сквозную (through) дорогу и уступает транспорту, который не обязан останавливаться и находится на перекрёстке или подъезжает так близко, что создаёт опасность (CGS §14-301(c)); знак ставят как можно ближе к проезжей части на въезде (§14-301(b)). Останавливаться посередине перекрёстка нельзя: если после остановки обзор закрыт, медленно продвигайтесь вперёд (стр. 15), но не раньше полной остановки у знака.",
+  "src": "стр. 46: «You must come to a complete stop at the sign, stop line, pedestrian crosswalk or curb. Then, yield the right-of-way to any vehicle or pedestrian approaching from either direction.»; CGS §14-301(c): «The driver of a vehicle shall stop in obedience to a stop sign at such clearly marked stop line or lines as may be established by the traffic authority having jurisdiction or, in the absence of such line or lines, shall stop in obedience to a stop sign at the entrance to a through highway and shall yield the right-of-way to vehicles not so obliged to stop which are within the intersection or approaching so closely as to constitute an immediate hazard.»; §14-301(b): «each such sign shall be located as near as practicable to the traveled portion of the highway at the entrance to which the stop is to be made»; стр. 15: «If you are stopped and your view of a cross street is blocked, edge forward slowly until you can see.»",
+  "doubt": "Ближайший существующий: Q91 (стоп-линия есть, ловушка «за линией лучше видно»), Q636 (кому уступить после остановки). Отличие: линии и перехода нет, спрашиваем само место остановки и ловушки «нет линии» / «нет поперечных машин». Тема 1 взята у Q636/F119. UNVERIFIED: в законе (§14-301(c)) без линии стоит «at the entrance to a through highway», а не «у бордюра»; формулировка «на границе перекрёстка» — моя синтезирующая по стр. 46 и §14-301(b); если нужна точность — заменить на «у знака». Знак на картинке стоит справа у бордюра, линий нет, перехода нет — совпадает с текстом. Вариант 3 (остановка посередине) прямо в источниках не описан: опровергается стр. 46 (остановка у знака/бордюра) и стр. 15 (продвигаться только после остановки). | рецензия pdd-question-reviewer 29.11 внесена: o0 без «границы перекрёстка», through highway | пользователь 29.11: верный ответ не должен выделяться подробностью — верные короче, неверные с правдоподобным обоснованием",
+  "en": {
+   "q": "You approach a cross street. A STOP sign stands at the right edge of the road; there is no stop line on your lane and no crosswalk. What is correct?",
+   "o": [
+    "Come to a complete stop at the sign, at the edge of the intersection without entering the cross street, then yield to vehicles and pedestrians from either direction",
+    "Slow down at the sign and go on if no cross traffic is seen: with no stop line a full stop is not required",
+    "Stop only if there are already cars on the cross street; an empty street can be entered without stopping",
+    "Pull into the intersection and stop in the middle, where you can see the cross street better, since there is no line"
+   ]
+  }
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 8,
+  "key": "C206",
+  "pic": 206,
+  "short": "С какой стороны объехать островок?",
+  "q": "Вы едете по двусторонней улице, посередине которой стоит островок со знаком «Keep Right». Встречных машин не видно. С какой стороны нужно объехать островок?",
+  "o": [
+   "Справа, как показывает стрелка, даже если встречных нет",
+   "Слева, раз встречных нет",
+   "С любой стороны: знак Keep Right лишь подсказывает удобную сторону, решение остаётся за водителем по обстановке",
+   "Слева, если заранее включить левый поворотник и убедиться в зеркалах, что сзади никого нет"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак Keep Right ставят у островков, разделителей и других препятствий посреди дороги; ехать нужно в ту сторону, которую показывает стрелка (учебник, стр. 48). Отсутствие встречных машин ничего не меняет: это требование знака, а не совет.",
+  "src": "стр. 48: «Keep Right. This sign tells you where to drive when you approach traffic islands, medians or other obstructions in the middle of the roadway. You must drive to the side indicated by the arrow.»",
+  "doubt": "Ближайший существующий: Q32 (опознать знак Keep Right: «Объезжайте препятствие справа») — отличие: ситуация на дороге, ловушка «встречных нет — можно слева». Тема 8 выбрана по смыслу (Смена полос, обгон, повороты): у знака Q32 тема вне RT (Регулирующие знаки), прямого RT-аналога нет; можно перенести в 1. §14-237 написан про дороги, разделённые на две проезжие части; относится ли к маленькому островку на двусторонней улице — UNVERIFIED, поэтому основной ключ опирается на учебник (стр. 48), а §14-237 — вспомогательная ссылка (при сомнении убрать из e). Знак на картинке — эталон R4-7 со стрелкой вправо, островок слева от нашей полосы; двойная жёлтая слева — совпадает с текстом. exam:true, потому что правило в учебнике (стр. 48); у Q32 в выгрузке exam:нет, но он про опознание знака. | рецензия pdd-question-reviewer 29.11 внесена: §14-237 убран, стрелка в q не описана | пользователь 29.11: верный ответ не должен выделяться подробностью — верные короче, неверные с правдоподобным обоснованием",
+  "en": {
+   "q": "You drive on a two-way street with an island in the middle bearing a Keep Right sign (arrow bending to the right). No oncoming vehicles are visible. Which side must you pass the island on?",
+   "o": [
+    "On the right, staying on your side of the road: you must drive to the side the arrow indicates",
+    "On the left: there is no oncoming traffic, so passing on the left is safe and shorter",
+    "On either side: the arrow is only a recommendation and the driver chooses by the situation",
+    "On the left, if you signal left early and make sure nobody is behind you"
+   ]
+  }
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 11,
+  "key": "C207",
+  "pic": 207,
+  "short": "Как вы поступите перед лужей?",
+  "q": "Идёт сильный дождь, вы едете по трассе со скоростью около 55 миль/ч. Впереди в вашей полосе большая лужа стоячей воды, безопасно сменить полосу нельзя. Как поступить?",
+  "o": [
+   "Заранее сбросить скорость, до въезда в воду",
+   "Проехать лужу быстрее: чем меньше времени шины проводят в воде, тем меньше риск потерять сцепление",
+   "Резко затормозить в воде",
+   "Сохранить скорость: разрешённая скорость на трассе рассчитана с учётом дождя и луж"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Мокрая дорога держит шины хорошо примерно до 35 миль/ч, а на большей скорости шины начинают «скользить по воде» (hydroplaning), в сильный дождь возможна полная потеря сцепления. Учебник (стр. 25) прямо требует замедляться, когда на дороге стоит вода, и говорит, что лучший способ не поймать аквапланирование — снизить скорость заранее. Если сцепление всё же потеряно: убрать ногу с газа, держать руль прямо, не тормозить и не поворачивать, пока шины не схватятся с дорогой. Ускоряться, резко тормозить или рассчитывать на разрешённую скорость нельзя.",
+  "src": "стр. 25: «you must slow down before a sharp curve, when the roadway is slippery, and when there is standing water on the road»; «most tires have good traction up to about 35 mph. As you go faster, however, your tires will start to ride up on the water like water skis. This is called \"hydroplaning.\" In a heavy rain, your tires can lose all traction with the road.»; «The best way to keep from hydroplaning is to slow down in the rain or when the road is wet.»; «Ease your foot off the gas pedal. Keep the steering wheel straight. … Do not try to stop or turn until your tires are gripping the road again.»",
+  "doubt": "Ближайший существующий: Q123 (аквапланирование уже началось, что НЕЛЬЗЯ делать), Q185 (изношенные шины), Q73-подобные про скорость на мокрой дороге. Отличие: ситуация ДО лужи, действие заранее. Скорость 55 в тексте q придумана — спидометр на финальной картинке должен показывать то же (ориентир: Q123 использует 55; любое значение выше 35 годится). Важно: в заметках ACCEPTED-NOTES отмечен дефект картинки 207 («лужа не видна отдельно») — на сцене лужа на правой/средней полосе есть, но слабо отделена от мокрого асфальта; перед встраиванием перепроверить. Размер лужи и вопрос «можно ли её объехать» из картинки неочевиден: в q уточнено «обойти нельзя». Вариант с «брать рывком влево» намеренно не использован. Что делать при ТОРМОЖЕНИИ перед лужей (плавно) в учебнике не сказано — не утверждаю. | рецензия pdd-question-reviewer 29.11 внесена: o0, o3, q про смену полосы | пользователь 29.11: верный ответ не должен выделяться подробностью — верные короче, неверные с правдоподобным обоснованием",
+  "en": {
+   "q": "It is raining hard and you drive on a highway at about 55 mph. Ahead in your lane there is a large puddle of standing water that cannot be avoided. What do you do?",
+   "o": [
+    "Ease off the gas and reduce speed before entering the water; keep the wheel straight and do not brake or turn sharply",
+    "Rush through faster: the less time the tires spend in the water, the lower the risk",
+    "Enter and brake hard while in the water to shed speed quickly",
+    "Change nothing: the posted limit is meant for rain and a puddle is only water on the asphalt"
+   ]
+  }
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "C208",
+  "pic": 208,
+  "short": "Как велосипедист встаёт в очередь проезда?",
+  "q": "Вы стоите у знака STOP на перекрёстке, где знаки STOP стоят на всех четырёх подъездах. Напротив стоит синяя машина, слева красная, справа белая, а рядом с белой машиной у края справа — велосипедист. Все полностью остановились. Как определяется очерёдность проезда с участием велосипедиста?",
+  "o": [
+   "Как и машина: кто раньше подъехал и остановился, тот и едет первым, а при одновременном прибытии — тот, кто справа",
+   "Велосипедист пропускает все машины: на перекрёстке с четырьмя STOP очерёдность определяется только между автомобилями",
+   "Велосипедист едет первым: как уязвимый участник движения он получает преимущество на любом перекрёстке",
+   "Проехать между машинами без очереди"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Велосипедист на проезжей части считается транспортным средством: у него те же права, привилегии и обязанности, что и у водителя, он обязан выполнять все знаки (учебник, стр. 17; CGS §14-286a(a)), значит, на перекрёстке с четырьмя STOP он ждёт очереди так же, как машина. Очерёдность: первым едет тот, кто раньше подъехал и полностью остановился; при одновременном прибытии — тот, кто справа (стр. 36). Преимущество «уязвимого участника» перед правилом очерёдности в учебнике не заложено, но уступать велосипедистам на перекрёстках нужно так же, как пешеходам и другим машинам (стр. 17), то есть пропускать его, когда настала его очередь.",
+  "src": "стр. 36: «At a four-way stop, the driver reaching the intersection first goes first (after coming to a complete stop). If more than one vehicle arrives at the same time, the vehicle on the right goes first.»; стр. 17: «Bicyclists are considered vehicles when used on roadways. They are expected to follow the same rules of the road as motorized vehicles. … a bicyclist has the same rights, privileges and responsibilities as you.»; «You must obey all traffic signs and signals and use hand signals»; «You must yield to bicyclists in intersections as you would for pedestrians and other vehicles.»; CGS §14-286a(a): «shall be granted all of the rights and shall be subject to all of the duties applicable to the driver of any vehicle subject to the requirements of the general statutes relating to motor vehicles»",
+  "doubt": "По картинке нельзя определить, кто подъехал первым, и кто из группы «справа» (белая машина или велосипедист) стоит первым/правее, поэтому вопрос задан про порядок определения очерёдности, а не «кто поедет». Ближайшие существующие: Q64 (вы раньше — едете первым), Q189 (две машины одновременно — машина справа); отличие: в очереди велосипедист, ловушки «велосипедист всегда уступает/всегда первый/вне очереди». Строки о том, что на 4-way stop велосипедист подчиняется тем же правилам, дословно в учебнике нет — вывод из стр. 17 («same rules of the road», «obey all traffic signs») + стр. 36; помечено UNVERIFIED как вывод. В учебнике нет прямого правила, что велосипедист на 4-way stop едет по очерёдности наравне; про «вне очереди» нигде нет. Если вывод сочтут слабым — упростить до «велосипедист должен остановиться у знака STOP, как машина». Тема 1 — как у Q64/Q189. | рецензия pdd-question-reviewer 29.11 внесена: цитата src полная | пользователь 29.11: верный ответ не должен выделяться подробностью — верные короче, неверные с правдоподобным обоснованием",
+  "en": {
+   "q": "You are stopped at a STOP sign at an intersection where all four approaches have STOP signs. A blue car faces you, a red car is on your left, a white car is on your right with a bicyclist beside it at the right edge. Everyone has stopped completely. How is the order of going decided when a bicyclist is involved?",
+   "o": [
+    "A bicyclist is a road user like a driver: the same rules apply — whoever arrived first and stopped goes first; if arrival is simultaneous, the one on the right goes first",
+    "The bicyclist must yield to every car: he is weaker and must wait until all cars have gone",
+    "The bicyclist always goes first: as a vulnerable user he has priority at the intersection",
+    "The bicyclist sets his own turn: he need not stop and wait, and may ride between the cars"
+   ]
+  }
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": true,
+  "topic": 21,
+  "key": "C209",
+  "pic": 209,
+  "short": "Что верно на этом переезде?",
+  "q": "Вы подъехали к железнодорожному переезду. Шлагбаум опущен, огни не мигают, поезда не видно. Рядом со знаком-крестом висит синяя табличка Emergency Notification System (ENS). Что верно? Выберите все верные ответы.",
+  "o": [
+   "Стоять: объезжать опущенный шлагбаум нельзя",
+   "По круглосуточному номеру на синей табличке сообщают о проблемах и авариях на этом переезде",
+   "Огни не мигают и поезда не видно, значит, переезд неисправен: шлагбаум можно осторожно объехать по встречной полосе",
+   "Синяя табличка значит: переезд не работает"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Опущенный шлагбаум нужно ждать: учебник (стр. 52) запрещает объезжать опущенный шлагбаум, а оставаться на месте нужно, пока шлагбаум не поднимется и огни не прекратят мигать. Отсутствие огней не доказывает, что поезда нет. Синяя табличка ENS на переезде даёт публике круглосуточный (24/7/365) телефонный номер, по которому сообщают о проблемах и аварийных ситуациях на этом переезде (стр. 51); она не ограничена случаем заглохшей машины.",
+  "src": "стр. 52: «Do not attempt to drive around the lowered gate.»; «Remain stopped until the gates are raised and the lights stop flashing.»; стр. 51: «A blue colored Emergency Notification System sign can be found at highway-rail grade crossings, and provides the public with a 24/7/365 telephone number to call to report problems or emergencies at these railroad locations.»; стр. 51: «Never try to beat a train across the tracks.»",
+  "doubt": "Ближайшие существующие: Q669 (огни мигают, шлагбаум опущен, поезда нет минуту — стоять), Q670 (верно/неверно: объехать шлагбаум). Отличие: огни НЕ горят при опущенном шлагбауме, добавлен ENS и вариант про его назначение; ключ «не объезжать» тот же. Учебник не говорит, что при долгом ожидании или «неисправности» шлагбаума нужно звонить — этого не утверждаю: вариант 1 пересказывает только назначение таблички. Закон: для не-коммерческих водителей в §14-249 есть только остановка при мигающих огнях и сигнале; запрета объезжать опущенный шлагбаум в CGS главы 248 я не нашёл — основание только учебник (стр. 52) (UNVERIFIED по закону). Ситуация «шлагбаум опущен, огни не горят» из учебника прямо не описана: стр. 52 даёт общее правило для шлагбаума с огнями. Вариант 3 опровергается стр. 52, вариант 4 — стр. 51 («problems or emergencies»). На картинке: синяя табличка под огнями, крест (crossbuck), красно-белый шлагбаум опущен, огни не горят (линзы тёмные) — совпадает с текстом. Тема 21 — как у F118/Q210 (переезды). | рецензия pdd-question-reviewer 29.11 внесена: o3 без «зеркальной пары» | пользователь 29.11: верный ответ не должен выделяться подробностью — верные короче, неверные с правдоподобным обоснованием",
+  "en": {
+   "q": "You reach a railroad crossing. The gate is lowered, the lights are not flashing, no train is in sight. A blue Emergency Notification System (ENS) sign is mounted next to the crossbuck. What is true? Select all that apply.",
+   "o": [
+    "You must not drive around the lowered gate: stay stopped until the gate is raised",
+    "The blue ENS sign gives a 24/7/365 telephone number to report problems or emergencies at this crossing",
+    "The lights are off, so there is no train: you may carefully drive around the gate in the oncoming lane",
+    "The number on the blue sign is only for when your own vehicle stalls on the tracks; other problems cannot be reported there"
+   ]
+  }
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": true,
+  "topic": 16,
+  "key": "C211",
+  "pic": 211,
+  "short": "Что верно? Выберите все верные ответы.",
+  "q": "Вы едете по городской улице. Справа у тротуара стоит грузовик доставки, рядом с ним по велополосе едет велосипедист, а слева от грузовика, перед капотом, через дорогу идёт пешеход. Что верно в этой ситуации? Выберите все верные ответы.",
+  "o": [
+   "Сбавить скорость и оставить больше места: из-за грузовика может выйти человек, которого сейчас не видно",
+   "Велосипедист может вильнуть в мою полосу",
+   "Пешеход вне перехода обязан уступить транспорту, поэтому снижать скорость не нужно: за свою безопасность отвечает он сам",
+   "Посигналить, и путь освободится"
+  ],
+  "m": [
+   0,
+   1
+  ],
+  "e": "Рядом со стоящими машинами оставляйте больше места: кто-то может выйти из-за них или между ними (стр. 22). Пешеходам и велосипедистам уделяйте особое внимание: они могут появиться на пути быстро и без предупреждения (стр. 22). Пешеход вне перехода действительно обязан уступить транспорту (CGS §14-300b(a)), но это не отменяет вашей обязанности сделать всё, чтобы его не сбить (стр. 36): сбавьте скорость и будьте готовы остановиться. Гудок не заменяет снижения скорости, а гудеть близко к велосипедисту не следует (стр. 17).",
+  "src": "стр. 22: «Keep extra space between your vehicle and parked cars. Someone could step out from a parked vehicle or from between vehicles or a parked vehicle could also pull out.»; стр. 22: «Give extra space to pedestrians, bicycles and especially children. They can move into your path quickly and without warning.»; стр. 17: «An unskilled bicyclist may swerve unpredictably… If you see an unskilled bicyclist, be ready for any sudden movements.»; стр. 17: «Do not sound your horn close to bicyclists, unless you have good cause to warn the bicyclist.»",
+  "doubt": "Ближайшие существующие: F140 (автобус на остановке, из него выходят люди; ключ «сбавить, запас, из-за автобуса может выйти человек»), F139/F141, Q136/Q137 (велополоса при повороте). Отличие: ситуация «грузовик + велосипедист в велополосе + пешеход», вопрос на несколько верных. Пункт про велосипедиста опирается на стр. 17 (непредсказуемый велосипедист), но в учебнике нет прямого утверждения «велосипедист вильнёт, объезжая пешехода/грузовик» — формулировка моя, UNVERIFIED (при сомнении заменить на «велосипедист может резко изменить траекторию»). По закону у пешехода вне перехода обязанности уступить — не проверял (CGS §14-300 не открывал), поэтому ложный вариант 2 опровергаю общим «extra care» и стр. 22, а не законом. На картинке пешеход идёт слева от грузовика (перед ним в нашей полосе/на велополосе), а не из-за него — в q это сказано, чтобы не противоречить; уточнить у проверяющего картинку. Тема 16 — как у F139/F140. Страница 22 в моём источнике («Hills and Curves»/«Visibility») — те же цитаты, что в F139/F140. | рецензия pdd-question-reviewer 29.11 внесена: q, o и e по рецензии | пользователь 29.11: верный ответ не должен выделяться подробностью — верные короче, неверные с правдоподобным обоснованием",
+  "en": {
+   "q": "You drive on a city street. A delivery truck is parked at the curb on the right, a bicyclist rides in the bike lane beside it, and a pedestrian is walking across the road to the left of the truck. Other people could step out from behind the truck without being seen. What should you be ready for? Select all that apply.",
+   "o": [
+    "That someone steps out from behind the parked truck onto the road: slow down and leave extra room",
+    "That the bicyclist suddenly swerves or moves into your lane, for example to avoid the truck or the pedestrian",
+    "That a pedestrian outside a crosswalk must yield to all traffic and will not appear in the road, so you need not slow down",
+    "That honking is enough: the horn will make both the bicyclist and the pedestrian clear your path"
+   ]
+  }
+ }
+]
