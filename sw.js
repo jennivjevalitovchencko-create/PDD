@@ -7,7 +7,8 @@ const pre=()=>caches.open(C).then(c=>Promise.all(P.map(u=>c.match(u).then(m=>m||
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.add(new Request('./',{cache:'no-cache'}))).then(pre))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('pdd-')&&x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='pre')e.waitUntil(pre())});
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;if(new URL(e.request.url).origin!==location.origin)return; // other sites (the notes service on eva-server): straight to the network, never cached
+
 // Pictures have a version in the URL (?v=...), so a cached copy is always the right one: cache first.
 if(/\/img\/dv\//.test(new URL(e.request.url).pathname)){e.respondWith(caches.match(e.request).then(m=>m||fetch(e.request).then(r=>{if(r.ok){const c=r.clone();caches.open(C).then(x=>x.put(e.request,c))}return r})));return}
 e.respondWith(fetch(e.request).then(r=>{if(r.ok){const c=r.clone();caches.open(C).then(x=>x.put(e.request,c))}return r}).catch(()=>caches.match(e.request).then(m=>m||caches.match('./'))))});

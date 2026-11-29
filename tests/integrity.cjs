@@ -9,7 +9,7 @@ function load(saved={}){
  const storage={...saved};
  const c={console,Math,Date,JSON,Set,Map,Array,Number,String,Boolean,Promise,window:{scrollTo:()=>{}},navigator:{},document:{documentElement:{dataset:{}},getElementById:()=>el(),querySelector:()=>el(),querySelectorAll:()=>[]},localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=v},removeItem:k=>{delete storage[k]}}};
  vm.createContext(c);
- vm.runInContext(script.replace(/go\('home'\);\s*$/,'')+';globalThis.audit={Q,RT,ALL,EXQ,SIGNQ,MQ,W,R,QV,DV,DVI,CD,SG3,GT,FT,SP,SYN,APP_VER,VER,openTopics:()=>go("sign"),PCQ,PCX,pcv,pcm,hm2,TP,app,quiz,ans,start,tmode,tids,DUP,getS:()=>S};',c,{timeout:10000});
+ vm.runInContext(script.replace(/go\('home'\);\s*$/,'')+';globalThis.audit={EDK,Q,RT,ALL,EXQ,SIGNQ,MQ,W,R,QV,DV,DVI,CD,SG3,GT,FT,SP,SYN,APP_VER,VER,openTopics:()=>go("sign"),PCQ,PCX,pcv,pcm,hm2,TP,app,quiz,ans,start,tmode,tids,DUP,getS:()=>S};',c,{timeout:10000});
  return {a:c.audit,storage};
 }
 const {a}=load();
@@ -275,6 +275,13 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
    assert((d.type==='single')===(d.exam!==false),'new-13: single = exam, multi = practice only '+d.key);});
   const LL=N13.filter(d=>d.type==='single').map(d=>{const L=d.o.map(x=>x.length),c=L[d.m[0]],w=L.filter((_,i)=>i!==d.m[0]);return c>Math.max(...w)?1:c<Math.min(...w)?-1:0});
   assert(LL.filter(x=>x===1).length<=LL.length/3&&LL.filter(x=>x===-1).length<=LL.length/2,'new-13: correct option not mostly the longest or the shortest');}
+  // Editor notes (✍️, 29.11g): only with the key saved on Eva's phone (?ed=<key>); the key itself is never in the code; the service on eva-server is never cached by sw.js
+ {const nb=html.match(/\/\*PDD-NOTES-BEGIN[\s\S]*?\/\*PDD-NOTES-END\*\//);assert(nb,'Notes block');
+  assert(nb[0].includes("EDU='https://eva-3002.2-28-138-151.sslip.io/api/notes'")&&!/X-Key':'[A-Za-z0-9]{16,}/.test(html)&&!/edk['"],\s*['"][A-Za-z0-9]{16,}/.test(html),'Notes: service address, no key in the code');
+  assert(html.includes('${EDK?`<button class="opt" id="edbt"')&&html.includes("${EDK?`<button class='opt' onclick='edl()'>"),'Notes: ✍️ button and the list only in editor mode');
+  assert(/edx\(t\.text\)/.test(nb[0])&&/edx\(b\.text\)/.test(nb[0]),'Notes: texts are escaped');
+  assert.equal(a.EDK,null,'No editor mode without the key');
+  assert(fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8').includes("if(new URL(e.request.url).origin!==location.origin)return;"),'sw.js: other sites not cached');}
  const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8'),m=sw.match(/const C='([^']*)',P=(\[[^\]]*\]);\/\*PRE\*\//);
  assert(m,'sw.js precache marker');const P=JSON.parse(m[2]);
  assert.deepEqual(P,Object.keys(a.DV).map(id=>DVP[id]),'sw.js precaches every driver-view picture');
