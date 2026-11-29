@@ -1,0 +1,493 @@
+[
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 8,
+  "key": "D238",
+  "pic": 238,
+  "short": "Вам нужно прямо. Как вы поступите?",
+  "q": "Вы едете в левой полосе, но вам нужно проехать перекрёсток прямо. До перекрёстка около 50 м. На асфальте вашей полосы стрелка «только налево», в правой полосе стрелка «прямо». Линия между полосами пока прерывистая, но перед стоп-линией станет сплошной. Правая полоса свободна. Как вы поступите?",
+  "o": [
+   "Сейчас, с сигналом и взглядом через плечо, перестроиться вправо, пока линия прерывистая",
+   "Проехать прямо из левой полосы: на перекрёстке нет встречных машин, и никому это не помешает",
+   "Перестроиться вправо у самой стоп-линии: оттуда лучше видно, свободна ли правая полоса",
+   "Остаться в левой полосе и ждать у линии, пока справа вас пропустят в свою полосу"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Стрелка «только налево» запрещает ехать из этой полосы прямо, поэтому перестроиться нужно заранее, пока линия прерывистая: белая прерывистая линия разрешает менять полосу, если это безопасно, а сплошная просит оставаться в своей полосе (учебник, стр. 43). Стрелки на асфальте дополняют знаки, которые указывают, куда можно ехать из полосы (стр. 48). Закон: зелёный сигнал разрешает ехать прямо, если знак или разметка этого не запрещают (CGS §14-299(b)(1)), а полосы с разметкой водитель обязан соблюдать (§14-236). Перед манёвром проверьте зеркала и слепую зону (стр. 23). Стоять у стоп-линии и ждать, пока впустят вправо, — значит задерживать поток и потом перестраиваться через сплошную.",
+  "src": "стр. 43: «Dashed White Lines are between lanes of traffic moving in the same direction that indicate you may cross to change lanes if it is safe to do so.»; «Solid White Lines are between lanes of traffic that indicate you should stay in your lane unless a special situation requires you to change lanes.»; CGS §14-299(b)(1): «Vehicular traffic facing a green signal may proceed straight through or turn right or left unless a sign or marking at such place prohibits either such turn or straight through movement»; CGS §14-236: «drivers of vehicles shall obey the directions of each such sign, signal or marking»; стр. 23: «You must turn your head and look to see vehicles in your blind spot.»; стр. 48: «Movement Prohibition. These signs indicate movements that are prohibited from a lane or approach… Sometimes arrows are painted on the road as a supplement to the sign.»; стр. 48: «Lane Use Control. This sign indicates permitted movement from a lane.»",
+  "doubt": "Ближайший существующий: Q718 (та же ситуация, но линия уже СПЛОШНАЯ и красный сигнал: там верно «повернуть налево»; Q65 — левый поворот на зелёный). Отличие 238: линия прерывистая, до перекрёстка 50 м, верно «перестроиться заранее». Чтобы вопросы не выглядели противоречащими, в 238 в q явно сказано про прерывистую линию; если пользователь решит, что пара путает, 238 можно выбросить. UNVERIFIED: учебник не описывает асфальтовую стрелку «only left» отдельно (есть знак Lane Use Control, стр. 48, и «lane markings control turning», стр. 23); опора — закон CGS §14-299(b)(1) и §14-236 (тексты прочитаны в cgs-ch248/249). Вариант 4 («слишком осторожный») верен по безопасности, но не отвечает на «нужно прямо». Вариант 2 — частая «логичная» ошибка. signal «-»: поворотник ещё не включён.",
+  "en": {
+   "q": "You drive in the left lane but need to go straight through the intersection about 50 m ahead. Your lane has a left-only arrow, the right lane has a straight arrow. The line between the lanes is still dashed but turns solid before the stop line. The right lane is free. What do you do?",
+   "o": [
+    "Signal, check and move into the right lane now, while the line is still dashed",
+    "Go straight from the left lane: no oncoming traffic, so nobody is bothered",
+    "Move right at the stop line, from where you can see better whether the right lane is free",
+    "Stay in the left lane and wait at the line until someone lets you into the right lane"
+   ]
+  },
+  "speed": 25,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D239",
+  "pic": 239,
+  "short": "Как вы поступите?",
+  "q": "Вы едете по улице и хотите повернуть направо. На углу узкой улицы справа стоит красный квадратный знак с белой горизонтальной полосой (DO NOT ENTER), на самой улице припаркованные машины стоят носом к вам. Встречных нет. Как вы поступите?",
+  "o": [
+   "Не поворачивать и ехать дальше: на эту улицу въезд закрыт, нужен другой путь",
+   "Повернуть: на улице нет движущихся машин, и вы никому не помешаете",
+   "Повернуть и сразу прижаться к правому краю, чтобы освободить место для возможных встречных",
+   "Повернуть и сразу развернуться: знак запрещает ехать по улице, а не заезжать в неё"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак DO NOT ENTER (квадрат с белой горизонтальной полосой в красном круге) означает, что въезжать нельзя: он стоит там, куда вы не должны ехать, например на одностороннем движении (учебник, стр. 47). Машины, припаркованные носом к вам, подсказывают, что движение на этой улице идёт навстречу. Пустая улица знак не отменяет: объедьте квартал и найдите другой въезд. Развернуться «сразу после въезда» нельзя: въезд уже нарушение.",
+  "src": "стр. 47: «Do Not Enter Sign. A square sign with a white horizontal line inside a red ball means you cannot enter. You will see this sign at road way openings that you should not enter, such as exit ramps where you would be going in the wrong direction, crossovers on divided roadways, and at numerous locations on one-way streets.»; стр. 47: «All red signs are regulatory signs and must be obeyed. They include STOP, YIELD, DO NOT ENTER or WRONG WAY.»",
+  "doubt": "Ближайшие существующие: знаковые Q-вопросы «Какой знак означает DO NOT ENTER» (напр. в группе Q55–Q59/Q227–Q229 — узнавание знака); ситуации с этим знаком в банке нет. Правило прямое (стр. 47), закон не искался (UNVERIFIED: нет CGS-цитаты, достаточно учебника). Знак на картинке будет заменён эталоном R5-1 (ACCEPTED-NOTES). Вариант 3 («повернуть и прижаться») — одно «благородное» добавление, не меняющее нарушения; вариант 4 — «слишком осторожный». speed 15 и signal «R» — раз текст говорит «хотите повернуть направо» (на картинке до манёвра мы замедляемся).",
+  "en": {
+   "q": "You are driving and want to turn right. At the corner of a narrow street on the right is a red square sign with a white horizontal bar (DO NOT ENTER); parked cars on that street face you. No oncoming traffic. What do you do?",
+   "o": [
+    "Do not turn; keep driving: entry is closed and you need another route",
+    "Turn in: there are no moving vehicles on that street and you will not bother anyone",
+    "Turn in and keep close to the right edge to leave room for any oncoming vehicles",
+    "Turn in and turn around at once: the sign bans driving along the street, not entering it"
+   ]
+  },
+  "speed": 15,
+  "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 5,
+  "key": "D240",
+  "pic": 240,
+  "short": "Вам нужно налево. Как вы поступите?",
+  "q": "Вы стоите в левой полосе у стоп-линии, вам горит зелёный круглый сигнал, а вам нужно налево. На мачте светофора рядом с сигналом — белый квадратный знак с чёрной стрелкой налево, перечёркнутой красным кругом (No Left Turn). Встречных нет. Как вы поступите?",
+  "o": [
+   "Не поворачивать налево, ехать прямо и найти другой путь к нужной улице",
+   "Повернуть налево: зелёный сигнал важнее знака, а встречных нет",
+   "Повернуть налево после проверки, что встречных и пешеходов нет",
+   "Повернуть налево с левым сигналом и медленно: знак только предупреждает"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак с перечёркнутой стрелкой запрещает именно этот манёвр: такие знаки (no left turn, no right turn, no U-turn) надо выполнять (учебник, стр. 47–48). Зелёный сигнал разрешает повернуть налево лишь «если знак или разметка этого не запрещают» (CGS §14-299(b)(1)). Поэтому при зелёном едут прямо, а нужную улицу объезжают по другому маршруту. Отсутствие встречных машин ничего не меняет.",
+  "src": "стр. 47: «Some regulatory signs have a red circle with a red slash over a symbol. These signs prohibit certain actions, i.e., «no left turn,» «no right turn,» «no U-turn,» etc.»; стр. 48: «Movement Prohibition. These signs indicate movements that are prohibited from a lane or approach.»; CGS §14-299(b)(1): «Vehicular traffic facing a green signal may proceed straight through or turn right or left unless a sign or marking at such place prohibits either such turn or straight through movement»",
+  "doubt": "Ближайший существующий: Q65 (левый поворот на зелёный без стрелки — уступить встречным); знаков No Left Turn в ситуациях нет. UNVERIFIED: в учебнике нет отдельной подписи к знаку No Left Turn (только общая фраза про красный круг с косой чертой, стр. 47). Закон §14-299(b)(1) прочитан в cgs-ch249. Вариант 3 похож на верный отличием «после проверки» (один неверный, отличающийся двумя словами); вариант 4 — ложное «знак лишь предупреждает». На картинке знак заменяется эталоном R3-2. Мы стоим у стоп-линии: speed 0, signal «-» (поворотник не включён: мы ещё не решили).",
+  "en": {
+   "q": "You are stopped in the left lane at the stop line facing a green ball, and you need to turn left. On the signal mast next to the light is a white square sign with a black left arrow crossed out by a red circle (No Left Turn). No oncoming traffic. What do you do?",
+   "o": [
+    "Do not turn left; go straight and find another way to the street you need",
+    "Turn left: the green light outranks the sign, and there is no oncoming traffic",
+    "Turn left after checking there are no oncoming vehicles or pedestrians",
+    "Turn left slowly with your left signal on: the sign is only a warning"
+   ]
+  },
+  "speed": 0,
+  "signal": "L"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D241",
+  "pic": 241,
+  "short": "Как вы поступите?",
+  "q": "Вы выезжаете по короткому въезду на главную дорогу (по одной полосе в каждую сторону). У конца въезда — знак YIELD, на асфальте ряд белых треугольников. Слева по главной дороге приближается легковая машина, она уже близко — около 30 м; до места слияния около 15 м. Как вы поступите?",
+  "o": [
+   "Сбавить скорость, уступить главной дороге, а если машина близко — остановиться",
+   "Сбавить скорость и ехать дальше: YIELD — не STOP, останавливаться не нужно",
+   "Остановиться у знака и стоять, пока на главной не будет ни одной машины в обе стороны",
+   "Выехать на главную сразу, не сбавляя скорость: машина ещё не рядом"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак YIELD (перевёрнутый треугольник) значит: сбавьте скорость и уступите дорогу тем, кто едет по главной, а если нужно, остановитесь (учебник, стр. 46–47). Остановка не обязательна «всегда», но становится обязательной, когда машина на главной близко и вы не можете выехать, не создав ей помеху. Тот, кто выезжает на главную дорогу, уступает всем, кто уже по ней едет (учебник говорит так о выезде с придомовой территории, стр. 37; здесь — по аналогии).",
+  "src": "стр. 46: «Triangle: Yield. Slow down to a speed reasonable for the conditions and yield the right-of-way. Stop if necessary.»; стр. 47: «A yield sign is a downward pointing triangle. It is red and white with red letters. It means you must slow down and yield the right-of-way to traffic in the intersection you are crossing or roadway you are entering.»; стр. 37: «Drivers entering a road from a driveway, alley or roadside must yield to vehicles already on the main road.»",
+  "doubt": "Ближайшие существующие: знаковые Q78, Q223, Q232 (узнать знак YIELD); ситуации с YIELD нет. Фраза «entering a road from a driveway…» — стр. 37 (печатная нумерация). UNVERIFIED: картинка: машина слева «в ближней полосе» (ACCEPTED-NOTES), мы выезжаем направо — поэтому signal «R». Вариант 3 — «слишком осторожный» (остановка в любом случае), вариант 2 — частая ошибка «YIELD не требует остановки».",
+  "en": {
+   "q": "You are leaving a short entry road onto a main road (one lane each way). At the end of the entry road is a YIELD sign and a row of white triangles on the pavement. A car is approaching on the main road from the left and is already close, about 30 m away; the merge point is about 15 m ahead. What do you do?",
+   "o": [
+    "Slow down, yield to the main road and stop if the car is close",
+    "Slow down and keep going: YIELD is not STOP, so you need not stop",
+    "Stop at the sign and stay until the main road is empty in both directions",
+    "Pull onto the main road at once without slowing: the car is not near yet"
+   ]
+  },
+  "speed": 15,
+  "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 6,
+  "key": "D242",
+  "pic": 242,
+  "short": "Вам налево, в магазин. Как вы поступите?",
+  "q": "Вы едете по пригородной дороге (по одной полосе в каждую сторону), за вами в вашей полосе идёт колонна машин. Посередине — общая полоса для левых поворотов (жёлтые сплошная и пунктирная линии по краям, белые стрелки налево в обе стороны). Вы хотите повернуть налево на парковку магазина, до въезда около 60 м. Навстречу в 100 м по своей полосе едет одна машина. Как вы поступите?",
+  "o": [
+   "С левым сигналом заехать в центральную полосу и уже в ней уступить встречным",
+   "Остановиться в своей полосе с левым сигналом и пропустить встречную машину",
+   "Заехать в центральную полосу и ехать по ней как по обычной, обгоняя медленные машины",
+   "Сначала заехать в центральную полосу, а левый сигнал включить уже на самом повороте"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Центральная полоса зарезервирована для левых поворотов (учебник, стр. 44): ждать просвета нужно в ней, не задерживая поток. Сигнал подают заранее, не менее чем за последние 100 футов (CGS §14-242(a),(b)); уступить встречным нужно по §14-242(e). Ехать по центральной полосе как по обычной, чтобы обгонять, нельзя: она только для поворота.",
+  "src": "стр. 44: «Shared Center Lane. These center lanes are reserved for making left turns (or U-turns when they are permitted), but can be used by vehicles traveling in both directions. ... Be sure you can enter the lane and that it is safe before you do so.»; CGS §14-242(b): «A signal of intention to turn right or left shall be given continuously during not less than the last one hundred feet traveled by the vehicle before turning.»; §14-242(e): «The driver of a vehicle intending to turn to the left within an intersection or into an alley, private road or driveway shall yield the right-of-way to any vehicle approaching from the opposite direction which is within the intersection or ... so close ... as to constitute an immediate hazard.»",
+  "doubt": "Ближайший существующий: Q593 (что верно о shared center lane: стрелки, реверс). Отличие: ситуация «как свернуть». UNVERIFIED: в учебнике CT нет ограничения «въезжать не раньше чем за N футов до поворота» (есть в других штатах), поэтому его в вариантах нет; «сигнал заранее» — вывод из CGS §14-242(b), «уступить встречным» — из §14-242(e) (оба текста прочитаны). Вариант 2 — частая «логичная» ошибка; вариант 4 — минимальная пара (порядок «полоса — сигнал»). exam: true (стр. 44). speed 25, signal «-».",
+  "en": {
+   "q": "You drive on a suburban road (one lane each way) with a line of cars behind you in your lane. In the middle is a shared left-turn lane (solid and dashed yellow lines on its edges, white left arrows both ways). You want to turn left into a store parking lot about 60 m ahead. One car is coming toward you in its lane, 100 m away. What do you do?",
+   "o": [
+    "With your left signal on, move into the center lane and yield to oncoming traffic there",
+    "Stop in your lane with your left signal on and let the oncoming car pass",
+    "Move into the center lane and drive along it like a normal lane, passing slow cars",
+    "Move into the center lane first and turn on the left signal only at the turn itself"
+   ]
+  },
+  "speed": 25,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D245",
+  "pic": 245,
+  "short": "Вам нужен третий выезд. Как вы поступите?",
+  "q": "Вы в правой полосе на подъезде к двухполосному кольцу, до линии въезда около 40 м. Справа знак: левая полоса — налево и прямо, правая — прямо и направо, такие же стрелки на асфальте, между полосами сплошная белая линия. Вам нужен третий выезд (налево). Как вы поступите?",
+  "o": [
+   "Ехать из правой полосы только прямо или направо, а нужную улицу объехать",
+   "Перестроиться в левую полосу через сплошную линию, пока машин на подходе нет",
+   "Въехать в кольцо из правой полосы и повернуть налево на третьем выезде",
+   "Остановиться и ждать, пока слева освободится просвет для перестроения"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Полосу на подъезде к кольцу выбирают по знакам и разметке заранее (учебник, стр. 37). Здесь правая полоса — только прямо и направо, а сплошная линия между полосами просит оставаться в своей полосе (стр. 43): перестраиваться поздно. Поэтому из правой полосы едут прямо или направо, а к нужной улице добираются другим путём. Въезжая, уступите тем, кто уже на кольце (CGS §14-239(b)); полосы с разметкой водитель обязан соблюдать (§14-236(2)). Остановка перед сплошной ради перестроения задерживает поток и всё равно ведёт к пересечению сплошной.",
+  "src": "стр. 37: «When approaching a roundabout, slow down. You must yield to traffic already in the roundabout and to any pedestrians in the crosswalk. If there is more than one lane as you approach the roundabout, follow the posted signs and lane-use controls to choose the proper lane for your intended movement. Enter the roundabout when there is a sufficient gap in traffic, use your right turn signal when you are about to reach your intended exit point...»; CGS §14-239(b): «A vehicle passing around a rotary or roundabout shall have the right of way over entering vehicles»",
+  "doubt": "Переписан по рецензии (HIGH: на картинке между полосами сплошная, мы в правой — старый ключ «заранее занять левую» противоречил картинке). Левый сигнал на въезде учебник не запрещает (стр. 37 «use your turn signals to indicate where you want to go») — фраза про правый сигнал убрана. Близко Q718 (та же логика у перекрёстка); Q66, Q22, Q751 — про уступку на кольце.",
+  "en": {
+   "q": "You are in the right lane approaching a two-lane roundabout, about 40 m from the entry line. A sign on the right shows: left lane — left and straight, right lane — straight and right; the same arrows are on the pavement, and a solid white line separates the lanes. You need the third exit (left). What do you do?",
+   "o": [
+    "From the right lane go only straight or right, and reach your street another way",
+    "Cross the solid line into the left lane while no cars are approaching",
+    "Enter from the right lane and turn left at the third exit",
+    "Stop and wait for a gap on the left so you can change lanes"
+   ]
+  },
+  "speed": 15,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 15,
+  "key": "D247",
+  "pic": 247,
+  "short": "Как вы поступите?",
+  "q": "Вы едете по загородной дороге (по одной полосе в каждую сторону), впереди начало рабочей зоны: конусы по осевой. У правого края вашей полосы в 30 м стоит рабочий в жёлтом жилете и каске и держит табличку SLOW (оранжевый ромб). Дальше на обочине — рабочие и техника. Встречная полоса свободна. Как вы поступите?",
+  "o": [
+   "Ехать медленно и быть готовым остановиться: рабочие и техника есть и дальше по зоне",
+   "Остановиться перед рабочим и ждать, пока он не махнёт рукой, что можно ехать",
+   "Сбавить скорость возле рабочего, а за ним вернуться к обычной: на вашей полосе всё свободно",
+   "Не сбавлять скорость, а лишь сместиться в полосе подальше от рабочего"
+  ],
+  "m": [
+   0
+  ],
+  "e": "В рабочей зоне сбавьте скорость, будьте внимательны (там могут быть рабочие) и выполняйте указания регулировщика (flagger) и знаков (учебник, стр. 15, 51). Табличка SLOW означает «ехать медленно», а не «остановитесь». Скорость нельзя повышать, пока вы не проехали всю зону: рабочие и техника есть и дальше. Сместиться в полосе подальше от рабочих полезно (стр. 16), но скорость при этом всё равно снижают.",
+  "src": "стр. 15: «Slow down, obey posted speed limits and be alert to conditions around you. Workers could be present.»; «Follow the instructions on the work zone warning signs and those given by flaggers.»; стр. 51: «Flag Person. This sign warns that there is a flag person ahead. Always follow his or her directions. Flaggers normally wear orange or yellow vests, yellow-green shirts or jackets. They use STOP/SLOW paddles and red flags to direct traffic through the work zone»",
+  "doubt": "Ближайшие существующие: Q69 (регулировщик показал STOP — стоять), Q154/Q155/Q256/Q538 (рабочая зона). Отличие: табличка SLOW. UNVERIFIED: учебник не расшифровывает цвет/значение «SLOW» отдельно (только «STOP/SLOW paddles»), поэтому ответ строится на общих правилах стр. 15 и 51. Вариант 2 — «слишком осторожный»; вариант 3 — частичная ошибка (снизить скорость только рядом). Картинка: табличка мала на 375 px (ACCEPTED-NOTES), но видна. speed 35, signal «-».",
+  "en": {
+   "q": "You drive on a rural two-lane road at the start of a work zone: cones on the centre line. A worker in a yellow vest and hard hat holds a SLOW sign (orange diamond) 30 m ahead at the right edge of your lane. More workers and equipment further along the shoulder. The oncoming lane is free. What do you do?",
+   "o": [
+    "Drive slowly, ready to stop: there are workers and equipment further along the zone",
+    "Stop in front of the worker and wait until he waves you on",
+    "Slow down near the worker and resume normal speed after him: your lane is clear",
+    "Keep your speed and just move over in your lane away from the worker"
+   ]
+  },
+  "speed": 35,
+  "signal": "-"
+ },
+ {
+  "action": "hold",
+  "type": "single",
+  "exam": true,
+  "topic": 15,
+  "key": "D248",
+  "pic": 248,
+  "short": "Как вы поступите?",
+  "q": "Вы едете по правой полосе трассы (две полосы в вашу сторону) со скоростью 55 миль/ч. Впереди в правой полосе стоит грузовик дорожной службы с жёлтым табло-стрелкой влево, перед ним конусы идут наискосок влево. Левая полоса свободна. Как вы поступите?",
+  "o": [
+   "Заранее включить левый сигнал и перестроиться влево, когда это безопасно",
+   "Перестроиться влево без сигнала: стрелка на грузовике и так предупреждает остальных",
+   "Остаться в правой полосе и снизить скорость: табло просит лишь ехать осторожнее",
+   "Ехать в своей полосе до самых конусов и перестроиться там: так быстрее"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак и табло предупреждают, что число полос уменьшается: будьте готовы перестроиться (учебник, стр. 49). Перед рабочей зоной перестраиваются как можно раньше, при первом признаке зоны (стр. 16) — с сигналом (CGS §14-242(a),(b)), проверив зеркала и слепую зону (стр. 23). Табло на грузовике не заменяет ваш сигнал поворота и не просто просит ехать осторожнее: ваша полоса впереди закрыта.",
+  "src": "стр. 49: «Reduction in Lanes. This sign is used on multi-lane highways to warn you of a reduction in the number of traffic lanes in the direction you are traveling. Be prepared to change lanes or to allow other vehicles to merge into your lane.»; стр. 15: «Be aware that traffic patterns in work zones can change daily including lane shifts or alternating lane closures.»; стр. 23: «Look over your shoulder in the direction you plan to move.»; стр. 20: «Any time you want to merge with other traffic, you need an opening of about four seconds.»; стр. 16: «Merge as soon as possible. Motorists can help maintain traffic flow and posted speeds by moving to the appropriate lane at first notice of an approaching work zone.»",
+  "doubt": "Ближайшие существующие: знаковые Q-вопросы про Reduction in Lanes (знак); ситуации нет. UNVERIFIED: учебник не описывает «стрелку-табло» (arrow board) на грузовике; ответ основан на знаке Reduction in Lanes (стр. 49) и общих правилах смены полосы. Принцип «ранняя vs поздняя перестройка» (zipper merge) в учебнике CT не расписан, поэтому вариант «доехать до конусов» сформулирован как остановка, а не как «поздняя перестройка» (спорная). Картинка 248 требует правки (табло на 150 м не видно, ACCEPTED-NOTES: fix) — ответ зависит от неё. speed 55, signal «-».",
+  "en": {
+   "q": "You drive in the right lane of a highway (two lanes your way) at 55 mph. Ahead in the right lane stands a highway maintenance truck with a yellow arrow board pointing left; cones in front of it angle to the left. The left lane is clear. What do you do?",
+   "o": [
+    "Signal left early and move into the left lane when it is safe",
+    "Move left without signalling: the arrow on the truck already warns everyone",
+    "Stay in the right lane and slow down: the board only asks you to drive carefully",
+    "Stay in your lane up to the cones and move over there: it is faster"
+   ]
+  },
+  "speed": 55,
+  "signal": "-",
+  "hold": "ждём картинку 248 v2 (табло ближе) — встроить вместе с ней"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 9,
+  "key": "D249",
+  "pic": 249,
+  "short": "Как вы поступите?",
+  "q": "Вы едете по правой полосе трассы (две полосы в вашу сторону). В 60 м на правой обочине стоит эвакуатор с мигающими жёлтыми огнями, он грузит машину, рядом работник в жилете. Левая полоса рядом свободна, в зеркале заднего вида позади машин в левой полосе нет. Как вы поступите?",
+  "o": [
+   "Перестроиться влево, если это безопасно, и снизить скорость ниже разрешённой",
+   "Перестроиться влево и ехать с прежней скоростью: полосу у обочины вы уже освободили",
+   "Остаться в своей полосе, но снизить скорость: перестроение обязательно лишь возле полиции",
+   "Ехать как ехали: эвакуатор стоит на обочине, а не в вашей полосе"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Эвакуатор (wrecker) с включёнными мигающими огнями — «экстренная машина» по закону Move Over. Поэтому нужно сразу снизить скорость ниже разрешённой и, если вы едете в соседней полосе, перестроиться на одну полосу влево, если это безопасно (CGS §14-283b(a), (b)(1)). Левая полоса свободна и позади никого нет, поэтому перестроение безопасно. Учебник, стр. 16: оба действия. Для обычной машины, стоящей на обочине, закон требует перестроиться (§14-283b(c)); учебник советует то же для любой остановившейся машины, а эвакуатор с огнями требует и того, и другого.",
+  "src": "CGS §14-283b(a): «“emergency vehicle” means any vehicle with activated flashing lights ... (4) that is a maintenance vehicle, as defined in section 14-1, or (5) that is a wrecker, as defined in section 14-1»; §14-283b(b)(1): «shall (A) immediately reduce speed to a reasonable level below the posted speed limit, and (B) if traveling in the lane adjacent to the shoulder, lane or breakdown lane containing such emergency vehicle, move such motor vehicle over one lane, unless such movement would be unreasonable or unsafe.»; стр. 16: «When any vehicle is pulled over on any part of a highway or road, drivers must: SLOW DOWN (below the posted speed limit) and... Move their vehicle over one lane whenever it is safe to do so.»",
+  "doubt": "Ближайший существующий: Q113 (Move Over для обычной машины у обочины, без огней), Q107–Q112 той же темы. Отличие: эвакуатор с огнями — «экстренная» категория, нужны ОБА действия. Закон §14-283b прочитан в cgs-ch248 (UNVERIFIED осталось только определение wrecker в §14-1 — текст не открывал; «грузит машину» не обязательно условие: достаточно stationary + flashing lights). На картинке есть вид назад (rear.png: жёлтая сплошная слева, машин в левой полосе нет — нужно для верного ответа). speed 55, signal «-». Тема 9 (Move Over).",
+  "en": {
+   "q": "You drive in the right lane of a two-lane highway. 60 m ahead a tow truck with flashing yellow lights stands on the right shoulder loading a car; a worker in a vest is beside it. The left lane beside you is free, and the mirror shows no cars behind in the left lane. What do you do?",
+   "o": [
+    "Move left if it is safe and slow down below the speed limit",
+    "Move left and keep your speed: you have already left the lane next to the shoulder",
+    "Stay in your lane but slow down: moving over is required only near police",
+    "Carry on as before: the tow truck is on the shoulder, not in your lane"
+   ]
+  },
+  "speed": 55,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 21,
+  "key": "D250",
+  "pic": 250,
+  "short": "Что верно?",
+  "q": "Вы едете по тихой жилой улице (по одной полосе в каждую сторону). Справа в 25 м со двора задним ходом медленно выезжает легковая машина: горят фонари заднего хода, она уже на краю вашей полосы. Встречных нет. Что верно?",
+  "o": [
+   "Сбавить скорость и приготовиться к остановке, если машина продолжит выезд",
+   "Ехать дальше: у вас преимущество, выезжающий со двора обязан уступить",
+   "Коротко посигналить, чтобы водитель вас заметил: он может вас не видеть",
+   "Прибавить скорость и проскочить мимо, пока машина не выехала дальше на полосу"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Закон велит выезжающему с придомовой территории уступить (CGS §14-247), но «закон не даёт никому преимущества»: вы обязаны сделать всё, чтобы избежать столкновения (учебник, стр. 36). Водители, выезжающие задним ходом, часто вас не видят (стр. 24), поэтому сбавьте скорость, будьте готовы остановиться и коротко посигнальте: лёгкий сигнал нужен, когда водитель не смотрит или может вас не видеть (стр. 38). Прибавлять скорость, чтобы проскочить, опасно.",
+  "src": "стр. 36: «The law says who must yield the right-of-way. It does not give anyone the right-of-way. You must do everything you can to prevent striking a pedestrian or another vehicle, regardless of the circumstances.»; стр. 24: «Be alert for ... A driver backing into the roadway or backing into or pulling out of parking spaces.»; стр. 38: «If you must get someone's attention in a non-emergency situation, tap your horn lightly.»; CGS §14-247: «The driver of a vehicle about to enter or cross a highway from a private road or driveway shall yield the right-of-way to all vehicles approaching on such highway.»; стр. 38: «If there is no immediate danger, a light tap on the horn should be all you need… When a driver is not paying attention or may have trouble seeing you.»",
+  "doubt": "Ближайшие существующие: Q214 (вы сами выезжаете задним ходом), Q133 (фура сдаёт назад). Отличие: вы — приближающийся. UNVERIFIED: гудок как «верный» вариант — учебник говорит про лёгкое нажатие при необходимости привлечь внимание (стр. 26, «non-emergency»), в ситуации с задним ходом это допустимо, но не обязательно; если ревьюер сочтёт, что верен ТОЛЬКО вариант 0, перевести в type single и убрать m[1]. Номера страниц для фраз «Be alert…» — 24 и «horn» — 26 по печатной нумерации. Вариант 1 — «логичная» ошибка про право проезда. speed 20, signal «-». Единственный multi в наборе вместе с D252 (по правилу 15–20 % «несколько верных»).",
+  "en": {
+   "q": "You drive on a quiet residential street (one lane each way). 25 m ahead on the right a car is slowly backing out of a driveway: its reverse lights are on and it is already at the edge of your lane. No oncoming traffic. What is correct?",
+   "o": [
+    "Slow down and get ready to stop if the car keeps backing out",
+    "Keep going: you have the right of way, the car leaving the driveway must yield",
+    "Give a light tap on the horn so the driver notices you: they may not see you",
+    "Speed up and get past before the car backs further into the lane"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D251",
+  "pic": 251,
+  "short": "Как вы поступите?",
+  "q": "Вы стоите у стоп-линии, вам только что загорелся зелёный круглый сигнал. Посреди перекрёстка ещё заканчивает левый поворот легковая машина с поперечной улицы: она повёрнута наискосок и пересекает ваш путь. Других машин нет. Как вы поступите?",
+  "o": [
+   "Дождаться, пока она закончит поворот и освободит путь, затем ехать",
+   "Тронуться сразу: на зелёный сигнал право проезда у вас",
+   "Проехать перекрёсток сразу, но слегка повернув вправо, чтобы не задеть её",
+   "Посигналить, чтобы она быстрее освободила путь, и ехать следом"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Зелёный сигнал не отменяет обязанность уступить тем, кто уже на перекрёстке: уступить нужно транспорту и пешеходам, которые находятся в нём в момент, когда загорелся ваш сигнал (CGS §14-299(b)(1)). Не начинайте движение, пока путь не свободен (учебник, стр. 15: проверьте обзор и свободный путь; стр. 21). Сигналить, чтобы кто-то быстрее освободил дорогу, учебник прямо запрещает (стр. 38: «When Not to Use Your Horn»).",
+  "src": "CGS §14-299(b)(1): «...except that such traffic shall yield the right-of-way to pedestrians and vehicles within a crosswalk or the intersection at the time such signal was exhibited»; стр. 15: «...important just after the light has turned green. This is when people on the cross street are most likely to hurry through the intersection before the light changes to red.»; стр. 15: «Look across the intersection before you start to move to make sure that the path is clear all the way through the intersection»; стр. 38: «When Not to Use Your Horn… Encouraging someone to drive faster or get out of the way.»",
+  "doubt": "Ближайшие существующие: Q176 (зелёный, но за перекрёстком затор), Q18 (жёлтый на перекрёстке). Отличие: нам зелёный, ещё занята середина перекрёстка. Фразу «Look across the intersection...» цитирую по файлу (строка 922), страница 15; проверить дословно по PDF. Вариант 3 — минимальная пара (медленно тронуться и пропустить, но «не останавливаясь» — на деле выезжаете в перекрёсток). speed 0, signal «-».",
+  "en": {
+   "q": "You are stopped at the stop line and the circular green has just come on. A car from the cross street is still finishing a left turn in the middle of the intersection, angled across your path. No other cars. What do you do?",
+   "o": [
+    "Wait until it finishes the turn and clears your path, then go",
+    "Go at once: on green you have the right of way",
+    "Go through at once, steering a little to the right so as not to hit it",
+    "Sound the horn so it clears the way faster, then follow"
+   ]
+  },
+  "speed": 0,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 4,
+  "key": "D252",
+  "pic": 252,
+  "short": "Как вы поступите?",
+  "q": "Вы едете по загородной дороге (по одной полосе в каждую сторону, двойная жёлтая, разделителя нет). Навстречу в 120 м едет скорая помощь с включёнными красными и белыми огнями и сиреной. Справа широкая обочина. Как вы поступите?",
+  "o": [
+   "Прижаться к правому краю и остановиться, пока скорая не проедет",
+   "Ехать дальше с той же скоростью: скорая едет по встречной полосе",
+   "Только сбавить скорость и не останавливаться: прижимаются лишь едущие перед скорой",
+   "Остановиться на месте в своей полосе, не прижимаясь к краю"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Закон и учебник требуют при приближении экстренной машины с сиреной и мигалками «с любой стороны» прижаться как можно ближе к правому краю и остановиться, оставаясь на месте, пока она не проедет (стр. 16, 37; CGS §14-283(e)). Встречное направление правило не отменяет: «любая сторона» стоит и в учебнике, и в законе.",
+  "src": "стр. 16: «When you see or hear an emergency vehicle approaching from any direction you must pull over to the right edge of the road, or as near to the right as possible, and stop your vehicle. You must remain stopped until the emergency vehicle has passed»; CGS §14-283(e): «...the operator of every other vehicle in the immediate vicinity shall immediately drive to a position parallel to, and as close as possible to, the right-hand edge or curb of the roadway clear of any intersection and shall stop and remain in such position until the emergency vehicle has passed»",
+  "doubt": "Ближайшие существующие: Q0 (сирена откуда бы ни ехала — прижаться и остановиться), Q68 (скорая сзади), Q202 (скорая сзади, вы на перекрёстке). Отличие: встречная скорая. UNVERIFIED: исключение «разделитель/барьер между полосами» в учебнике написано только про школьный автобус (стр. 37); для скорой в тексте исключений нет, но на дороге с физическим разделителем встречным скорее всего прижиматься не нужно — на картинке разделителя нет. Multi (2 верных): прижаться + остановиться; если ревьюер хочет single — слить в один вариант «Прижаться к правому краю и остановиться, пока она не проедет». Верные 1 и 2 короткие, неверные длиннее. speed 45, signal «-».",
+  "en": {
+   "q": "You drive on a rural two-lane road (double yellow, no divider). An ambulance with red and white lights and siren approaches from the opposite direction, 120 m away. There is a wide shoulder on the right. Which are correct?",
+   "o": [
+    "Pull over to the right edge and stop until the ambulance has passed",
+    "Keep going at the same speed: the ambulance is in the oncoming lane",
+    "Only slow down without stopping: just those ahead of the ambulance pull over",
+    "Stop where you are in your lane without pulling over to the edge"
+   ]
+  },
+  "speed": 45,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 8,
+  "key": "D254",
+  "pic": 254,
+  "short": "Как вы поступите?",
+  "q": "Вы едете в средней из трёх полос трассы за медленным грузовиком (40 м впереди) и хотите обогнать его слева. Левая полоса впереди свободна, но позади в левой полосе в 30 м едет легковая машина. Как вы поступите?",
+  "o": [
+   "Пропустить машину слева сзади и перестраиваться только после неё",
+   "Включить левый сигнал и перестраиваться: водитель сзади притормозит",
+   "Прибавить скорость и перестроиться перед ней: до неё ещё 30 м",
+   "Посмотреть через плечо и перестроиться сразу, если слепая зона пуста"
+  ],
+  "e": "Перед сменой полосы убедитесь, что никто не собирается вас обгонять, и проверьте зеркала и слепую зону поворотом головы (учебник, стр. 23); сигнал подают заранее (стр. 39). Машина в 30 м позади в левой полосе как раз вас догоняет: сигнал не даёт права перестроиться перед ней, а пустая слепая зона не значит, что полоса свободна. Сначала пропустите её, затем снова зеркала, сигнал и взгляд через плечо.",
+  "src": "стр. 23: «Look in your rear-view and side mirrors. Make sure there are no vehicles in the lane you want to enter. Make sure that nobody is about to pass you.»; «Look over your shoulder in the direction you plan to move. ... You must turn your head and look to see vehicles in your blind spot.»; «Check over your shoulder for traffic in your blind spot just before you change lanes.»; стр. 23: «Make sure that nobody is about to pass you.»",
+  "doubt": "Ближайшие существующие: Q435 (формат «порядок» про смену полосы), Q100 (посмотреть через плечо), Q717. UNVERIFIED: в учебнике нет нумерованного порядка (как в Q578); порядок «сигнал → пропустить → плечо» логический — спорно, что сигнал подают до того, как машина проедет (при желании поменять местами шаги 1 и 2: «пропустить» → «зеркала+сигнал» → «плечо» → «перестроиться»). Рекомендую упростить до 4 шагов без «пропустить» и дать картинке влиять только через зеркало; решает пользователь. На картинке есть вид назад (машина слева сзади в 30 м). speed 60, signal «-».",
+  "en": {
+   "q": "You drive in the middle of three highway lanes behind a slow truck (40 m ahead) and want to pass it on the left. The left lane ahead is clear, but a car is coming up in the left lane 30 m behind you. What do you do?",
+   "o": [
+    "Let the car behind on the left pass, and change lanes only after it",
+    "Signal left and change lanes: the driver behind will slow down",
+    "Speed up and move over in front of it: it is still 30 m back",
+    "Look over your shoulder and move over at once if the blind spot is empty"
+   ]
+  },
+  "speed": 60,
+  "signal": "-",
+  "m": [
+   0
+  ]
+ },
+ {
+  "action": "new",
+  "type": "order",
+  "exam": false,
+  "topic": 2,
+  "key": "D255",
+  "pic": 255,
+  "short": "Расставьте действия",
+  "q": "Вы стоите у правого бордюра, припарковавшись параллельно; впереди вплотную (около метра) стоит машина. Слева по вашей полосе мимо вас проезжает легковая машина, позади в 40 м едет ещё одна. Расставьте действия, чтобы выехать на дорогу (нажимайте шаги по порядку).",
+  "o": [
+   "Проверить зеркала и включить левый сигнал",
+   "Посмотреть через левое плечо и пропустить проезжающие машины",
+   "Выехать, когда полоса свободна",
+   "Выключить сигнал, когда вы встали в поток"
+  ],
+  "e": "Учебник даёт эти советы не нумерованным списком, порядок здесь логический. Выезд от бордюра считается сменой полосы: проверьте зеркала, подайте сигнал и посмотрите через плечо (учебник, стр. 23). Трогаться с места можно только когда это безопасно и без помех другим (CGS §14-243(a)). Сигнал выключают после манёвра (стр. 39).",
+  "src": "стр. 23: «Changing lanes includes: moving from one lane to another, merging onto a roadway from an entrance ramp, and entering the roadway from the curb or shoulder.»; CGS §14-243(a): «No person shall move a vehicle which is stopped, standing or parked unless such movement can be made with reasonable safety and without interfering with other traffic, nor without signalling as provided by section 14-244.»",
+  "doubt": "Ближайшие существующие: Q435 (порядок), вопросов про выезд с параллельной парковки по порядку нет. UNVERIFIED: учебник CT не даёт нумерованного порядка выезда; шаг «повернув руль влево» убрать, если ревьюер сочтёт лишней подробностью (в o оставлен для естественности). Тема 2 (Парковка). На картинке есть вид назад. speed 0, signal «L».",
+  "en": {
+   "q": "You are parallel parked at the right kerb; a car is about a metre in front of you. A car passes on your left and another approaches 40 m behind. Put the actions in order to pull out (tap the steps in order).",
+   "o": [
+    "Check your mirrors and turn on the left signal",
+    "Look over your left shoulder and let passing cars go by",
+    "Pull out when the lane is clear",
+    "Turn off the signal once you are in the flow of traffic"
+   ]
+  },
+  "speed": 0,
+  "signal": "L"
+ },
+ {
+  "action": "new",
+  "type": "order",
+  "exam": false,
+  "topic": 18,
+  "key": "D256",
+  "pic": 256,
+  "short": "Расставьте действия",
+  "q": "Вы едете по правой из двух полос трассы. Впереди справа начинается полоса съезда: зелёный знак со стрелкой вправо, у начала съезда жёлтая табличка с рекомендуемой скоростью. До съезда около 150 м, машин мало. Расставьте действия (нажимайте шаги по порядку).",
+  "o": [
+   "Заранее включить правый сигнал, не снижая скорость потока",
+   "Перестроиться в полосу съезда",
+   "Снизить скорость уже на съезде до значения на жёлтой табличке",
+   "Выключить сигнал после съезда"
+  ],
+  "e": "Учебник даёт эти советы не нумерованным списком, порядок здесь логический. Пока вы на основной дороге, держите скорость потока и снижайте её, когда окажетесь на съездной рампе (учебник, стр. 21). Съезжать нужно по полосе торможения (CGS §14-241(d)). Жёлтая табличка показывает рекомендуемую скорость на съезде (стр. 49). Сигнал выключают после манёвра (стр. 39).",
+  "src": "стр. 21: «If the road you are traveling has exit ramps, do not slow down until you move onto the exit ramp.»; CGS §14-241(d): «...all turns made to leave or enter the highway shall be made from or into such lanes.»; стр. 49: «Advisory Speed Plaque. Usually installed below another warning sign. This sign is used to indicate the advisory speed for a condition.»",
+  "doubt": "БЛИЗКИЙ ДУБЛЬ: Q177 (когда снижать скорость при подъезде к съезду: на рампе, не на основной дороге). Отличие: порядок шагов. Рекомендация: можно оставить как «порядок» либо выбросить как повтор Q177. UNVERIFIED: фраза про advisory speed plaque — из раздела «Warning» (стр. 49 по моему подсчёту). Порядок логический. speed 55, signal «-» (картинка до манёвра).",
+  "en": {
+   "q": "You drive in the right of two highway lanes. Ahead on the right an exit lane begins: a green exit sign with an arrow right and a yellow advisory speed plate at its start, about 150 m ahead, light traffic. Put the actions in order (tap the steps in order).",
+   "o": [
+    "Signal right in good time, keeping the speed of traffic",
+    "Move into the exit lane",
+    "Slow to the posted advisory speed once you are on the ramp",
+    "Switch the signal off after exiting"
+   ]
+  },
+  "speed": 55,
+  "signal": "-"
+ }
+]
