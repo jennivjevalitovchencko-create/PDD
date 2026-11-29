@@ -15,6 +15,7 @@ function load(saved={}){
 const {a}=load();
 // Questions later fixed in the rule-map review: their current text is checked against editorial/rules/fixes-*.json instead of older specs
 const FIXED=new Set(fs.readdirSync(path.join(__dirname,'../editorial/rules')).filter(f=>/^fixes-\d+\.json$/.test(f)).flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8'))).filter(x=>x.action==='edit'&&(x.q||x.o||x.m||x.e)).map(x=>x.id));
+const F11=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-11.json'),'utf8')).map(x=>x.id)); // fixes-11 (29.11, «Версия 62», section C of the German review): re-edited questions carry the newer mark 2026-11-29-fix
 assert.equal(a.Q.length,786); // 701 + 85 new questions fixes-10 (F113–F162 for the driver-view pictures 113–162, ids 701–749; S01–S40 without pictures, ids 750–785; appended last) // 655 + 42 new questions R1–R42 (new-questions-2026-11-09b.json) + 4 manual signs 2026-11-23 (ids 697-700, appended last)
 assert.equal(a.EXQ.length,290); // 2026-11-25: +41 of the 49 picture questions of fixes-10 and +28 of the 36 questions without pictures (the rest stay out: Полезно знать, law-only exam:false or true/false → xt); 2026-11-23: the 17 «Какой знак означает…» questions about signs not in the CT manual (Q402–Q418) left the exam (user: as in the real test); 2026-11-21: Q113 has one correct answer (Move Over by law, fixes-5) and joins the exam; 2026-11-21: Q634 key fixed to one answer, so it joins the exam; +21 single-choice R-questions; 2026-11-15: single-choice picture questions join the exam (Q636, Q646, Q675), sign-group questions stay out
 const B8M={163:83,164:606,165:607,166:302,167:84,168:66,169:285,170:278,171:500,172:131,173:496,174:495,175:499,176:141,177:182,178:60,179:121,180:122,181:615,182:617,183:526,184:153,185:563,186:497,187:177},B8=new Set(Object.values(B8M)); // batch 8 (27.11): picture No. → old exam question; these questions carry the newer picture mark 2026-11-27-img instead of their fixes-* mark
@@ -146,7 +147,7 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
  const imgs=B.images();assert(imgs.dash,'Dashboard image');
  // fixes-6 (released 2026-11-22) re-marked its questions <date>-fix, so the older picture-release marks below skip them (Q136, Q161, Q205, Q294, Q564, Q610); fixes-6 marks are checked at the end
  const B7=new Set([485,...Array.from({length:49},(_,i)=>701+i)]),B7P=new Set([742,743,744,745,747]); // batch 7 (26.11)
- const F6=new Set(['fixes-6.json','fixes-7.json','fixes-8.json','fixes-9.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id))); // questions re-edited after the picture releases carry the newer fixes mark
+ const F6=new Set(['fixes-6.json','fixes-7.json','fixes-8.json','fixes-9.json','fixes-11.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id))); // questions re-edited after the picture releases carry the newer fixes mark
  for(const [id,d] of Object.entries(a.DV)){
   const q=a.Q[id],svg=F.svg[id];
   assert.equal(q[4],F.url[id],'Driver-view picture path is current (run build-app.cjs) '+id);
@@ -166,13 +167,13 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
   if([5,6,8,9,10,12,13,14,37,192,193,212,331,648].includes(+id))assert(o.plain&&q.pw===1,'Batch 5 sign picture without the dashboard '+id);
   if([4,7,17,63,74,86,87,88,89,91,93,96,101,125,127,128,133,136,137,142,159,161,164,167,178,191,194,281,303,466,484,498,501,550,560,561,609,610,611,613,614,618,619,643,650].includes(+id)&&!F6.has(+id))assert.equal(a.QV[id],'2026-11-22-img','Batch 6 progress reset '+id); // items 53-92 + 100 (22.11); shared pictures: Q17=Q86, Q194=Q7, Q4=Q191=Q74
   if(+id===466)assert(o.plain&&q.pw===1,'Batch 6 top view without the dashboard 466');
-  if(B7.has(+id)){assert.equal(a.QV[id],'2026-11-26-img','Batch 7 progress reset '+id);
+  if(B7.has(+id)){if(!F11.has(+id))assert.equal(a.QV[id],'2026-11-26-img','Batch 7 progress reset '+id);
    assert.equal(d[0],'q'+id,'Batch 7 own scene '+id);
    const app=path.join(__dirname,'../editorial/img/driver-view/app/q'+id+'.jpg');assert(fs.existsSync(app)&&imgs['q'+id]==='data:image/jpeg;base64,'+fs.readFileSync(app).toString('base64'),'Batch 7 scene copy in app/ '+id);
    assert.equal(!!o.plain,B7P.has(+id),'Batch 7 close-ups without the dashboard (155–158, 160) '+id);
    if(!o.plain)assert(d[4]==='q'+id+'r'&&o.ry===80,'Batch 7 mirror view '+id);
    assert.equal(!!o.low,+id===748||+id===749,'Batch 7 low-beam icon on No.161 (rain with wipers, §14-96a) and No.162 (Q748, Q749) '+id);}
-  if(B8.has(+id)){assert.equal(a.QV[id],'2026-11-27-img','Batch 8 progress reset '+id);
+  if(B8.has(+id)){if(!F11.has(+id))assert.equal(a.QV[id],'2026-11-27-img','Batch 8 progress reset '+id);
    assert.equal(d[0],'q'+id,'Batch 8 own scene '+id);
    const app=path.join(__dirname,'../editorial/img/driver-view/app/q'+id+'.jpg');assert(fs.existsSync(app)&&imgs['q'+id]==='data:image/jpeg;base64,'+fs.readFileSync(app).toString('base64'),'Batch 8 scene copy in app/ '+id);
    assert(!o.plain&&d[4]==='q'+id+'r'&&o.ry===(+id===500?130:80),'Batch 8 dashboard and mirror view (Q500/No.171: window lower, the motorcycle on the road — second check 27.11) '+id);
@@ -279,13 +280,13 @@ for(const m of JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/theo
 }
 // fixes-5 (law review 2026-11-21): its questions keep the reset mark of that release
 const F7=new Set(['fixes-7.json','fixes-9.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id))); // fixes-7 re-edits Q257 and Q419, fixes-9 (LOW) re-edits more (newer marks below)
-for(const x of JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-5.json'),'utf8')))if(!F7.has(x.id)&&!B8.has(x.id))assert.equal(a.QV[x.id],'2026-11-21-fix','fixes-5 progress reset '+x.id);
+for(const x of JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-5.json'),'utf8')))if(!F7.has(x.id)&&!B8.has(x.id)&&!F11.has(x.id))assert.equal(a.QV[x.id],'2026-11-21-fix','fixes-5 progress reset '+x.id);
 // fixes-6 (released 2026-11-22, 30 questions): its questions keep the reset mark of that release (build-fixes.cjs 2026-11-22)
 {const f6=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-6.json'),'utf8'));assert.equal(f6.length,30,'fixes-6 has 30 questions');
- const F8=new Set(['fixes-8.json','fixes-9.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id)));for(const x of f6)if(!F8.has(x.id)&&!B8.has(x.id))assert.equal(a.QV[x.id],'2026-11-22-fix','fixes-6 progress reset '+x.id);} // re-edited in fixes-8 → newer mark
+ const F8=new Set(['fixes-8.json','fixes-9.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id)));for(const x of f6)if(!F8.has(x.id)&&!B8.has(x.id)&&!F11.has(x.id))assert.equal(a.QV[x.id],'2026-11-22-fix','fixes-6 progress reset '+x.id);} // re-edited in fixes-8 → newer mark
 // Newest fixes file (fixes-7, full review 2026-11, HIGH first): edits and "mark" entries (sign data / generator changed in index.html) carry the mark of build-fixes.cjs 2026-11-23
 {const f7=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-7.json'),'utf8'));
- const F9=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-9.json'),'utf8')).map(x=>x.id));for(const x of f7)if(!F9.has(x.id)&&!B8.has(x.id))assert.equal(a.QV[x.id],'2026-11-23-fix','fixes-7 progress reset '+x.id); // re-edited in fixes-9 → newer mark
+ const F9=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-9.json'),'utf8')).map(x=>x.id));for(const x of f7)if(!F9.has(x.id)&&!B8.has(x.id)&&!F11.has(x.id))assert.equal(a.QV[x.id],'2026-11-23-fix','fixes-7 progress reset '+x.id); // re-edited in fixes-9 → newer mark
  assert(!/\b00\b/.test(a.Q[257][1][0])&&a.Q[257][1][0].includes('$500')&&a.Q[257][1][0].includes('$1000'),'Q257 keeps the dollar amounts');
  for(const q of a.Q)for(const s of [q[0],q[3],...q[1]])assert(!/(до|штраф|fine)\s+0{2,}/i.test(s),'No amount lost its leading digit: '+s.slice(0,80));
  // «Какой знак означает…»: no distractor means the same as the key (SYNG), and the four renamed signs are told apart
@@ -303,10 +304,10 @@ assert.equal(a.VER(),'Версия '+a.APP_VER.n+' от '+a.APP_VER.d.slice(8)+'
 assert(script.includes("${VER()}</p>`;window.scrollTo(0,0)}")&&(script.match(/\$\{VER\(\)\}/g)||[]).length===2,'Version on home and in «Ещё»');
 // fixes-8 (MEDIUM of the full review, released 2026-11-23 as «Версия 56»): every question of the file carries its reset mark
 {const f8=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-8.json'),'utf8')),f9=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-9.json'),'utf8')),F9=new Set(f9.map(x=>x.id)),F10E=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-10.json'),'utf8')).filter(x=>x.action==='edit').map(x=>x.id));
- for(const x of f8)if(!F9.has(x.id)&&!F10E.has(x.id)&&!B8.has(x.id))assert.equal(a.QV[x.id],'2026-11-23-fix','fixes-8 progress reset '+x.id); // re-edited in fixes-10 (Q485) → newer mark
+ for(const x of f8)if(!F9.has(x.id)&&!F10E.has(x.id)&&!B8.has(x.id)&&!F11.has(x.id))assert.equal(a.QV[x.id],'2026-11-23-fix','fixes-8 progress reset '+x.id); // re-edited in fixes-10 (Q485) → newer mark
  // fixes-9 (LOW of the full review, «Версия 57»): once released (APP_VER 57+, build-fixes.cjs <date>) every question of the file carries one new mark;
  // the date must not be 2026-11-23: 19 questions of fixes-9 were already marked 2026-11-23-fix by fixes-8 and would keep old progress
- if(a.APP_VER.n>=57){const m=a.QV[f9[0].id];assert(/^\d{4}-\d\d-\d\d-fix$/.test(m)&&m!=='2026-11-23-fix','fixes-9 release mark '+m);for(const x of f9)if(!F10E.has(x.id)&&!B8.has(x.id))assert.equal(a.QV[x.id],m,'fixes-9 progress reset '+x.id);}
+ if(a.APP_VER.n>=57){const m=a.QV[f9[0].id];assert(/^\d{4}-\d\d-\d\d-fix$/.test(m)&&m!=='2026-11-23-fix','fixes-9 release mark '+m);for(const x of f9)if(!F10E.has(x.id)&&!B8.has(x.id)&&!F11.has(x.id))assert.equal(a.QV[x.id],m,'fixes-9 progress reset '+x.id);}
  // fixes-10 («Версия 58», build-fixes.cjs 2026-11-25): its edits of old questions (Q485 explanation for picture 146) carry a mark newer than fixes-9's
  if(a.APP_VER.n>=58)for(const id of F10E){const m=a.QV[id];if(a.DV[id]&&m==='2026-11-26-img')continue; /* Q485: picture 146 in batch 7 — newer mark */assert(/^\d{4}-\d\d-\d\d-fix$/.test(m)&&m!=='2026-11-23-fix'&&m!==a.QV[f9[0].id],'fixes-10 progress reset '+id+' '+m);}}
 // fixes-10 (2026-11-25, «Версия 58»): 49 new questions F113–F162 for the driver-view pictures 113–162 (ids 701–749) and 36 questions S01–S40 without pictures (ids 750–785), appended after the manual signs
@@ -356,4 +357,14 @@ assert(script.includes("${VER()}</p>`;window.scrollTo(0,0)}")&&(script.match(/\$
  S.i=S.ids.length;b.quiz();assert(b.app.innerHTML.includes("pcm('w')\">Ещё раз")&&b.app.innerHTML.includes('onclick="pcv()">К разделу'),'Section end screen buttons');
  assert.equal(Lo.storage.th,saved.th,'Theory marks untouched');assert.equal(Lo.storage.d,saved.d,'Topic done marks untouched');
  b.TP(10);b.pcm('a');b.tmode(5,'a');assert(!b.app.innerHTML.includes('← К разделу')&&b.app.innerHTML.includes('← К темам')&&b.getS().pc==null,'Section flag does not leak into topic quizzes');}
-console.log('PASS: photo section «Вопросы с картинками» (Версия 61), rule-map fixes, new questions N1-N11 and extra topic G1, G2, G4, G5, parking 30 ft (law), driver-view pictures Q65/Q68/Q213/Q294 + 13 R questions (16:10, high/low beam icons) + 9 list pictures 2026-11-18 (Q99 top view) + release 3 (Q90, Q195, Q196, Q197, Q647; speedometer marks) + batch 6 (45 questions: items 53-92 + 100, Q466 top view, texts Q87/Q17/Q561), questions, IDs, keys, new right-of-way scenario questions and schemes, crash scenario questions C1/C2 and their theory, right-of-way review edits and progress reset, exam pools, NaN UI guard, repeat list, malformed/valid topic progress and storage preservation.');
+// fixes-11 (29.11, «Версия 62»): section C of the German review — 19 edits (texts/options/keys) + 4 sign questions (Q32/Q320 Keep Right, Q242/Q414 Hill) whose explanation lives in the sign data
+{const f11=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-11.json'),'utf8')),m=a.QV[f11[0].id];
+ assert(/^\d{4}-\d\d-\d\d-fix$/.test(m)&&m>='2026-11-29-fix','fixes-11 release mark '+m);
+ for(const x of f11){assert.equal(a.QV[x.id],m,'fixes-11 progress reset '+x.id);
+  if(x.action==='edit'){const q=a.Q[x.id];if(x.o)assert.deepEqual([...q[1]],x.o,'fixes-11 options '+x.id);if(x.e)assert.equal(q[3],x.e,'fixes-11 explanation '+x.id);
+   if(x.m){assert.deepEqual([...q.m],x.m,'fixes-11 key '+x.id);assert.equal(q[2],x.m[0],'fixes-11 first key '+x.id)}}}
+ assert.equal(f11.filter(x=>x.action==='edit').length,19,'fixes-11 edits');assert.equal(f11.filter(x=>x.action==='mark').length,4,'fixes-11 sign marks');
+ assert(!f11.some(x=>x.id===100||x.id===521),'Q100, Q521 dropped after review');
+ assert(a.Q[247][1].length===6&&a.Q[584][1].length===5,'Q247 six options, Q584 five');
+ for(const [id,t] of [[32,'это требование знака, а не совет (учебник, стр. 48)'],[320,'это требование знака, а не совет (учебник, стр. 48)'],[242,'грузовики и автобусы, часто набирают скорость (учебник, стр. 24)'],[414,'грузовики и автобусы, часто набирают скорость (учебник, стр. 24)']])assert(String(a.Q[id][3]).includes(t),'fixes-11 sign explanation '+id);}
+console.log('PASS: fixes-11 section C (Версия 62), photo section «Вопросы с картинками» (Версия 61), rule-map fixes, new questions N1-N11 and extra topic G1, G2, G4, G5, parking 30 ft (law), driver-view pictures Q65/Q68/Q213/Q294 + 13 R questions (16:10, high/low beam icons) + 9 list pictures 2026-11-18 (Q99 top view) + release 3 (Q90, Q195, Q196, Q197, Q647; speedometer marks) + batch 6 (45 questions: items 53-92 + 100, Q466 top view, texts Q87/Q17/Q561), questions, IDs, keys, new right-of-way scenario questions and schemes, crash scenario questions C1/C2 and their theory, right-of-way review edits and progress reset, exam pools, NaN UI guard, repeat list, malformed/valid topic progress and storage preservation.');
