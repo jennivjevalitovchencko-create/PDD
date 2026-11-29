@@ -231,40 +231,6 @@
   "signal": "-"
  },
  {
-  "action": "hold",
-  "type": "single",
-  "exam": true,
-  "topic": 15,
-  "key": "D248",
-  "pic": 248,
-  "short": "Как вы поступите?",
-  "q": "Вы едете по правой полосе трассы (две полосы в вашу сторону) со скоростью 55 миль/ч. Впереди в правой полосе стоит грузовик дорожной службы с жёлтым табло-стрелкой влево, перед ним конусы идут наискосок влево. Левая полоса свободна. Как вы поступите?",
-  "o": [
-   "Заранее включить левый сигнал и перестроиться влево, когда это безопасно",
-   "Перестроиться влево без сигнала: стрелка на грузовике и так предупреждает остальных",
-   "Остаться в правой полосе и снизить скорость: табло просит лишь ехать осторожнее",
-   "Ехать в своей полосе до самых конусов и перестроиться там: так быстрее"
-  ],
-  "m": [
-   0
-  ],
-  "e": "Знак и табло предупреждают, что число полос уменьшается: будьте готовы перестроиться (учебник, стр. 49). Перед рабочей зоной перестраиваются как можно раньше, при первом признаке зоны (стр. 16) — с сигналом (CGS §14-242(a),(b)), проверив зеркала и слепую зону (стр. 23). Табло на грузовике не заменяет ваш сигнал поворота и не просто просит ехать осторожнее: ваша полоса впереди закрыта.",
-  "src": "стр. 49: «Reduction in Lanes. This sign is used on multi-lane highways to warn you of a reduction in the number of traffic lanes in the direction you are traveling. Be prepared to change lanes or to allow other vehicles to merge into your lane.»; стр. 15: «Be aware that traffic patterns in work zones can change daily including lane shifts or alternating lane closures.»; стр. 23: «Look over your shoulder in the direction you plan to move.»; стр. 20: «Any time you want to merge with other traffic, you need an opening of about four seconds.»; стр. 16: «Merge as soon as possible. Motorists can help maintain traffic flow and posted speeds by moving to the appropriate lane at first notice of an approaching work zone.»",
-  "doubt": "Ближайшие существующие: знаковые Q-вопросы про Reduction in Lanes (знак); ситуации нет. UNVERIFIED: учебник не описывает «стрелку-табло» (arrow board) на грузовике; ответ основан на знаке Reduction in Lanes (стр. 49) и общих правилах смены полосы. Принцип «ранняя vs поздняя перестройка» (zipper merge) в учебнике CT не расписан, поэтому вариант «доехать до конусов» сформулирован как остановка, а не как «поздняя перестройка» (спорная). Картинка 248 требует правки (табло на 150 м не видно, ACCEPTED-NOTES: fix) — ответ зависит от неё. speed 55, signal «-».",
-  "en": {
-   "q": "You drive in the right lane of a highway (two lanes your way) at 55 mph. Ahead in the right lane stands a highway maintenance truck with a yellow arrow board pointing left; cones in front of it angle to the left. The left lane is clear. What do you do?",
-   "o": [
-    "Signal left early and move into the left lane when it is safe",
-    "Move left without signalling: the arrow on the truck already warns everyone",
-    "Stay in the right lane and slow down: the board only asks you to drive carefully",
-    "Stay in your lane up to the cones and move over there: it is faster"
-   ]
-  },
-  "speed": 55,
-  "signal": "-",
-  "hold": "ждём картинку 248 v2 (табло ближе) — встроить вместе с ней"
- },
- {
   "action": "new",
   "type": "single",
   "exam": true,
@@ -485,6 +451,39 @@
     "Move into the exit lane",
     "Slow to the posted advisory speed once you are on the ramp",
     "Switch the signal off after exiting"
+   ]
+  },
+  "speed": 55,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 15,
+  "key": "D248",
+  "pic": 248,
+  "short": "Как вы поступите?",
+  "q": "Вы едете по правой полосе трассы (две полосы в вашу сторону) со скоростью 55 миль/ч. Впереди в правой полосе стоит грузовик дорожной службы с жёлтым табло-стрелкой влево, перед ним конусы идут наискосок влево. Левая полоса свободна. Как вы поступите?",
+  "o": [
+   "Заранее включить левый сигнал и перестроиться влево, когда это безопасно",
+   "Перестроиться влево без сигнала: стрелка на грузовике и так предупреждает остальных",
+   "Остаться в правой полосе и снизить скорость: табло просит лишь ехать осторожнее",
+   "Ехать в своей полосе до самых конусов и перестроиться там: так быстрее"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Знак и табло предупреждают, что число полос уменьшается: будьте готовы перестроиться (учебник, стр. 49). Перед рабочей зоной перестраиваются как можно раньше, при первом признаке зоны (стр. 16) — с сигналом (CGS §14-242(a),(b)), проверив зеркала и слепую зону (стр. 23). Табло на грузовике не заменяет ваш сигнал поворота и не просто просит ехать осторожнее: ваша полоса впереди закрыта.",
+  "src": "стр. 49: «Reduction in Lanes. This sign is used on multi-lane highways to warn you of a reduction in the number of traffic lanes in the direction you are traveling. Be prepared to change lanes or to allow other vehicles to merge into your lane.»; стр. 15: «Be aware that traffic patterns in work zones can change daily including lane shifts or alternating lane closures.»; стр. 23: «Look over your shoulder in the direction you plan to move.»; стр. 20: «Any time you want to merge with other traffic, you need an opening of about four seconds.»; стр. 16: «Merge as soon as possible. Motorists can help maintain traffic flow and posted speeds by moving to the appropriate lane at first notice of an approaching work zone.»",
+  "doubt": "Ближайшие существующие: знаковые Q-вопросы про Reduction in Lanes (знак); ситуации нет. UNVERIFIED: учебник не описывает «стрелку-табло» (arrow board) на грузовике; ответ основан на знаке Reduction in Lanes (стр. 49) и общих правилах смены полосы. Принцип «ранняя vs поздняя перестройка» (zipper merge) в учебнике CT не расписан, поэтому вариант «доехать до конусов» сформулирован как остановка, а не как «поздняя перестройка» (спорная). Картинка 248 требует правки (табло на 150 м не видно, ACCEPTED-NOTES: fix) — ответ зависит от неё. speed 55, signal «-». | 29.11f: картинка 248 v3 принята (табло крупно, эмблемы затёрты локально) → D248 дописан в конец new-12 (Q806).",
+  "en": {
+   "q": "You drive in the right lane of a highway (two lanes your way) at 55 mph. Ahead in the right lane stands a highway maintenance truck with a yellow arrow board pointing left; cones in front of it angle to the left. The left lane is clear. What do you do?",
+   "o": [
+    "Signal left early and move into the left lane when it is safe",
+    "Move left without signalling: the arrow on the truck already warns everyone",
+    "Stay in the right lane and slow down: the board only asks you to drive carefully",
+    "Stay in your lane up to the cones and move over there: it is faster"
    ]
   },
   "speed": 55,

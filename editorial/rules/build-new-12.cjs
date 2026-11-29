@@ -2,7 +2,7 @@
 // Write the situation questions of 29.11 (editorial/rules/new-12.json: D238–D256, pictures 238–256) into index.html.
 // Run from the repo root: node editorial/rules/build-new-12.cjs
 // Appended after the fixes-11 block (PDD-NEW-11-END), so they get the next free ids: Q792.. in file order (action 'new' only;
-// D248 'hold' waits for its picture and will be appended at the end later). Never reorder or delete entries after a release — append only.
+// D248 waited for its picture (hold) and was appended at the end on 29.11f -> Q806. Never reorder or delete entries after a release — append only.
 // Types: single, multi, order (o = steps in the right order; the app shuffles them, x.o=1, x[2]=0). exam:false -> xt=1.
 // The short text (DVT) and the pictures (DV, QV) are added by the picture embed script of batch 63.
 const fs=require('node:fs'),path=require('node:path');
