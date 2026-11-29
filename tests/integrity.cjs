@@ -15,7 +15,7 @@ function load(saved={}){
 const {a}=load();
 // Questions later fixed in the rule-map review: their current text is checked against editorial/rules/fixes-*.json instead of older specs
 const FIXED=new Set(fs.readdirSync(path.join(__dirname,'../editorial/rules')).filter(f=>/^fixes-\d+\.json$/.test(f)).flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8'))).filter(x=>x.action==='edit'&&(x.q||x.o||x.m||x.e)).map(x=>x.id));
-const F11=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-11.json'),'utf8')).map(x=>x.id)); // fixes-11 (29.11, «Версия 62», section C of the German review): re-edited questions carry the newer mark 2026-11-29-fix
+const F11=new Set(['fixes-11.json','fixes-12.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id))); // + fixes-12 (29.11f, «Версия 63»: Q67, Q732, Q485, Q528 texts by review) — same newer mark // fixes-11 (29.11, «Версия 62», section C of the German review): re-edited questions carry the newer mark 2026-11-29-fix
 assert.equal(a.Q.length,806); // 792 + 14 situation questions D238–D256 (new-12.json, pictures 238–256; ids 792–805, appended after the fixes-11 block; D248 waits) // 786 + 6 new questions fixes-11 C205–C209, C211 (new-11.json, pictures 205–209, 211; ids 786–791, appended after the fixes-10 block) // 701 + 85 new questions fixes-10 (F113–F162 for the driver-view pictures 113–162, ids 701–749; S01–S40 without pictures, ids 750–785; appended last) // 655 + 42 new questions R1–R42 (new-questions-2026-11-09b.json) + 4 manual signs 2026-11-23 (ids 697-700, appended last)
 assert.equal(a.EXQ.length,304); // Версия 63: +11 single-choice situation questions (D250 multi, D255/D256 order stay out); // Версия 63: Q174 → DUP (near-repeat of Q105), out of the pools; // 2026-11-29: +4 new single-choice questions C205–C208 (C209, C211 have several correct answers and stay out of the exam, like every multi-answer question); 2026-11-25: +41 of the 49 picture questions of fixes-10 and +28 of the 36 questions without pictures (the rest stay out: Полезно знать, law-only exam:false or true/false → xt); 2026-11-23: the 17 «Какой знак означает…» questions about signs not in the CT manual (Q402–Q418) left the exam (user: as in the real test); 2026-11-21: Q113 has one correct answer (Move Over by law, fixes-5) and joins the exam; 2026-11-21: Q634 key fixed to one answer, so it joins the exam; +21 single-choice R-questions; 2026-11-15: single-choice picture questions join the exam (Q636, Q646, Q675), sign-group questions stay out
 const B8M={163:83,164:606,165:607,166:302,167:84,168:66,169:285,170:278,171:500,172:131,173:496,174:495,175:499,176:141,177:182,178:60,179:121,180:122,181:615,182:617,183:526,184:153,185:563,186:497,187:177},B8=new Set(Object.values(B8M));
@@ -148,7 +148,7 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
  const imgs=B.images();assert(imgs.dash,'Dashboard image');
  // fixes-6 (released 2026-11-22) re-marked its questions <date>-fix, so the older picture-release marks below skip them (Q136, Q161, Q205, Q294, Q564, Q610); fixes-6 marks are checked at the end
  const B7=new Set([485,...Array.from({length:49},(_,i)=>701+i)]),B7P=new Set([742,743,744,745,747]); // batch 7 (26.11)
- const F6=new Set(['fixes-6.json','fixes-7.json','fixes-8.json','fixes-9.json','fixes-11.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id))); // questions re-edited after the picture releases carry the newer fixes mark
+ const F6=new Set(['fixes-6.json','fixes-7.json','fixes-8.json','fixes-9.json','fixes-11.json','fixes-12.json'].flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8')).map(x=>x.id))); // questions re-edited after the picture releases carry the newer fixes mark
  for(const [id,d] of Object.entries(a.DV)){
   const q=a.Q[id],svg=F.svg[id];
   assert.equal(q[4],F.url[id],'Driver-view picture path is current (run build-app.cjs) '+id);
@@ -381,8 +381,8 @@ assert(script.includes("${VER()}</p>`;window.scrollTo(0,0)}")&&(script.match(/\$
  N.forEach((d,n)=>{const id=701+n,q=a.Q[id];
   assert.equal(q.k,d.key,'fixes-10 order: '+d.key+' is Q'+id);
   if(d.type==='tf'){assert(q.t===1&&q[0]===d.q+' (верно или неверно?)'&&q[2]===(d.v?0:1),'fixes-10 true/false '+d.key);assert.equal(d.exam,false,'true/false stays out of the exam '+d.key)}
-  else{assert.equal(q[0],a.DV[id]&&d.short?d.short:d.q,'fixes-10 text '+d.key); /* with a driver-view picture (batch 7, 26.11) the app shows the "short" text; S-questions with a batch-62 picture (29.11) keep their full text */assert.deepEqual([...q[1]],d.o,'fixes-10 options '+d.key);
-  assert.deepEqual([...q.m],d.m,'fixes-10 key '+d.key);assert.equal(q[2],d.m[0],'fixes-10 primary key '+d.key);}assert.equal(q[3],d.e,'fixes-10 explanation '+d.key);
+  else{assert.equal(q[0],a.DV[id]&&d.short?d.short:d.q,'fixes-10 text '+d.key); /* with a driver-view picture (batch 7, 26.11) the app shows the "short" text; S-questions with a batch-62 picture (29.11) keep their full text */if(!F11.has(id)){ /* re-edited later (fixes-12: Q732) */assert.deepEqual([...q[1]],d.o,'fixes-10 options '+d.key);
+  assert.deepEqual([...q.m],d.m,'fixes-10 key '+d.key);assert.equal(q[2],d.m[0],'fixes-10 primary key '+d.key);}}if(!F11.has(id))assert.equal(q[3],d.e,'fixes-10 explanation '+d.key);
   const t=d.topic==='extra'?XT:d.topic==='vehicle'?VT:d.topic;
   assert(a.RT[t].ids.includes(id)&&a.RT.filter(r=>(r.ids||[]).includes(id)).length===1,'fixes-10 one topic '+d.key);
   assert(a.MQ.includes(id)&&a.ALL.includes(id),'fixes-10 in practice pools '+d.key);
@@ -419,10 +419,16 @@ assert(script.includes("${VER()}</p>`;window.scrollTo(0,0)}")&&(script.match(/\$
  assert.equal(Lo.storage.th,saved.th,'Theory marks untouched');assert.equal(Lo.storage.d,saved.d,'Topic done marks untouched');
  b.TP(10);b.pcm('a');b.tmode(5,'a');assert(!b.app.innerHTML.includes('← К разделу')&&b.app.innerHTML.includes('← К темам')&&b.getS().pc==null,'Section flag does not leak into topic quizzes');}
 // fixes-11 (29.11, «Версия 62»): section C of the German review — 19 edits (texts/options/keys) + 4 sign questions (Q32/Q320 Keep Right, Q242/Q414 Hill) whose explanation lives in the sign data
+// fixes-12 (29.11f, «Версия 63»): Q67, Q732, Q485, Q528 — options/keys/explanations by the review of 29.11e; re-edited Q528 overrides its fixes-11 text
+const f12=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-12.json'),'utf8')),F12=new Set(f12.map(x=>x.id));
+{assert.deepEqual([...F12].sort((x,y)=>x-y),[67,485,528,732],'fixes-12 ids');
+ for(const x of f12){const q=a.Q[x.id];assert.equal(x.action,'edit');assert.deepEqual([...q[1]],x.o,'fixes-12 options '+x.id);assert.equal(q[3],x.e,'fixes-12 explanation '+x.id);
+  assert.deepEqual([...q.m],x.m,'fixes-12 key '+x.id);assert.equal(q[2],x.m[0],'fixes-12 first key '+x.id);assert(/^\d{4}-\d\d-\d\d-fix$/.test(a.QV[x.id])&&a.QV[x.id]>='2026-11-29-fix','fixes-12 progress reset '+x.id);}
+ assert.deepEqual([...a.Q[67].m],[2]);assert.deepEqual([...a.Q[732].m],[0]);assert.deepEqual([...a.Q[485].m],[0,1]);assert.deepEqual([...a.Q[528].m],[1]);}
 {const f11=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-11.json'),'utf8')),m=a.QV[f11[0].id];
  assert(/^\d{4}-\d\d-\d\d-fix$/.test(m)&&m>='2026-11-29-fix','fixes-11 release mark '+m);
  for(const x of f11){assert.equal(a.QV[x.id],m,'fixes-11 progress reset '+x.id);
-  if(x.action==='edit'){const q=a.Q[x.id];if(x.o)assert.deepEqual([...q[1]],x.o,'fixes-11 options '+x.id);if(x.e)assert.equal(q[3],x.e,'fixes-11 explanation '+x.id);
+  if(x.action==='edit'&&!F12.has(x.id)){const q=a.Q[x.id];if(x.o)assert.deepEqual([...q[1]],x.o,'fixes-11 options '+x.id);if(x.e)assert.equal(q[3],x.e,'fixes-11 explanation '+x.id);
    if(x.m){assert.deepEqual([...q.m],x.m,'fixes-11 key '+x.id);assert.equal(q[2],x.m[0],'fixes-11 first key '+x.id)}}}
  assert.equal(f11.filter(x=>x.action==='edit').length,19,'fixes-11 edits');assert.equal(f11.filter(x=>x.action==='mark').length,4,'fixes-11 sign marks');
  assert(!f11.some(x=>x.id===100||x.id===521),'Q100, Q521 dropped after review');
