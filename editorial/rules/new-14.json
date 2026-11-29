@@ -1,0 +1,502 @@
+[
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 11,
+  "key": "D259",
+  "pic": 259,
+  "short": "Что верно?",
+  "q": "Густой туман. Огни машины впереди — примерно в 130 футах (около 40 м). Что верно?",
+  "o": [
+   "До неё около трёх секунд — в тумане этого мало",
+   "До неё около трёх секунд — это норма, так и ехать",
+   "Если в машине есть противотуманные фары, их стоит включить",
+   "Дальний свет здесь поможет: машина впереди едет в ту же сторону, и её водителя он не ослепит"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "На спидометре 30 миль/ч — это около 44 футов (13 м) в секунду, значит, 130 футов (около 40 м) — примерно три секунды. Три секунды — дистанция для обычных условий; при плохой видимости её нужно увеличить (учебник, стр. 21). В тумане включают ближний свет и противотуманные фары, если они есть; дальний отражается от тумана и мешает видеть (стр. 38). Скорость и дистанция должны соответствовать погоде (CGS §14-218a(a)(1)).",
+  "src": "стр. 21: «There is an easy way to tell if you are following too closely. It is called the \"three-second rule\" and it works at any speed.»; «Low Visibility. When it is hard for you to see ahead because of darkness or bad weather, you need to increase your following distance.»; стр. 38: «Use the low beams in fog or when it is snowing or raining hard. Light from high beams will reflect back, causing glare and making it more difficult to see ahead. Some vehicles also have fog lights that you should use under these conditions.»; CGS §14-218a(a)(1): «at a rate of speed greater than is reasonable, having regard to the width, traffic and use of highway, road or parking area, the intersection of streets and weather conditions.»",
+  "doubt": "Картинка №259 (v2). Ближайшие существующие: Q763 (туман, где держаться на полосе; неверный «вплотную за огнями»), Q247 (когда 4 секунды, текст; неверный «в тумане ближе»), Q467 (ливень: ближний свет, съехать), Q754 (габариты в тумане), Q443/Q476 (200 футов). Отличие: картинка + спидометр решают — ученик сам считает дистанцию (30 миль/ч и 40 м ≈ 3 с) и решает, хватает ли её в тумане; два неверных — «близнец» верного («3 секунды — норма») и «логичный» дальний свет. Противотуманных фар в банке нет (поиск пуст). UNVERIFIED: «40 м» — из задания ChatGPT и проверки (огни на границе видимости), точно по картинке не измерить, поэтому число дано в q; расчёт 30 миль/ч = 44 фута/с, 130 футов / 44 ≈ 3,0 с. Скорость 30, поворотник не горит (CHECK-fix29d-A).",
+  "en": {
+   "q": "Thick fog. The lights of the car ahead are about 130 feet (about 40 m) away. What is true?",
+   "o": [
+    "It is about three seconds ahead — too little in fog",
+    "It is about three seconds ahead — that is normal, keep going like this",
+    "If your car has fog lights, you should turn them on",
+    "High beams will help here: the car ahead is going your way, so they will not blind its driver"
+   ]
+  },
+  "speed": 30,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 11,
+  "key": "D260",
+  "pic": 260,
+  "short": "Как вы поступите?",
+  "q": "Морозное утро. Как вы поступите?",
+  "o": [
+   "Сбросить скорость сейчас, пока колёса на сухом асфальте",
+   "Ехать как ехали, а притормозить уже на мосту, если машину начнёт вести",
+   "На мосту ехать совсем медленно и плавно, без резких движений",
+   "Снизить скорость на 10 миль/ч, как на мокрой дороге"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Знак и блестящий настил говорят: на мосту лёд, хотя дорога до него сухая — мосты обледеневают раньше остальной дороги (учебник, стр. 25). На льду нужно ехать почти ползком (стр. 25), а не «минус 10 миль/ч», как на мокрой дороге. Сбрасывать скорость нужно до скользкого участка — по аналогии с правилом для поворотов (стр. 25): занос начинается, когда тормозят или поворачивают резко на слишком большой скорости, и справиться с ним трудно (стр. 40). Закон требует скорости, разумной для погоды (CGS §14-218a(a)(1)).",
+  "src": "стр. 25: «The pavement on bridges can be icy even when other pavement is not.»; «On ice, you must slow to a crawl. It is very dangerous to drive on ice.»; «On a wet road, you should reduce your speed by about 10 mph.»; «Always slow down before you enter the curve so you do not have to brake in the curve.»; стр. 40: «High speeds under normal conditions also increase the possibility of a skid if you must turn or stop suddenly.»; «As you cannot control a vehicle when it is skidding, it is best not to cause your vehicle to skid in the first place.»; CGS §14-218a(a)(1): «at a rate of speed greater than is reasonable, having regard to the width, traffic and use of highway, road or parking area, the intersection of streets and weather conditions.»",
+  "doubt": "Картинка №260 (v2, знак W8-13 накладывается). Ближайшие существующие: Q122 («какой участок скорее обледенеет» — мост), Q481 (на льду «−10 миль/ч» — неверно, верно/неверно), Q121 (укатанный снег), Q127 («сбавить до входа в поворот, не тормозить в повороте»). Отличие: Q122 спрашивает, ГДЕ лёд; здесь лёд и знак уже видны, вопрос — КОГДА и КАК тормозить (до моста, а не на нём) и как ехать по льду. UNVERIFIED: правило «сбавить до, а не в» в учебнике сказано про повороты (стр. 25), к мосту перенесено по смыслу; про лёд на мосту учебник говорит только «может быть скользко» и «на льду ползком». Скорость 35, поворотник не горит (CHECK-fix29d-A).",
+  "en": {
+   "q": "A frosty morning. What do you do?",
+   "o": [
+    "Slow down now, while your tires are still on dry pavement",
+    "Keep your speed and brake on the bridge if the car starts to slide",
+    "On the bridge drive very slowly and smoothly, without sudden moves",
+    "Reduce speed by 10 mph, as on a wet road"
+   ]
+  },
+  "speed": 35,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 16,
+  "key": "D262",
+  "pic": 262,
+  "short": "К чему быть готовым?",
+  "q": "Жилая улица, встречных нет. К чему нужно быть готовым?",
+  "o": [
+   "Девочка может побежать за мячом на дорогу, не посмотрев по сторонам",
+   "Пока мяч лежит на тротуаре, опасности нет: опасен только мяч на проезжей части",
+   "Дети на газоне, за тротуаром: выбежать на дорогу они не успеют, вы их заметите заранее",
+   "Дети смотрят друг на друга, а не на улицу: вашу машину они могут не заметить"
+  ],
+  "m": [
+   0,
+   3
+  ],
+  "e": "Дети — самые непредсказуемые пешеходы, и заметить их труднее всего (учебник, стр. 16); они могут оказаться у вас на пути быстро и без предупреждения (стр. 22). Девочка стоит в нескольких шагах от бордюра, ближе всех к мячу, — выбежать она успеет. Человек не видит вас, пока не смотрит в вашу сторону (стр. 38), а дети смотрят друг на друга. Закон требует от водителя должной осторожности, чтобы не наехать на пешехода (CGS §14-300d).",
+  "src": "стр. 16: «Children are often the least predictable pedestrians and the most difficult to see.»; стр. 22: «Give extra space to pedestrians, bicycles and especially children. They can move into your path quickly and without warning.»; стр. 38: «People cannot see you unless they are looking your way.»; CGS §14-300d: «each operator of a vehicle shall exercise due care to avoid colliding with any pedestrian»",
+  "doubt": "Картинка №262. Ближайшие существующие: Q196 (мяч уже выкатился на дорогу, детей не видно; вопрос «что делать», верны «убрать ногу с газа» и «держаться дальше от машин»), Q557 (когда сигналить резко: ребёнок вот-вот выбежит, текст), Q810 (пешеход из-за автобуса, «вне перехода уступать должен он»). Отличие: здесь вопрос не о действиях, а о том, к чему быть готовым (формат «предвидения» из немецкого экзамена, DE-анализ п. 11): мяч ещё на тротуаре, дети видны. Решает картинка: кто ближе к мячу, куда смотрят дети, далеко ли газон от дороги. Три верных из четырёх — впервые в банке (DE-анализ п. 2). Верного «убрать ногу с газа» нет нарочно, чтобы не повторять Q196. Неверный вариант — частая ошибка водителя «до газона далеко». UNVERIFIED: «мяч может скатиться» и «смотрят друг на друга» — вывод из картинки, прямой цитаты нет. Скорость на панели 20, поворотник не горит (CHECK-120-39-258-269).",
+  "en": {
+   "q": "A residential street, no oncoming traffic. What should you be ready for?",
+   "o": [
+    "The girl may run into the road after the ball without looking",
+    "While the ball is on the sidewalk there is no danger: only a ball in the roadway is",
+    "The children are on the lawn beyond the sidewalk: they cannot get into the road in time, you will see them early",
+    "The children are looking at each other, not at the street: they may not notice your car"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 16,
+  "key": "D263",
+  "pic": 263,
+  "short": "Как вы поступите?",
+  "q": "У вас зелёный, вы поворачиваете направо. Женщина у начала перехода выставила трость на проезжую часть. Как вы поступите?",
+  "o": [
+   "Остановиться перед переходом и пропустить женщину, даже при зелёном",
+   "Повернуть, не останавливаясь: у вас зелёный, значит, пешеходам на этом переходе горит «стоять», и она должна ждать",
+   "Проехать переход медленно: она ещё стоит на тротуаре и на переход не вышла",
+   "Коротко посигналить, чтобы она услышала машину и не шагнула вперёд, и повернуть"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Белая трость и тёмные очки: эта женщина не видит. Трость на проезжей части у начала перехода — знак, что она собирается переходить; сигнал «стоять» она может не видеть. Учебник: пешеходу с белой тростью нужно уступить; если он пытается перейти, остановитесь и стойте, а на регулируемом перекрёстке стойте, пока он не перейдёт, даже при зелёном (стр. 16, 36). Закон требует как минимум снизить скорость или остановиться и уступить (CGS §14-300(d)). Гудок закон допускает только как предупреждение, чтобы избежать столкновения (§14-300d); уступку он не заменяет, а слепого пешехода может запутать или напугать (стр. 36).",
+  "src": "стр. 16: «You must give the right-of-way to a pedestrian with a guide dog or who is carrying a white cane, with or without a colored tip. Stop and stay stopped if the person is attempting to cross or is in the process of crossing the road.»; стр. 36: «Pedestrians using a guide dog or carrying a white cane have absolute right-of-way. Do not use your horn because it could confuse or frighten the pedestrian.»; CGS §14-300(d): «shall reduce speed or stop, if necessary, to yield the right-of-way to such pedestrian.»; CGS §14-300(b): «A pedestrian started or starting across the highway or on any such crosswalk shall have the right-of-way over all vehicles, including those making turns, until such pedestrian has reached the opposite curb or safety zone.»",
+  "doubt": "Картинка №263 (v2). Ближайшие существующие: Q205 (правый поворот на зелёный, слепой с тростью УЖЕ идёт по переходу — очень близко по теме!), Q161 (слепой с собакой на переходе), Q272 (права пешехода с белой тростью, текст), Q76 (когда не сигналить), Q204 (намерение перейти: рука или трость на переходе, нерегулируемый переход, §14-300(c)). Отличие от Q205: пешеход ещё НЕ на переходе, стоит у бордюра и только коснулась тростью дороги, и собирается переходить ПРОТИВ своего сигнала (у нас зелёный). Ловушки: «она ещё на тротуаре» и «ей горит „стоять“, значит, ждёт она». В тексте нет слов «слепая/трость» — белую трость и очки нужно увидеть на картинке. Если основная сессия сочтёт повтором Q205 — картинку можно отдать Q205 (у Q205 метка [pic] — своя картинка, видимо, уже есть; UNKNOWN, не проверяла). UNVERIFIED: пешеходного светофора в кадре нет; «пешеходам горит „стоять“» — вывод из нашего зелёного. Скорость 10, правый поворотник (CHECK-fix29d-A). | v2: близок к Q205 (слепой уже на переходе) и Q204 (намерение перейти) — новое: ещё не вышла, только выставила трость, у нас зелёный; решение — пользователю.",
+  "en": {
+   "q": "You have a green light and are turning right. A woman at the start of the crosswalk has put her cane out into the roadway. What do you do?",
+   "o": [
+    "Stop before the crosswalk and let the woman cross, even on green",
+    "Turn without stopping: you have a green light, so pedestrians at this crosswalk have \"don't walk\", and she must wait",
+    "Drive slowly across the crosswalk: she is still on the sidewalk and has not stepped into the crosswalk",
+    "Give a short honk so she hears the car and does not step forward, then turn"
+   ]
+  },
+  "speed": 10,
+  "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 2,
+  "key": "D266",
+  "pic": 266,
+  "short": "Можно ли встать на это место?",
+  "q": "Вы ищете, где оставить машину. Можно ли встать на свободное размеченное место впереди справа?",
+  "o": [
+   "Нельзя: гидрант ближе 10 футов",
+   "Можно: место размечено, а у размеченного места закон разрешает стоять ближе обычного, как у перекрёстка и перехода",
+   "Можно, если встать не дальше 12 дюймов от бордюра и не закрывать сам гидрант",
+   "Нельзя: до гидранта нужно не меньше 15 футов"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Закон запрещает оставлять машину ближе 10 футов (около 3 м) к пожарному гидранту (CGS §14-251(a)); учебник говорит то же (стр. 37). Здесь гидрант стоит вдоль самого места, в паре метров от его передней линии, так что любая машина на этом месте окажется ближе 10 футов. Это не короткая остановка, а стоянка. Размеченное место — исключение только из правила 30 футов у перекрёстка и размеченного перехода (§14-251(b)(1)(B), в редакции Supplement 2026); для гидранта такого исключения нет. Правило «не дальше 12 дюймов от бордюра» (§14-251(a)) запрет у гидранта не отменяет. В Коннектикуте расстояние до гидранта — 10 футов, а не 15.",
+  "src": "стр. 37: «Do not park:»; «Within 10 feet of a fire hydrant.»; CGS §14-251(a): «No vehicle shall be permitted to remain stationary within ten feet of any fire hydrant»; «be within a distance of twelve inches from the curb»; CGS §14-251(b)(1): «No vehicle shall be permitted to remain parked within thirty feet of an intersection or an approach to a marked crosswalk, unless»; «(B) there is an available marked parking space.»",
+  "doubt": "Картинка №266. Ближайшие существующие: Q69 (12 футов в тексте, «можно»), Q426 (5 футов, верно/неверно), Q290 (ввод числа 10), Q597 и Q622 (исключение для размеченного места названо только в пояснении), Q753 («В 12 футах от гидранта» среди мест для стоянки). Отличие: расстояния в тексте нет — его оценивают по картинке; решающая деталь — разметка места рядом с гидрантом и ловушка «у размеченного места можно ближе», которая взята из настоящего исключения §14-251(b)(1)(B) для перекрёстка и перехода. Неверный «15 футов» — правильный вывод с неверной цифрой (близнец верного). UNVERIFIED: §14-251(d) оговаривает, что раздел не запрещает «stopping» там, где парковку регулируют местные постановления, — рецензенту проверить, не делает ли это ответ спорным; на картинке гидрант стоит почти вплотную к передней линии места (по заданию ChatGPT «≈2 м»), т. е. место нарисовано так, как в жизни размечать бы не стали. Скорость на панели 5, правый поворотник (CHECK-120-39-258-269).",
+  "en": {
+   "q": "You are looking for a place to leave your car. May you use the free marked space ahead on the right?",
+   "o": [
+    "No: the hydrant is closer than 10 feet",
+    "Yes: the space is marked, and the law lets you park closer than usual at a marked space, as at an intersection or crosswalk",
+    "Yes, if you stop no more than 12 inches from the curb and do not block the hydrant itself",
+    "No: you must stay at least 15 feet from a hydrant"
+   ]
+  },
+  "speed": 5,
+  "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 18,
+  "key": "D271",
+  "pic": 271,
+  "short": "Вам на этот съезд. Как вы поступите?",
+  "q": "Вы едете по правой полосе трассы, вам нужен съезд справа, на нём стоит очередь. Как вы поступите?",
+  "o": [
+   "Несколько раз коротко нажать на тормоз, предупреждая тех, кто сзади, что впереди очередь",
+   "Не тормозить, пока не окажетесь на съезде: учебник велит сбавлять скорость только там",
+   "Заранее снизить скорость и встать в хвост очереди на съезде",
+   "Перестроиться в левую полосу, чтобы не задерживать идущих сзади, и вернуться вправо перед самым съездом"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Очередь на съезде стоит, а машины сзади на трассе едут быстро: сбавляйте скорость как можно раньше и несколько раз коротко нажмите на тормоз, чтобы их предупредить (стр. 39). Совет учебника не сбавлять скорость до съезда (стр. 21) рассчитан на свободный съезд; когда на съезде очередь, тормозить приходится заранее, ещё в полосе. Уходить влево и возвращаться в последний момент нельзя: учебник учит избегать торможения и поворотов в последний момент (стр. 14), из полосы уходят, только убедившись, что это безопасно (CGS §14-236), а места в стоящей очереди для вас не будет.",
+  "src": "стр. 39: «If you are going to stop or slow down at a place where another driver does not expect it, tap your brake pedal quickly three or four times to let those behind you know you are about to slow down.»; «Avoiding something in the road that a driver behind you cannot see, including stopped or slowing traffic.»; стр. 21: «If the road you are traveling has exit ramps, do not slow down until you move onto the exit ramp.»; стр. 20: «Unless told to do so by officials, never drive on the shoulder of the road.»; CGS §14-236: «a vehicle shall be driven as nearly as practicable entirely within a single lane and shall not be moved from such lane until the driver has ascertained that such movement can be made with safety»",
+  "doubt": "Ближайшие: Q815 (несколько раз нажать на тормоз перед препятствием, фура сзади), Q176 (затор за перекрёстком), Q706 (колонна за рельсами), Q175/Q106 (пропущенный съезд). Очереди на съезд, вылезшей на трассу, в банке нет — не повтор. Ловушка 1 нарочно опирается на настоящую фразу учебника (стр. 21). UNVERIFIED: учебник прямо не говорит про очередь на съезд; вывод из стр. 39 («stopped or slowing traffic»), стр. 20 (обочина) и §14-236. Вида назад у 271 нет; ключ не требует знать, кто сзади. Хвост очереди на картинке примерно в 70 м, в q расстояние не названо. Скорость 55 по кадру (CHECK-270-281).",
+  "en": {
+   "q": "You are in the right lane of a highway and need the exit on the right; a queue is standing on it. What do you do?",
+   "o": [
+    "Tap the brake several times to warn drivers behind you of the queue ahead",
+    "Do not brake until you are on the exit ramp: the manual says to slow down only there",
+    "Slow down early and join the end of the queue on the exit",
+    "Move to the left lane so as not to hold up traffic behind, and return right just before the exit"
+   ]
+  },
+  "speed": 55,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 5,
+  "key": "D274",
+  "pic": 274,
+  "short": "Вам налево. Как вы поступите?",
+  "q": "Вы стоите первым в полосе для левого поворота. Жёлтая стрелка над вашей полосой мигает. Как вы поступите?",
+  "o": [
+   "Не начинать поворот: защита зелёной стрелки заканчивается, вот-вот загорится красная",
+   "Повернуть, когда встречные проедут: мигающая стрелка разрешает поворот с уступкой",
+   "Повернуть сразу: стрелка горит только для вашей полосы",
+   "Ждать зелёную стрелку: при жёлтой стрелке поворот не защищён, а без защиты налево не поворачивают"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Мигающий жёлтый сигнал разрешает ехать только с осторожностью (CGS §14-299(d)(2)); учебник: мигающий жёлтый значит «сбавьте скорость и проезжайте осторожно» (стр. 45). Поворачивающий налево уступает встречным, которые едут прямо (стр. 36): поворачивать можно, когда они проедут. Ровная жёлтая стрелка (стр. 45) — другое: она значит, что защита зелёной стрелки заканчивается. Встречные машины на картинке едут — уступить нужно им.",
+  "src": "CGS §14-299(d)(2): «Flashing yellow: When a yellow lens is illuminated with rapid intermittent flashes, vehicular traffic facing such signal may proceed through the intersection or past such signal only with caution.»; CGS §14-299(f): «When arranged vertically, red shall be located at the top, yellow shall be located directly below red and the remaining indications below the yellow in the following order: Flashing yellow, circular green, vertical arrow, left-turn arrow and right-turn arrow, as needed»; стр. 36: «Drivers turning left must yield to oncoming vehicles going straight.»; стр. 45: «A yellow arrow means that the protection of a green arrow is ending; if you are turning in the direction of the arrow, you should prepare to stop.»; стр. 45: «A flashing yellow traffic light means slow down and proceed with caution.»",
+  "doubt": "Мигающей жёлтой стрелки в банке v64 нет (поиск «мига…стрел» пуст; в задании сказано «много» — по банку не подтвердилось). Ближайшие: Q281 (ровная жёлтая стрелка — приготовиться остановиться; вариант 0 нарочно повторяет его верный ответ как ловушку), Q605 (налево на круглый зелёный — уступить встречным), Q87 (красная стрелка), Q587 (зелёная стрелка). Мигание на неподвижной картинке не видно — сказано в q; картинка решает, что горит третья секция из четырёх и что встречные едут прямо. UNVERIFIED: ни учебник, ни ch249 не описывают мигающую жёлтую стрелку прямо; ключ из §14-299(d)(2) + стр. 36. Значение по MUTCD (разрешённый поворот с уступкой) в sources не проверено. Стоим у стоп-линии: speed 0, левый поворотник.",
+  "en": {
+   "q": "You are first in the left-turn lane. The yellow arrow over your lane is flashing. What do you do?",
+   "o": [
+    "Do not start the turn: the protection of the green arrow is ending, the red is about to come on",
+    "Turn after the oncoming cars pass: the flashing arrow allows the turn if you yield",
+    "Turn at once: the arrow is only for your lane",
+    "Wait for the green arrow: with a yellow arrow the turn is not protected, and you do not turn left without protection"
+   ]
+  },
+  "speed": 0,
+  "signal": "L"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 5,
+  "key": "D275",
+  "pic": 275,
+  "short": "Вам направо. Как вы поступите?",
+  "q": "Вы стоите у стоп-линии в правой полосе, вам нужно направо. Как вы поступите?",
+  "o": [
+   "Повернуть сразу: раз горит зелёная стрелка, пешеходам на этом переходе горит «стоп», и уступить должна она",
+   "Повернуть позади неё, раз середину перехода она уже прошла",
+   "Подождать, пока женщина дойдёт до тротуара, и повернуть, не дожидаясь зелёного круга",
+   "Стоять до зелёного круга, пока горит красный"
+  ],
+  "m": [
+   2
+  ],
+  "e": "Зелёная стрелка разрешает поворот и вместе с красным кругом, но пешеходам на переходе всё равно нужно уступить (CGS §14-299(b)(4)); учебник: поворачивая направо, уступите пешеходам (стр. 45). Пешеход, уже вышедший на переход, имеет преимущество и перед поворачивающими, пока не дойдёт до тротуара (§14-300(b)). Женщина идёт к ближнему углу, то есть прямо на полосу, куда вы повернёте: у неё «за спиной» только уже пройденная половина. Зелёного круга ждать не нужно: стрелка уже разрешает поворот.",
+  "src": "CGS §14-299(b)(4): «Vehicular traffic facing a green arrow signal, shown alone or in combination with another indication, may cautiously enter the intersection only to make the movement indicated by such arrow, or such other movement as is permitted by other indications shown at the same time, but such vehicular traffic shall yield the right-of-way to pedestrians within a crosswalk and to other traffic lawfully within the intersection.»; CGS §14-300(b): «A pedestrian started or starting across the highway or on any such crosswalk shall have the right-of-way over all vehicles, including those making turns, until such pedestrian has reached the opposite curb or safety zone.»; стр. 45: «A green arrow means you can safely turn in the direction of the arrow.»; «If you are turning right, yield to pedestrians crossing the street.»",
+  "doubt": "Ближайшие: Q587 (зелёная стрелка — уступить пешеходам, без картинки), Q84, Q625 (поворот направо на красный без стрелки), Q624, Q205 (направо на зелёный, пешеход), D284 в v3 (направо на зелёный круг, пешеход — рецензент советовал выбросить как 5-й повтор). Новое: сочетание красный круг + зелёная стрелка (ловушки «стрелка защищает от пешеходов» и «ждать зелёного круга») и направление шага пешехода, которое видно только на картинке. Риск повтора по смыслу с Q587 — средний. Картинка 275 v3: женщина на середине перехода, идёт к ближнему правому углу, лицом к нам. Пешеходного светофора на картинке нет — вариант 0 опирается на догадку водителя, а не на видимый сигнал. Стоим: speed 0, правый поворотник.",
+  "en": {
+   "q": "You are stopped at the stop line in the right lane and need to turn right. What do you do?",
+   "o": [
+    "Turn at once: with the green arrow on, pedestrians at this crosswalk have a Don't Walk, so she must yield",
+    "Turn behind her, since she has already passed the middle of the crosswalk",
+    "Wait until the woman reaches the curb, then turn without waiting for the green ball",
+    "Wait for the green ball while the red is on"
+   ]
+  },
+  "speed": 0,
+  "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D277",
+  "pic": 277,
+  "short": "Как вы поступите?",
+  "q": "Вы подъезжаете к перекрёстку. Как вы поступите?",
+  "o": [
+   "Проехать медленно мимо полицейского: зелёный сигнал важнее жеста",
+   "Остановиться и ждать, пока полицейский не разрешит ехать",
+   "Остановиться, а потом ехать, если поперечных машин нет: при зелёном жест полицейского — только предупреждение",
+   "Остановиться рядом с полицейским, чтобы он видел, что вы его поняли"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Сигналы полицейского выполняют, даже если они противоречат светофору (учебник, стр. 36); неподчинение указанию полицейского — нарушение (CGS §14-223(a)). Полицейский стоит лицом к вам и показывает ладонь именно вам, а не поперечной улице. Остановитесь, не въезжая на перекрёсток к полицейскому, и едьте только по его жесту, даже если зелёный так и горит.",
+  "src": "стр. 36: «You must obey signals given by a law enforcement officer, even if the officer's signals contradict the traffic signal.»; CGS §14-223(a): «Whenever the operator of any motor vehicle fails promptly to bring his motor vehicle to a full stop upon the signal of any officer in uniform or prominently displaying the badge of his office, or disobeys the direction of such officer with relation to the operation of his motor vehicle, he shall be deemed to have committed an infraction and be fined fifty dollars.»",
+  "doubt": "Ближайшие: Q302 (наоборот: полицейский разрешает, а светофор красный), Q705 (полицейский у переезда, огни не горят), Q527, Q798 (регулировщик в рабочей зоне). Здесь — запрет полицейского при зелёном в городе, куда смотрит ладонь и где остановиться. UNVERIFIED: место остановки («перед переходом») для жеста полицейского в законе прямо не названо; взято по аналогии с красным (§14-299(b)(3): «shall stop before entering the crosswalk on the near side»). Скорость 20 по кадру (CHECK-270-281); до перехода на картинке около 15–20 м — остановиться успеваем.",
+  "en": {
+   "q": "You are approaching an intersection. What do you do?",
+   "o": [
+    "Drive slowly past the officer: the green light outranks the gesture",
+    "Stop and wait until the officer lets you go",
+    "Stop, then go if there is no cross traffic: with a green light the officer's gesture is only a warning",
+    "Stop next to the officer so that he can see you understood him"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 7,
+  "key": "D278",
+  "pic": 278,
+  "short": "Что верно?",
+  "q": "Вы едете по жилой улице. Что верно?",
+  "o": [
+   "Сбавить скорость и приготовиться остановиться: машина может тронуться",
+   "Скорость можно не менять: машина стоит на тормозе, а отъезжающий от бордюра обязан пропустить вас",
+   "Нос этой машины может выйти на вашу полосу — и при выезде, и при парковке задом",
+   "Водитель оглядывается назад, прямо на вас, — значит, он вас видит и подождёт"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Белые фонари заднего хода и водитель за рулём значат, что машина вот-вот тронется: сдаёт назад, чтобы выехать, или ещё паркуется задом; в обоих случаях её нос может уйти влево, на вашу полосу. Учебник предупреждает, что припаркованная машина может выехать (стр. 22), а водитель, который сдаёт назад или выезжает с места стоянки, может вас не видеть (стр. 24). Закон велит ему трогаться, только если это безопасно и не мешает другим (CGS §14-243(a)), но закон никому не даёт права проезда (стр. 36): сбавьте скорость заранее.",
+  "src": "стр. 22: «Keep extra space between your vehicle and parked cars. Someone could step out from a parked vehicle or from between vehicles or a parked vehicle could also pull out.»; стр. 24: «Anyone who cannot see you may enter your path without knowing you are there.»; «A driver backing into the roadway or backing into or pulling out of parking spaces.»; стр. 36: «The law says who must yield the right-of-way. It does not give anyone the right-of-way.»; CGS §14-243(a): «No person shall move a vehicle which is stopped, standing or parked unless such movement can be made with reasonable safety and without interfering with other traffic»",
+  "doubt": "Ближайшие: Q800 (=D250: машина задним ходом из двора — сбавить и коротко посигналить), Q738 (из двора задом, заснеженные стёкла), Q730 (парковка у ТЦ, выезжает машина сзади). Здесь машина у бордюра на параллельной стоянке; новое — прочитать стоп-сигналы + фонари заднего хода и понять, что нос выйдет на полосу; ловушка «водитель смотрит — значит видит». Клаксон нарочно не взят (он есть в Q800). UNVERIFIED: то, что нос машины уходит на полосу при парковке задом и при выезде, — механика манёвра, прямой фразы в учебнике нет. Картинка: серая машина ближе, чем в задании (около 10–15 м, а не 20), чуть отстоит от бордюра, водитель высунулся в окно и смотрит назад — в q расстояние не названо. Скорость 20 по кадру.",
+  "en": {
+   "q": "You are driving along a residential street. Which are correct?",
+   "o": [
+    "Slow down and be ready to stop: the car may start moving",
+    "No need to change speed: the car is standing on its brakes, and a driver pulling away from the curb must let you pass",
+    "The front of this car may swing into your lane, whether it is leaving or still backing into the space",
+    "The driver is looking back, right at you, so he sees you and will wait"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 11,
+  "key": "D279",
+  "pic": 279,
+  "short": "Что верно?",
+  "q": "Тёплый летний день, вы едете по загородной дороге, только что начался дождь. Что верно?",
+  "o": [
+   "Сбавить скорость сейчас, не дожидаясь, пока дождь усилится",
+   "Пока асфальт почти сухой, сцепление обычное",
+   "Если на пятне машину поведёт, сразу затормозить",
+   "Увеличить дистанцию до машины впереди: на скользком тормозной путь длиннее"
+  ],
+  "m": [
+   0,
+   3
+  ],
+  "e": "Сбавлять скорость нужно при первых признаках дождя (стр. 25): в жару первые минуты дождя самые скользкие — масло выходит из асфальта на поверхность, пока его не смоет (стр. 25); радужные пятна посреди полосы — тоже масло. На скользкой дороге дистанцию увеличивают (правило четырёх секунд, стр. 21). Если колёса потеряли сцепление, уберите ногу с газа, держите руль прямо и не тормозите и не поворачивайте, пока шины снова не держат дорогу (стр. 25).",
+  "src": "стр. 25: «Slow down at the first sign of rain, snow, or sleet.»; «When it starts to rain on a hot day, pavement can be more slippery for the first few minutes. Heat causes the oil in the asphalt to come to the surface. The road is more slippery until the oil is washed off.»; «Ease your foot off the gas pedal.»; «Keep the steering wheel straight.»; «Do not try to stop or turn until your tires are gripping the road again.»; стр. 21: «Slippery Roads. Because you need more distance to stop your vehicle on slippery roads, you must leave more space in front of you.»",
+  "doubt": "Ближайшие: Q262 (что делает дорогу скользкой — начало дождя в жару, без картинки), Q120, Q60, Q443 (скорость в дождь), Q73 (фары при дворниках), Q808 (=D261, четыре секунды на скользкой). Здесь — действия в первые минуты дождя по картинке и ловушка «почти сухо — значит, не скользко». UNVERIFIED: шаги при потере сцепления в учебнике даны в разделе про воду на дороге (аквапланирование, стр. 25), к масляному пятну применены по общей фразе «If it feels like your tires have lost traction». «Тёплый летний день» добавлен в q, потому что правило учебника — про жаркий день; на картинке пасмурно, зелень летняя. Капли на стекле: если включат дворники, по закону нужны и фары (§14-96a) — в ключ не взято (это Q73). Скорость 40 по кадру.",
+  "en": {
+   "q": "A warm summer day, you are driving on a rural road, and it has just started to rain. What is true?",
+   "o": [
+    "Slow down now, without waiting for the rain to get heavier",
+    "While the pavement is still mostly dry, traction is normal",
+    "If the car slides on a patch, brake at once",
+    "Increase your following distance: on a slippery road stopping takes longer"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D280",
+  "pic": 280,
+  "short": "Как вы поступите?",
+  "q": "Вы подъезжаете к мосту. Как вы поступите?",
+  "o": [
+   "Въехать на мост, прижавшись вправо: если и фура возьмёт к краю, вы разъедетесь",
+   "Въехать на край моста и остановиться там, чтобы фура видела, что вы ждёте",
+   "Остановиться перед мостом, пропустить фуру и только потом ехать",
+   "Сбавить скорость и ехать: фура видит вас и сама остановится"
+  ],
+  "m": [
+   2
+  ],
+  "e": "Знак ONE LANE BRIDGE значит, что мост на одну машину. Отдельного правила, кто проезжает первым, в учебнике и законе нет; но встречные машины должны разъезжаться, оставляя друг другу половину дороги (CGS §14-231), а на таком мосту это невозможно. Фура уже на мосту, поэтому ждёт тот, кто ещё не въехал: остановитесь перед мостом у правого края и не заезжайте на него, пока фура не съедет. Учебник: у узких мостов сбавляйте скорость, встречные машины там ближе друг к другу (стр. 22).",
+  "src": "CGS §14-231: «Drivers of vehicles proceeding in opposite directions shall pass each other to the right, and upon highways having width for not more than one line of traffic in each direction each driver shall give to the other at least one-half of the main-traveled portion of the highway as nearly as possible.»; стр. 22: «Narrow bridges and tunnels. Vehicles approaching each other are closer together.»",
+  "doubt": "Мостов на одну машину в банке нет: Q412 (знак Narrow Bridge), Q617 (парковка на мосту), Q741 (низкий мост) — не повтор. Знак: в cur/280-scene.png ромб ещё пустой; по ACCEPTED-NOTES поверх накладывается W5-3 ONE LANE BRIDGE — e на это опирается; если в кадре окажется W5-2 NARROW BRIDGE, заменить в e название знака (ключ не меняется: фура занимает мост почти целиком). Знаков W5-3 и Narrow Bridge в тексте учебника нет (стр. 50 упоминает мост только у шевронов; знак Narrow Bridge есть в банке, Q412). UNVERIFIED: правило «кто проезжает первым на мосту на одну машину» в законе CT и в учебнике не найдено; ключ из §14-231 и того, что фура уже на мосту. Скорость 30 по кадру. | v2: правило очерёдности на мосту на одну машину — UNKNOWN (нет ни в учебнике, ни в CGS ch248/249); ключ из §14-231 и того, что фура уже на мосту.",
+  "en": {
+   "q": "You are approaching a bridge. What do you do?",
+   "o": [
+    "Drive onto the bridge keeping to the right: if the truck also keeps to its edge, you will get past each other",
+    "Drive onto the edge of the bridge and stop there so the truck sees you are waiting",
+    "Stop before the bridge, let the truck through, then go",
+    "Slow down and keep going: the truck sees you and will stop by itself"
+   ]
+  },
+  "speed": 30,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 5,
+  "key": "D284",
+  "pic": 284,
+  "short": "Что верно?",
+  "q": "Вы поворачиваете направо. Оранжевая ладонь на пешеходном светофоре мигает. Что верно?",
+  "o": [
+   "При мигающей ладони начинать переход уже нельзя: она разрешает только закончить его",
+   "Ладонь мигает — значит, женщина опоздала, и теперь она должна пропустить вас",
+   "Женщина, которая уже на переходе, вправе закончить переход и дойти до тротуара",
+   "Ладонь относится и к вам: пока она мигает, поворачивать нельзя"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Пешеходный светофор — для пешеходов (CGS §14-299(c)), ваш сигнал — зелёный круг. Ладонь запрещает начинать переход, а пешеход, который начал его на «идите», должен дойти до тротуара или островка, пока ладонь мигает (§14-299(c)(2)). Пешеход, начавший переход, имеет преимущество перед всеми машинами, в том числе поворачивающими, пока не дойдёт до противоположного тротуара (§14-300(b)); учебник: пешеходу на переходе водитель уступает всегда (стр. 36). Поэтому ждите, пока женщина освободит переход, и поворачивайте.",
+  "src": "CGS §14-299(c): «pedestrians shall comply with such signals»; «(2) “Don't Walk” or upraised hand symbol: No pedestrian shall start to cross the roadway in the direction of such signal, but any pedestrian who has partially completed crossing on the walk signal shall proceed to a sidewalk or safety island while the flashing “Don't Walk” or flashing upraised hand symbol signal is showing.»; CGS §14-300(b): «A pedestrian started or starting across the highway or on any such crosswalk shall have the right-of-way over all vehicles, including those making turns, until such pedestrian has reached the opposite curb or safety zone.»; стр. 36: «Drivers must yield the right-of-way at all times to pedestrians who are in a marked or unmarked crosswalk.»",
+  "doubt": "Картинка №284. Ближайшие существующие: Q772 (правый поворот на зелёный, пожилой с тростью, ждать конца перехода), Q205 и Q161 (слепой на переходе при зелёном), прежний черновик D284 (выброшен как 5-й такой вопрос). Отличие: вопрос о значении мигающей ладони — в банке нет ни одного вопроса про пешеходный сигнал «идите/ладонь» (поиск «Walk/ладонь/человечек»: только HAWK Q589). Верные ответы — про сигнал (нельзя начинать; можно закончить), а не «ждать до конца перехода»; ловушки — «опоздала, значит, уступает она» и «ладонь и для водителя». UNVERIFIED: учебник CT пешеходный сигнал с ладонью не описывает (нашлась только стр. 36 «уступать на переходе»), опора на закон §14-299(c)(2) и §14-300(b). На неподвижной картинке «мигает» не видно — оно сказано в q (CHECK-281r-290: ладонь оранжевая). Сомнение по сцене: женщина на дальней части перехода и, похоже, идёт влево, почти вдоль полос «зебры»; головка пешеходного светофора на ближнем углу развёрнута к нам — какой именно переход она обслуживает, строго не читается. На ответ это не влияет. Скорость 10, правый поворотник (кадр 284-framed).",
+  "en": {
+   "q": "You are turning right. The orange hand on the pedestrian signal is flashing. Which are correct?",
+   "o": [
+    "With the hand flashing, nobody may start crossing: it only lets pedestrians finish",
+    "The hand is flashing, so the woman is late, and now she must let you go first",
+    "The woman already in the crosswalk may finish crossing and reach the curb",
+    "The hand also applies to you: while it is flashing, you may not turn"
+   ]
+  },
+  "speed": 10,
+  "signal": "R"
+ },
+ {
+  "action": "skip",
+  "type": "multi",
+  "exam": false,
+  "topic": 2,
+  "key": "D269",
+  "pic": 269,
+  "short": "Что верно?",
+  "q": "Машину оставили на загородной дороге без бордюра, как на картинке. Что верно?",
+  "o": [
+   "Колёса повёрнуты правильно: если машина покатится, она уйдёт с дороги на траву",
+   "Если бы машина стояла носом вверх по этому склону, колёса пришлось бы повернуть влево, к дороге",
+   "Стояночный тормоз всё равно нужен",
+   "С автоматом рычаг в положении P держит машину сам, а повёрнутые колёса страхуют: стояночный тормоз можно не включать"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "По учебнику на склоне колёса поворачивают резко к краю дороги или к бордюру: если машина покатится, она уйдёт от движения (стр. 37). Учебник не делит склон на подъём и спуск, поэтому и носом вверх колёса здесь повернули бы к обочине, а не к дороге. Стояночный тормоз включают всегда, а рычаг автомата ставят в P (на механике оставляют передачу): одно не заменяет другого (стр. 37).",
+  "src": "стр. 37: «When you park on a hill, turn your wheels sharply towards the side of the road or curb. This way, if your vehicle starts to roll downhill, it will roll away from traffic.»; «Always set your parking brake when you park. Leave the vehicle in gear if it has a manual transmission or in \"park\" if it has an automatic transmission.»; «If you must park on a roadway, park your vehicle as far away from traffic as possible.»",
+  "doubt": "v2: почти = Q599 (спуск, колёса к обочине). Предложено: картинку 269 отдать Q599 (рецензент B: подходит, противоречий нет). Ближайшие: Q599 (припарковались на спуске: колёса к обочине, тормоз, P — без картинки, по знаниям почти то же), Q71 (колёса на холме, без картинки), Q598 (выход из машины, стояночный тормоз). Новое только в том, что ответ надо прочитать по картинке (куда уклон, куда смотрят колёса), и в ловушке «на подъёме — к дороге». Честно: риск повтора Q599 высокий; если рецензент сочтёт повтором — action skip, а картинку 269 поставить на Q599 (у него нет картинки). UNVERIFIED: закон CT о колёсах на склоне в sources не найден, ответ по учебнику. Картинка: вид сбоку без панели — speed/signal = null. Машина носом влево и вниз, видим левый бок; протектор переднего колеса виден у заднего края шины — колёса вправо, к обочине (проверено по cur/269-side.png, отражённой v2). На 375 px поворот колёс мог читаться слабо (CHECK v1) — проверить в кадре. Попутно: в PLAN-SITUATIONS №257 «колёса от бордюра» на подъёме — учебник CT так не делит, UNRESOLVED.",
+  "en": {
+   "q": "A car was left on a rural road with no curb, as shown in the picture. Which are correct?",
+   "o": [
+    "The wheels are turned correctly: if the car rolls, it will go off the road onto the grass",
+    "If the car were parked facing uphill on this slope, the wheels would have to be turned left, toward the road",
+    "The parking brake is still needed",
+    "With an automatic, P holds the car by itself and the turned wheels are a backup: the parking brake can be left off"
+   ]
+  },
+  "speed": null,
+  "signal": null
+ },
+ {
+  "action": "skip",
+  "type": "order",
+  "exam": false,
+  "topic": 2,
+  "key": "D257",
+  "pic": 257,
+  "short": "Расставьте действия",
+  "q": "(Только если картинку переделают: машина носом вниз по склону, колёса к бордюру.) Вы паркуетесь на спуске у бордюра. Расставьте действия (нажимайте шаги по порядку).",
+  "o": [
+   "Остановиться у правого бордюра, не дальше 12 дюймов от него",
+   "Повернуть передние колёса резко к бордюру",
+   "Включить стояночный тормоз и поставить рычаг в «парковку»",
+   "Проверить движение сзади и выйти со стороны тротуара"
+  ],
+  "e": "Учебник: на холме колёса поворачивают резко к краю дороги или бордюру — если машина покатится, она уйдёт от движения; стояночный тормоз включают всегда, рычаг — в «парковку» (на механике оставляют передачу); перед тем как открыть дверь, проверяют движение и по возможности выходят со стороны тротуара (стр. 37). Правые колёса — не дальше 12 дюймов от бордюра, если это безопасно (CGS §14-251(a)). Порядок шагов учебник не нумерует.",
+  "src": "стр. 37: «When you park on a hill, turn your wheels sharply towards the side of the road or curb. This way, if your vehicle starts to roll downhill, it will roll away from traffic.»; «Always set your parking brake when you park.»; «Check traffic before you open the door. Get out of the vehicle on the curbside if you can.»; CGS §14-251(a): «be within a distance of twelve inches from the curb»",
+  "doubt": "ПРОПУСК. Картинка №257 (вид сбоку, принята v2): машина носом ВВЕРХ по склону, передние колёса повёрнуты ОТ бордюра. Это противоречит учебнику CT (стр. 37: на холме колёса «sharply towards the side of the road or curb», подъём и спуск не различаются) и ключам Q71 («повернуть к бордюру», в пояснении «учебник не разделяет подъём и спуск») и Q599. Закона CT о положении колёс нет (поиск по CGS ch246/248/249: пусто). «От бордюра на подъёме» — правило других штатов; если учить ему, ученик ответит на экзамене DMV против учебника, а если взять ключ учебника, картинка покажет «неправильную» машину. Повтор тоже есть: Q71, Q599 (спуск: колёса, тормоз, «парковка»), Q598 (выход из припаркованной машины: тормоз, «парковка», дверь); порядок по парковке в банке — только D255 (выезд). Варианты для основной сессии: (1) не использовать №257; (2) правка ChatGPT — машина носом вниз, колёса к бордюру, тогда годится черновик order выше (он близок к Q599 по смыслу, отличается форматом «по порядку»; UNVERIFIED: учебник порядок не задаёт, шаг «тормоз и парковка» объединён, чтобы не спорить, что раньше). Скорость/поворотник: вид сбоку без панели.",
+  "en": {
+   "q": "(Only if the picture is redone: car facing downhill, wheels turned to the curb.) You are parking downhill at a curb. Put the actions in order (tap the steps in order).",
+   "o": [
+    "Stop at the right curb, no more than 12 inches from it",
+    "Turn the front wheels sharply toward the curb",
+    "Set the parking brake and shift into park",
+    "Check traffic behind and get out on the curb side"
+   ]
+  },
+  "speed": 0,
+  "signal": "-"
+ }
+]
