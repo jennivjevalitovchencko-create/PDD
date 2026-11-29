@@ -168,7 +168,7 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
   if([5,6,8,9,10,12,13,14,37,192,193,212,331,648].includes(+id))assert(o.plain&&q.pw===1,'Batch 5 sign picture without the dashboard '+id);
   if([4,7,17,63,74,86,87,88,89,91,93,96,101,125,127,128,133,136,137,142,159,161,164,167,178,191,194,281,303,466,484,498,501,550,560,561,609,610,611,613,614,618,619,643,650].includes(+id)&&!F6.has(+id)&&!B62.has(+id))assert.equal(a.QV[id],'2026-11-22-img','Batch 6 progress reset '+id); // items 53-92 + 100 (22.11); shared pictures: Q17=Q86, Q194=Q7, Q4=Q191=Q74
   if(+id===466)assert(o.plain&&q.pw===1,'Batch 6 top view without the dashboard 466');
-  if(B7.has(+id)){if(!F11.has(+id))assert.equal(a.QV[id],'2026-11-26-img','Batch 7 progress reset '+id);
+  if(B7.has(+id)){if(!F11.has(+id))assert.equal(a.QV[id],+id===708?'2026-11-29-img':'2026-11-26-img','Batch 7 progress reset '+id); /* Q708: picture 120 v8 in «Версия 64» → newer mark */
    assert.equal(d[0],'q'+id,'Batch 7 own scene '+id);
    const app=path.join(__dirname,'../editorial/img/driver-view/app/q'+id+'.jpg');assert(fs.existsSync(app)&&imgs['q'+id]==='data:image/jpeg;base64,'+fs.readFileSync(app).toString('base64'),'Batch 7 scene copy in app/ '+id);
    assert.equal(!!o.plain,B7P.has(+id),'Batch 7 close-ups without the dashboard (155–158, 160) '+id);
@@ -492,3 +492,6 @@ const f12=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fix
  assert(a.Q[247][1].length===6&&a.Q[584][1].length===5,'Q247 six options, Q584 five');
  for(const [id,t] of [[32,'это требование знака, а не совет (учебник, стр. 48)'],[320,'это требование знака, а не совет (учебник, стр. 48)'],[242,'грузовики и автобусы, часто набирают скорость (учебник, стр. 24)'],[414,'грузовики и автобусы, часто набирают скорость (учебник, стр. 24)']])assert(String(a.Q[id][3]).includes(t),'fixes-11 sign explanation '+id);}
 console.log('PASS: fixes-11 section C + batch 62 pictures (No.58, 188–209, 211) + new questions C205–C211 (Версия 62), photo section «Вопросы с картинками» (Версия 61), rule-map fixes, new questions N1-N11 and extra topic G1, G2, G4, G5, parking 30 ft (law), driver-view pictures Q65/Q68/Q213/Q294 + 13 R questions (16:10, high/low beam icons) + 9 list pictures 2026-11-18 (Q99 top view) + release 3 (Q90, Q195, Q196, Q197, Q647; speedometer marks) + batch 6 (45 questions: items 53-92 + 100, Q466 top view, texts Q87/Q17/Q561), questions, IDs, keys, new right-of-way scenario questions and schemes, crash scenario questions C1/C2 and their theory, right-of-way review edits and progress reset, exam pools, NaN UI guard, repeat list, malformed/valid topic progress and storage preservation.');
+// Версия 64 (29.11i): Q708 gets picture No.120 v8 (truck on the far side, waving; one straight centre line), progress reset once
+{const J=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/img/driver-view/question-texts.json'),'utf8')).texts;
+ assert(J[708].picture.startsWith('Картинка №120 v8 ')&&a.QV[708]==='2026-11-29-img'&&a.DV[708][0]==='q708'&&a.DV[708][4]==='q708r','Q708 picture 120 v8');}
