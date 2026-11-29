@@ -9,7 +9,7 @@ function load(saved={}){
  const storage={...saved};
  const c={console,Math,Date,JSON,Set,Map,Array,Number,String,Boolean,Promise,window:{scrollTo:()=>{}},navigator:{},document:{documentElement:{dataset:{}},getElementById:()=>el(),querySelector:()=>el(),querySelectorAll:()=>[]},localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>{storage[k]=v},removeItem:k=>{delete storage[k]}}};
  vm.createContext(c);
- vm.runInContext(script.replace(/go\('home'\);\s*$/,'')+';globalThis.audit={Q,RT,ALL,EXQ,SIGNQ,MQ,W,R,QV,DV,DVI,CD,SG3,GT,FT,SP,SYN,APP_VER,VER,openTopics:()=>go("sign"),PCQ,pcv,pcm,hm2,TP,app,quiz,ans,start,tmode,tids,DUP,getS:()=>S};',c,{timeout:10000});
+ vm.runInContext(script.replace(/go\('home'\);\s*$/,'')+';globalThis.audit={Q,RT,ALL,EXQ,SIGNQ,MQ,W,R,QV,DV,DVI,CD,SG3,GT,FT,SP,SYN,APP_VER,VER,openTopics:()=>go("sign"),PCQ,PCX,pcv,pcm,hm2,TP,app,quiz,ans,start,tmode,tids,DUP,getS:()=>S};',c,{timeout:10000});
  return {a:c.audit,storage};
 }
 const {a}=load();
@@ -17,7 +17,7 @@ const {a}=load();
 const FIXED=new Set(fs.readdirSync(path.join(__dirname,'../editorial/rules')).filter(f=>/^fixes-\d+\.json$/.test(f)).flatMap(f=>JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules',f),'utf8'))).filter(x=>x.action==='edit'&&(x.q||x.o||x.m||x.e)).map(x=>x.id));
 const F11=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-11.json'),'utf8')).map(x=>x.id)); // fixes-11 (29.11, «Версия 62», section C of the German review): re-edited questions carry the newer mark 2026-11-29-fix
 assert.equal(a.Q.length,792); // 786 + 6 new questions fixes-11 C205–C209, C211 (new-11.json, pictures 205–209, 211; ids 786–791, appended after the fixes-10 block) // 701 + 85 new questions fixes-10 (F113–F162 for the driver-view pictures 113–162, ids 701–749; S01–S40 without pictures, ids 750–785; appended last) // 655 + 42 new questions R1–R42 (new-questions-2026-11-09b.json) + 4 manual signs 2026-11-23 (ids 697-700, appended last)
-assert.equal(a.EXQ.length,294); // 2026-11-29: +4 new single-choice questions C205–C208 (C209, C211 have several correct answers and stay out of the exam, like every multi-answer question); 2026-11-25: +41 of the 49 picture questions of fixes-10 and +28 of the 36 questions without pictures (the rest stay out: Полезно знать, law-only exam:false or true/false → xt); 2026-11-23: the 17 «Какой знак означает…» questions about signs not in the CT manual (Q402–Q418) left the exam (user: as in the real test); 2026-11-21: Q113 has one correct answer (Move Over by law, fixes-5) and joins the exam; 2026-11-21: Q634 key fixed to one answer, so it joins the exam; +21 single-choice R-questions; 2026-11-15: single-choice picture questions join the exam (Q636, Q646, Q675), sign-group questions stay out
+assert.equal(a.EXQ.length,293); // Версия 63: Q174 → DUP (near-repeat of Q105), out of the pools; // 2026-11-29: +4 new single-choice questions C205–C208 (C209, C211 have several correct answers and stay out of the exam, like every multi-answer question); 2026-11-25: +41 of the 49 picture questions of fixes-10 and +28 of the 36 questions without pictures (the rest stay out: Полезно знать, law-only exam:false or true/false → xt); 2026-11-23: the 17 «Какой знак означает…» questions about signs not in the CT manual (Q402–Q418) left the exam (user: as in the real test); 2026-11-21: Q113 has one correct answer (Move Over by law, fixes-5) and joins the exam; 2026-11-21: Q634 key fixed to one answer, so it joins the exam; +21 single-choice R-questions; 2026-11-15: single-choice picture questions join the exam (Q636, Q646, Q675), sign-group questions stay out
 const B8M={163:83,164:606,165:607,166:302,167:84,168:66,169:285,170:278,171:500,172:131,173:496,174:495,175:499,176:141,177:182,178:60,179:121,180:122,181:615,182:617,183:526,184:153,185:563,186:497,187:177},B8=new Set(Object.values(B8M));
 const B62M={58:63,188:299,189:483,190:586,191:62,192:94,193:98,194:102,195:105,196:301,197:604,198:751,199:761,200:764,201:766,202:769,203:772,204:778,205:786,206:787,207:788,208:789,209:790,211:791},B62=new Set([...Object.values(B62M),174,598]); // batch 62 (29.11): picture No. → question (No.58 replaces the Q63 scene; 205–211 → new questions C205–C209, C211); Q174 shares No.195 with Q105, Q598 shares the Q485 picture; mark 2026-11-29-img // batch 8 (27.11): picture No. → old exam question; these questions carry the newer picture mark 2026-11-27-img instead of their fixes-* mark
 assert.equal(a.SIGNQ.length,58); // +4 manual signs 2026-11-23
@@ -217,7 +217,11 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
    assert(a.RT[d.topic].ids.includes(id)&&a.RT.filter(r=>(r.ids||[]).includes(id)).length===1,'new-11 one topic '+d.key);
    assert(a.MQ.includes(id)&&a.ALL.includes(id),'new-11 in practice pools '+d.key);
    assert.equal(a.EXQ.includes(id),d.m.length===1,'new-11 exam pool: single-choice only '+d.key);
-   const L=d.o.map(x=>x.length),c=Math.max(...d.m.map(i=>L[i])),w=Math.max(...L.filter((_,i)=>!d.m.includes(i)));assert(c<w,'new-11: the correct option is not the longest (user 29.11) '+d.key);});}
+   });
+  // user 29.11: the correct option must not stand out by length — neither always the longest nor always the shortest (checker v62: a strict per-question rule is a reverse hint), so check the share over the block
+  const LL=N11.filter(d=>d.m.length===1).map(d=>{const L=d.o.map(x=>x.length),c=L[d.m[0]],w=L.filter((_,i)=>i!==d.m[0]);return c>Math.max(...w)?1:c<Math.min(...w)?-1:0});
+  assert(LL.filter(x=>x===1).length<=LL.length/3&&LL.filter(x=>x===-1).length<=LL.length/2,'new-11: correct option not mostly the longest or the shortest');
+  assert(N11.filter(d=>d.m.length>1).every(d=>d.exam===false&&a.Q[786+N11.indexOf(d)].xt===1),'new-11: multi-answer questions marked exam:false (xt)');}
  const sw=fs.readFileSync(path.join(__dirname,'../sw.js'),'utf8'),m=sw.match(/const C='([^']*)',P=(\[[^\]]*\]);\/\*PRE\*\//);
  assert(m,'sw.js precache marker');const P=JSON.parse(m[2]);
  assert.deepEqual(P,Object.keys(a.DV).map(id=>DVP[id]),'sw.js precaches every driver-view picture');
@@ -360,14 +364,16 @@ assert(script.includes("${VER()}</p>`;window.scrollTo(0,0)}")&&(script.match(/\$
  for(const e of f10.filter(x=>x.action==='edit'))assert(e.id<701,'fixes-10 edits touch old questions only');}
 // Версия 61 (user 2026-11-28): section «Вопросы с картинками» — every question with a scene picture (q.sc: DV photos — driver's view, top-down, close-up — and drawn schemes) that the app shows anywhere (practice pool ALL or a topic), without the DUP duplicates; built automatically; only a home tile, not a GT topic
 {const P=a.PCQ(),VIS=new Set(a.ALL);a.GT.forEach((_,i)=>a.tids(i).forEach(x=>VIS.add(x)));
- const EXP=a.Q.map((q,i)=>(q.dv===1||q.sc===1&&String(q[4]||'').startsWith('data:image/svg+xml'))&&VIS.has(i)&&!a.DUP.includes(i)?i:-1).filter(i=>i>=0);
+ const EXP=a.Q.map((q,i)=>(q.dv===1||q.sc===1&&String(q[4]||'').startsWith('data:image/svg+xml'))&&VIS.has(i)&&!a.DUP.includes(i)&&![598,17,202].includes(i)?i:-1).filter(i=>i>=0);
  assert.equal(P.length,new Set(P).size,'Photo section: no duplicates');
  assert.deepEqual([...P],[...EXP],'Photo section = every visible DV picture or drawn scheme, minus DUP');
- assert(Object.keys(a.DV).every(id=>P.includes(+id)||!VIS.has(+id)||a.DUP.includes(+id)),'Every visible DV picture is in the section (new pictures join automatically)');
+ assert(Object.keys(a.DV).every(id=>P.includes(+id)||!VIS.has(+id)||a.DUP.includes(+id)||[598,17,202].includes(+id)),'Every visible DV picture is in the section (new pictures join automatically)');
  assert(P.includes(200),'Drawn scheme Q200 included');
  for(const id of [4,5,6,7,15,17,18,64,68,74])assert(!P.includes(id),'Hidden or duplicate question stays out '+id);
- const pic=i=>(a.Q[i][4].match(/[?&]v=(\w+)/)||[])[1]||a.Q[i][4],seen={};for(const i of P){const k=pic(i);assert(!seen[k]||seen[k]===37&&i===331,'Same picture twice: '+seen[k]+'='+i);seen[k]=i} // Q37/Q331: one sign, two different questions (meaning / group)
- assert.equal(P.length,219,'Photo section size 29.11 (snapshot: update when pictures are added)'); // 28.11: 194; batch 62 (29.11): +25 (Q63 already had a picture)
+ const md5=s=>require('crypto').createHash('md5').update(s).digest('hex'),pic=i=>{const s=String(a.Q[i][4]);return s.startsWith('img/')?md5(fs.readFileSync(path.join(__dirname,'..',s.split('?')[0]))):md5(s)},seen={};for(const i of P){const k=pic(i);assert(!seen[k]||seen[k]===37&&i===331,'Same picture twice (file content): Q'+seen[k]+'=Q'+i);seen[k]=i} // Версия 63 (checker v62): compare file contents, not the ?v= mark; Q37/Q331: one sign, two different questions (meaning / group)
+ assert(a.DUP.includes(174)&&!a.ALL.includes(174)&&!a.EXQ.includes(174),'Q174 is a DUP of Q105');
+ assert.deepEqual([...a.PCX],[598,17,202]);for(const i of a.PCX)assert(!P.includes(i)&&P.some(j=>pic(j)===pic(i)),'Q'+i+' reuses a picture shown once in the section');assert(a.ALL.includes(598),'Q598 stays in practice');
+ assert.equal(P.length,216,'Photo section size 29.11 (snapshot: update when pictures are added)'); // Версия 63: −3 (Q174 DUP; Q598, Q202 share a file with Q485, Q531; Q17 = Q86 was already hidden) // 28.11: 194; batch 62 (29.11): +25 (Q63 already had a picture)
  assert.deepEqual([...a.GT.map(g=>g.n)],['Формы и цвета','Регулирующие знаки (Regulatory)','Предупреждающие знаки (Warning)','Указатели и услуги (Guide)','Дорожные работы и переезды',...a.RT.slice(0,23).map(t=>t.n),'Дополнительные знаки (не из учебника)','Исправность машины'],'GT topics and indexes unchanged (progress th/d keys)');
  assert.equal(a.GT.length,30);assert(!a.GT.some(g=>/картинк/i.test(g.n)),'Photo section is not a GT topic');
  const saved={qv:JSON.stringify(a.QV),th:'[0,5,29]',d:'[1,6]',r:JSON.stringify({[P[0]]:1,[P[1]]:0,[P[2]]:1}),w:JSON.stringify([P[1]])},Lo=load(saved),b=Lo.a,n=P.length;

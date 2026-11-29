@@ -126,7 +126,7 @@
  {
   "action": "new",
   "type": "multi",
-  "exam": true,
+  "exam": false,
   "topic": 21,
   "key": "C209",
   "pic": 209,
@@ -158,7 +158,7 @@
  {
   "action": "new",
   "type": "multi",
-  "exam": true,
+  "exam": false,
   "topic": 16,
   "key": "C211",
   "pic": 211,
