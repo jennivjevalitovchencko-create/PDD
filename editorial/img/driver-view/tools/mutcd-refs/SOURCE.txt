@@ -11,3 +11,5 @@ MUTCD_E5-1-oneline — the «EXIT» word and the arrow of File:MUTCD_E5-1.svg re
 to match the one-line overhead sign of the accepted scene No.187.
 Added 2026-11-29 (pictures No.201, 206, 209; same source, all "Public domain" via the Commons API): MUTCD_R6-1 (ONE WAY, arrow left), MUTCD_R4-7 (Keep Right), MUTCD_I-13 (Emergency Notification System, sample number 1-800-555-5555).
 Added 2026-11-29 (situation pictures No.239, 240; same source, all "Public domain" via the Commons API, 960-px thumbnails): MUTCD_R5-1 (DO NOT ENTER), MUTCD_R3-2 (No Left Turn).
+Added 2026-11-29f (situation pictures No.272, 285; same source, all "Public domain" via the Commons API, 960-px thumbnails): MUTCD_W11-2 (Pedestrian), MUTCD_W7-1 (Hill, truck),
+MUTCD_W7-3P («9% GRADE», two lines) and MUTCD_W7-3P-oneline — the two text lines of File:MUTCD_W7-3P.svg put on one line (scaled 1.25) on a panel widened with a text-free column of the same sign, to match the wide plaque of scene No.272.

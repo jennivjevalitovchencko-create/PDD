@@ -1,0 +1,613 @@
+[
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 3,
+  "key": "D258",
+  "pic": 258,
+  "short": "Что вы сделаете?",
+  "q": "Ночь, загородная дорога через лес: по одной полосе в каждую сторону, двойная жёлтая. У вас включён дальний свет, скорость около 40 миль/ч. Впереди дорога плавно уходит влево, и из-за поворота на встречной полосе виден растущий свет фар. Самой машины пока не видно, но, судя по яркости, она уже ближе 150 м. Что вы сделаете?",
+  "o": [
+   "Сразу переключиться на ближний, не дожидаясь, пока машина покажется",
+   "Оставить дальний, пока не увидите саму машину: пока она за поворотом, она вас не слепит",
+   "Оставить дальний, но сместиться к правому краю полосы",
+   "Перейти на габаритные огни"
+  ],
+  "m": [
+   0
+  ],
+  "e": "Закон требует переключиться на ближний свет, когда вы приближаетесь к встречной машине ближе чем на 500 футов (около 150 м) (CGS §14-96u(1)); учебник называет расстояние «примерно один квартал» (стр. 38). Свет фар за поворотом показывает, что машина уже близко: переключайтесь сразу, ослеплённый водитель вас плохо видит и может уйти в вашу полосу. Сдвиг к краю не убирает слепящий дальний свет. Габаритные огни предназначены только для стоянки: ехать с ними нельзя (стр. 38).",
+  "src": "стр. 38: «Dim your high beams whenever you come within about a one-block distance of an oncoming vehicle.»; «Do not drive at any time with only your parking lights on. Parking lights are for parking only.»; «You must be able to stop within the distance you can see with your headlights.»; стр. 26: «Dim your lights for oncoming traffic.»; CGS §14-96u(1): «Whenever a driver of a vehicle approaches an oncoming vehicle within five hundred feet, such driver shall use a distribution of light, or composite beam, so aimed that the glaring rays are not projected into the eyes of the oncoming driver.»",
+  "doubt": "Ближайшие существующие: Q4, Q74, Q191 (встречная машина не переключила свет), Q182 (злость на дальний свет), Q141 (мотоцикл и дальний свет). Все про встречную машину, которая уже видна; здесь, наоборот, машины ещё нет, видно только пятно света, и решать надо самому. Не повтор. Расхождение закона и учебника (500 футов против «примерно квартала») — одной фразой в e. UNVERIFIED: учебник не говорит прямо про свет за поворотом, вывод сделан из закона (500 футов) и правила остановки в пределах видимого. Эталонная сборка: индикатор дальнего света на панели не горит (frame.cjs его не умеет, ACCEPTED-NOTES/CHECK 258). | v2 29.11f: переведён в один верный ответ (баланс single/multi).  | v3 29.11f (рецензия): в q «ближе 150 м»; варианты 2,3 без двоеточий; фраза про скорость из e убрана",
+  "en": {
+   "q": "Night, a rural wooded road, one lane each way, double yellow. Your high beams are on, speed about 40 mph. The road curves gently left and a growing glow of headlights shows on the oncoming lane around the bend. The car itself is not yet visible. What do you do?",
+   "o": [
+    "Switch to low beams at once, without waiting for the car to appear",
+    "Keep the high beams until you see the car itself: while it is behind the bend, your lights do not blind it",
+    "Keep the high beams but move to the right edge of your lane",
+    "Switch to parking lights"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 11,
+  "key": "D261",
+  "pic": 261,
+  "short": "Как вы поступите?",
+  "q": "Зима, пасмурно, загородная дорога с одной полосой в каждую сторону, снег на обочинах, на полосе местами снег. В 40 м впереди в вашей полосе медленно едет оранжевый снегоочиститель с мигающими жёлтыми огнями, из-под него летят соль и снег. Встречная полоса свободна. Вы едете около 30 миль/ч. Как вы поступите?",
+  "o": [
+   "Держать три секунды, как на сухой дороге: снегоочиститель едет медленно, значит, неожиданно он не затормозит",
+   "Подтянуться к нему вплотную и ехать по расчищенному следу: там лучшее сцепление и вы всё видите",
+   "Держать дистанцию не менее четырёх секунд: дорога скользкая, а снег из-под плуга ухудшает обзор",
+   "Включить дальний свет, чтобы лучше видеть дорогу сквозь снежную пыль, и держать обычную дистанцию"
+  ],
+  "m": [
+   2
+  ],
+  "e": "На скользкой дороге нужна дистанция в четыре секунды, а не три: тормозной путь длиннее (стр. 21). Плохая видимость тоже требует увеличить дистанцию (стр. 21), а снег и соль из-под плуга как раз ухудшают обзор, поэтому приближаться вплотную нельзя. Дальний свет при снеге даёт блики и обзор ухудшает (стр. 38). Ехать нужно, как только пошёл снег, медленнее обычного (стр. 25).",
+  "src": "стр. 21: «Slippery Roads. Because you need more distance to stop your vehicle on slippery roads, you must leave more space in front of you.»; «Low Visibility. When it is hard for you to see ahead because of darkness or bad weather, you need to increase your following distance.»; стр. 38: «Use the low beams in fog or when it is snowing or raining hard. Light from high beams will reflect back, causing glare and making it more difficult to see ahead.»; стр. 25: «Slow down at the first sign of rain, snow, or sleet.»",
+  "doubt": "Снегоочистителей в банке нет (поиск по «снегоочист/плуг/соль» пуст). Ближайшие: Q121 (скорость на укатанном снегу), Q122 (лёд на мосту), Q262 (что делает дорогу скользкой), Q467 (ливень). Учебник про снегоочистители не пишет; для обгона плуга нет прямой нормы (закон разрешает обгон медленной техники в зоне запрета при безопасности, CGS §14-234(b)), поэтому вопрос не про обгон, а про дистанцию. UNVERIFIED: «четыре секунды» применено к скользкой дороге по стр. 21 (оно есть прямо), к плугу — по аналогии. На картинке снег не падает: вариант с дальним светом держится на фразе «летят соль и снег».",
+  "en": {
+   "q": "Winter, overcast, a rural road with one lane each way, snow on the shoulders and patches of snow in the lane. 40 m ahead in your lane a slow orange snowplow with flashing yellow lights is throwing salt and snow. The oncoming lane is clear. You are driving about 30 mph. What do you do?",
+   "o": [
+    "Keep three seconds, as on a dry road: the plow is slow, so it will not brake suddenly",
+    "Close up right behind it and drive in the cleared track: best grip and you see everything",
+    "Keep a following distance of at least four seconds: the road is slippery and the snow from the plow reduces visibility",
+    "Switch on high beams to see through the snow dust better and keep your usual distance"
+   ]
+  },
+  "speed": 30,
+  "signal": "-"
+ },
+ {
+  "action": "skip",
+  "type": "multi",
+  "exam": false,
+  "topic": 16,
+  "key": "D262",
+  "pic": 262,
+  "short": "Что нужно сделать?",
+  "q": "Ясный день, тихая жилая улица с одной полосой в каждую сторону, встречных нет. У правого бордюра стоят припаркованные машины. Справа на газоне у тротуара играют двое детей, у самого края тротуара лежит мяч. Вы едете около 20 миль/ч. Что нужно сделать?",
+  "o": [
+   "Проехать, не меняя скорости: дети играют на газоне, мяч лежит на тротуаре, а не на проезжей части, и вы ничему не мешаете",
+   "Убрать ногу с газа и приготовиться остановиться: мяч может выкатиться, а за ним выбежит ребёнок",
+   "Держаться дальше от тротуара и припаркованных машин, если места достаточно и встречных нет",
+   "Остановиться и ждать, пока дети уйдут с газона: проезжать мимо них, пока они у дороги, нельзя"
+  ],
+  "m": [
+   1,
+   2
+  ],
+  "e": "Дети — самые непредсказуемые пешеходы, и их труднее всего заметить (стр. 16). Мяч у края тротуара — сигнал, что ребёнок может выбежать за ним, поэтому снижайте скорость заранее и будьте готовы остановиться. Если места достаточно, дайте пешеходам, детям и припаркованным машинам больше места (стр. 22). Останавливаться насовсем не требуется, пока никто не вышел на дорогу, но закон требует должной осторожности, чтобы не наехать на пешехода (CGS §14-300d).",
+  "src": "стр. 16: «Children are often the least predictable pedestrians and the most difficult to see.»; стр. 22: «Give extra space to pedestrians, bicycles and especially children. They can move into your path quickly and without warning.»; «Keep extra space between your vehicle and parked cars.»; CGS §14-300d: «each operator of a vehicle shall exercise due care to avoid colliding with any pedestrian or person propelling a human powered vehicle»",
+  "doubt": "Ближайшие существующие: Q196 (мяч уже выкатился на проезжую часть между машинами, детей не видно), Q164 (школьная зона, мигающие огни), Q214 (задний ход, ребёнок сзади). Отличие D262: мяч ещё на краю тротуара, дети видны на газоне, верные ответы — снижение скорости и боковой запас; «слишком осторожный» неверный вариант — полная остановка. Q196 по сути про то же самое: если пользователь сочтёт повтором, D262 можно отдать как вторую картинку к Q196. Допущение: ограничение скорости на знаке не названо (25 миль/ч в q нет).",
+  "en": {
+   "q": "A clear day, a quiet residential street, one lane each way, no oncoming traffic. Parked cars line the right curb. On the lawn by the sidewalk on the right two children are playing and a ball lies at the very edge of the sidewalk. You are driving about 20 mph. Which are correct?",
+   "o": [
+    "Drive on without changing speed: the children are on the lawn, the ball is on the sidewalk, not on the road, and you bother nobody",
+    "Take your foot off the gas and be ready to stop: the ball may roll out and a child may run after it",
+    "Keep farther from the sidewalk and the parked cars if there is room and no oncoming traffic",
+    "Stop and wait until the children leave the lawn: you must not pass them while they are near the road"
+   ]
+  },
+  "speed": 20,
+  "signal": "-",
+  "skip": "29.11f пользователь «на всё да»: выброшен по рецензии; картинка 262 → Q196 (повтор Q196)"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 13,
+  "key": "D264",
+  "pic": 264,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, загородная дорога: по одной полосе в каждую сторону, двойная сплошная жёлтая, обочина узкая. В 30 м впереди в вашей полосе рядом едут два велосипедиста в шлемах. Навстречу в 150 м едет машина. Вы едете около 40 миль/ч. Как вы поступите?",
+  "o": [
+   "Обогнать их сейчас, не выезжая из своей полосы: они держатся у края, и места хватит",
+   "Сбавить скорость, ехать за ними, пока встречная не проедет, затем обогнать с запасом от 3 футов",
+   "Ехать за ними до конца двойной линии: на двойной сплошной жёлтой обгонять велосипедистов запрещено",
+   "Обогнать сейчас, заехав за двойную жёлтую: встречная ещё в 150 м, а велосипедистов там обгонять можно"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Обгонять велосипедистов можно даже в зоне запрета обгона, но только если это безопасно, при хорошем обзоре и не мешая встречным (CGS §14-234(b); учебник, стр. 17). Между машиной и велосипедом должно быть не меньше трёх футов (CGS §14-232(a); стр. 17). Двое рядом занимают заметную часть полосы, поэтому, не выезжая на встречную, трёх футов не оставить, а встречная в 150 м при ваших 40 миль/ч будет рядом через несколько секунд. Учебник советует решать опасности по очереди: замедлиться, пропустить встречную и только потом обгонять (стр. 22).",
+  "src": "стр. 17: «When approaching or passing a bicyclist slow down and pass only when you are able to give a minimum of three feet distance between your vehicle and the bicycle.»; «You may pass slow moving vehicles, including bicyclists, in a no passing zone if you can make the maneuver safely.»; стр. 22: «if you are overtaking a bicycle and an oncoming vehicle is approaching, slow down and let the vehicle pass first so that you can give extra room to the bicycle.»; CGS §14-234(b): «The driver of a vehicle may overtake and pass, in a marked no-passing zone, pedestrians, parked or standing vehicles, animals, bicycles»",
+  "doubt": "Ближайшие существующие: Q731 (два велосипедиста рядом, встречная в 200 футах, осевая прерывистая), Q501 (велосипедист, двойная сплошная, можно ли обогнать), Q98 (зазор 2,5 фута), Q197 (встречная не даёт три фута), Q715. Почти повтор Q731+Q501 вместе: D264 их объединяет (двойная сплошная + двое рядом + встречная) и добавляет ловушку «на двойной обгонять нельзя». Если пользователь считает это копией — лучше отдать картинку к Q731 (там картинка уже есть) или оставить D264 как multi. UNVERIFIED: правило про двух велосипедистов рядом (CGS §14-286b) в sources не искалось; в вопросе оно не используется. | v2 29.11f: переведён в один верный ответ (баланс single/multi). Ссылка исправлена: разрешение обгона в зоне запрета — §14-234(b), не §14-232(b) (это про свободную встречную). | v3 29.11f (рецензия): src §14-234(b)",
+  "en": {
+   "q": "A clear day, a rural road: one lane each way, double solid yellow, narrow shoulder. 30 m ahead two helmeted cyclists ride side by side in your lane. An oncoming car is 150 m away. You are driving about 40 mph. What do you do?",
+   "o": [
+    "Pass them now without leaving your lane: they keep to the edge and there is enough room",
+    "Slow down and follow them until the oncoming car passes, then pass leaving at least 3 feet",
+    "Stay behind them to the end of the double line: passing cyclists on a double solid yellow is forbidden",
+    "Pass now, crossing the double yellow: the oncoming car is still 150 m away, and passing bicyclists there is allowed"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 16,
+  "key": "D265",
+  "pic": 265,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, городская улица с одной полосой в каждую сторону, встречных нет. Справа у остановки стоит городской автобус с включённым левым поворотником. Перед автобусом, из-за его передней части, на проезжую часть выходит человек (пешеходного перехода здесь нет). Вы едете около 20 миль/ч. Как вы поступите?",
+  "o": [
+   "Сбавить скорость, приготовиться остановиться и пропустить человека: из-за автобуса его почти не было видно",
+   "Ехать дальше: пешеход идёт вне перехода, значит, уступать должен он",
+   "Сместиться к осевой и проехать мимо, не снижая скорости: автобус не успеет выехать, пока вы рядом",
+   "Уступить автобусу, если он тронется от остановки: у него включён поворотник"
+  ],
+  "m": [
+   0,
+   3
+  ],
+  "e": "Человек, который выходит на проезжую часть из-за автобуса, вам почти не виден, а водитель обязан проявлять должную осторожность, чтобы не наехать на пешехода, даже когда тот идёт вне перехода (CGS §14-300d). Поэтому сбавьте скорость и будьте готовы остановиться (стр. 16, 22). Автобус, который в вашем направлении подаёт сигнал, чтобы вернуться в поток, нужно пропустить (CGS §14-247b; учебник, стр. 18).",
+  "src": "CGS §14-247b: «The driver of a vehicle shall yield the right-of-way to a motor bus traveling in the same direction when such motor bus gives an appropriate signal in the manner provided in section 14-244 to reenter the flow of traffic.»; стр. 18: «Drivers are required to yield the right of way to a bus traveling in the same direction when the bus appropriately signals.»; стр. 22: «Keep extra space between your vehicle and parked cars. Someone could step out from a parked vehicle or from between vehicles or a parked vehicle could also pull out.»; CGS §14-300d: «each operator of a vehicle shall exercise due care to avoid colliding with any pedestrian or person propelling a human powered vehicle»",
+  "doubt": "Ближайшие существующие: Q529 (автобус со включённым поворотником, уступить), Q728 (автобус на остановке, из него выходят люди), Q196. D265 объединяет оба правила и добавляет ловушку «пешеход вне перехода должен уступить сам» (CGS §14-300b велит пешеходу вне перехода уступать, но §14-300d всё равно требует должной осторожности от водителя). Если пользователь сочтёт Q529+Q728 достаточными — D265 не обязателен. UNVERIFIED: учебник стр. 16, 22 про человека из-за автобуса напрямую не пишет (аналогия с Q728, там ссылка на те же страницы). Автобус на картинке — у правого края, мы едем левее него.",
+  "en": {
+   "q": "A clear day, a city street with one lane each way, no oncoming traffic. On the right at a stop stands a city bus with its left turn signal on. In front of the bus, from behind its front end, a person steps onto the road (there is no crosswalk here). You are driving about 20 mph. Which are correct?",
+   "o": [
+    "Slow down, get ready to stop and let the person cross: you could hardly see them behind the bus",
+    "Keep going: the pedestrian is outside a crosswalk, so he must yield",
+    "Move toward the center line and pass without slowing: the bus cannot pull out while you are alongside",
+    "Yield to the bus if it starts to pull away from the stop: its turn signal is on"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "skip",
+  "type": "single",
+  "exam": true,
+  "topic": 2,
+  "key": "D266",
+  "pic": 266,
+  "short": "Что верно?",
+  "q": "Ясный день, жилая улица, вдоль правого бордюра стоят машины, встречных нет. Справа впереди свободное место ровно под одну машину. У его передней границы на тротуаре стоит красный пожарный гидрант: если поставить машину в это место, передний бампер окажется примерно в 2 м (около 6 футов) от гидранта. Вы подаёте правый сигнал. Что верно?",
+  "o": [
+   "Можно: гидрант стоит на тротуаре, а запрет касается только машин, стоящих у него на проезжей части",
+   "Нельзя: до гидранта должно быть не меньше 10 футов (около 3 м), а здесь около 2 м",
+   "Можно, если остаться в машине за рулём и сразу уехать, когда это понадобится пожарным",
+   "Можно ненадолго, минут на пять: правило касается только долгой стоянки"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Нельзя оставлять машину ближе 10 футов (около 3 м) к пожарному гидранту (стр. 37; CGS §14-251(a)). Расстояние считается от гидранта до машины, где бы ни стоял гидрант, на тротуаре или у проезжей части. Закон запрещает не только парковку, но и любую остановку на месте («remain stationary»), даже если вы остаётесь в машине. Здесь около 2 м, меньше 3 м, поэтому место не подходит. (До знака STOP закон требует 30 футов, учебник 2023 года — 25, но к гидранту это не относится.)",
+  "src": "стр. 37: «Within 10 feet of a fire hydrant.»; CGS §14-251(a): «No vehicle shall be permitted to remain stationary within ten feet of any fire hydrant»",
+  "doubt": "Ближайшие существующие: Q69 (12 футов, допустимо), Q290 (число 10), Q426 (5 футов), Q436, Q597, Q753. Все про число футов в тексте; D266 заставляет оценить расстояние по картинке и перевести метры в футы. Если почти-повтор не нужен — оставить только как картинку к Q69. UNVERIFIED: расстояние 2 м на картинке оценено на глаз по описанию задания (гидрант у передней границы места, около 2 м); сам вопрос задаёт цифру в тексте, поэтому не зависит от картинки.",
+  "en": {
+   "q": "A clear day, a residential street, parked cars along the right curb, no oncoming traffic. Ahead on the right is a free space for exactly one car. A red fire hydrant stands on the sidewalk at its front edge: if you put your car in the space, its front bumper would be about 2 m (about 6 feet) from the hydrant. You signal right. What is correct?",
+   "o": [
+    "You may: the hydrant is on the sidewalk and the ban covers only cars standing at it on the roadway",
+    "You may not: it must be at least 10 feet (about 3 m) to the hydrant and here it is about 2 m",
+    "You may if you stay behind the wheel and drive off at once when the firefighters need the hydrant",
+    "You may for a short time, about five minutes: the rule is only about long parking"
+   ]
+  },
+  "speed": 5,
+  "signal": "R",
+  "skip": "29.11f пользователь «на всё да»: выброшен по рецензии; картинка 266 → Q69 (гидрант: в банке ≥6 вопросов)"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 2,
+  "key": "D267",
+  "pic": 267,
+  "short": "Что верно?",
+  "q": "Ясный день, парковка у магазина. Прямо перед вами свободное место: на асфальте синий символ доступности, рядом на столбе синий знак с тем же символом, соседние места заняты. У вас в бардачке лежит removable placard (табличка) вашей мамы, у которой есть право на такое место. Самой мамы в машине нет: она ждёт вас у магазина. Что верно?",
+  "o": [
+   "Можно: табличка выдана на человека, а не на машину, поэтому её достаточно повесить на зеркало заднего вида",
+   "Нельзя: табличка даёт право на место, только когда мама сама за рулём или едет в машине пассажиром",
+   "Нельзя: табличка действует только на той машине, которая оформлена на маму",
+   "Можно, если табличка лежит на приборной панели лицевой стороной вверх, пока вы заходите в магазин"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Табличку нельзя выставлять на машине, которую не ведёт её владелец и в которой он не едет пассажиром (CGS §14-253a(e)). Занять место для людей с инвалидностью без номера или таблички нельзя вообще (учебник, стр. 37), а табличка без владельца в машине права не даёт. Вешают её на зеркало заднего вида, на панель — только если зеркала нет (§14-253a(d)(1)). Табличка выдаётся человеку, а не машине: её можно выставить в любой машине, где этот человек за рулём или едет пассажиром (§14-253a(e)).",
+  "src": "стр. 37: «In a space marked for the handicapped, unless you have a handicap license plate or placard.»; стр. 48: «Parking spaces marked with these signs are reserved for individuals with disabled parking privileges.»; CGS §14-253a(e): «A placard shall not be displayed on any motor vehicle when such vehicle is not being operated by or carrying as a passenger a person who is blind or a person with disabilities to whom the placard was issued.»; CGS §14-253a(d)(1): «shall be displayed by hanging it from the front windshield rearview mirror of the vehicle»; CGS §14-253a(f): «except that any ambulance, as defined in section 19a-175, which is transporting a patient may park in such area for a period not to exceed fifteen minutes while assisting such patient.» CGS §14-253a(e): «A placard shall not be displayed on any motor vehicle when such vehicle is not being operated by or carrying as a passenger a person who is blind or a person with disabilities to whom the placard was issued.»",
+  "doubt": "Ближайшие существующие: Q616 (нет ни номера, ни таблички — нельзя), Q324 и Q34 (знаки инвалида). D267 глубже: табличка есть, но владельца в машине нет; это условие есть в законе (§14-253a(e)), в учебнике его нет (там только «unless you have a placard» — закон строже, расхождение пояснено в e). Знак на картинке уже D9-6 (синий квадрат с символом); при желании можно наложить R7-8 (ACCEPTED-NOTES). | v3 29.11f (рецензия): верный длиннее; выдуманные 15 минут заменены на правдоподобное «Нельзя: … на маму» (неверно: табличка привязана к человеку, не к машине — проверить в e)",
+  "en": {
+   "q": "A clear day, a store parking lot. Directly ahead is a free space: a blue accessibility symbol on the asphalt and a blue sign with the same symbol on a post; neighboring spaces are taken. In your glove box lies a removable placard of your mother, who is entitled to such a space. She is not in the car: she is waiting for you by the store. What is correct?",
+   "o": [
+    "You may: the placard is issued to a person, not to a car, so hanging it on the rear-view mirror is enough",
+    "No: the placard gives the right to the space only when your mother is driving or riding in the car",
+    "No: the placard is valid only on the vehicle registered to your mother",
+    "You may if the placard lies face up on the dashboard while you go into the store"
+   ]
+  },
+  "speed": 5,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 18,
+  "key": "D270",
+  "pic": 270,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, трасса с двумя полосами в вашу сторону, вы в правой, около 55 миль/ч. Справа к трассе подходит въезд: по полосе разгона почти вровень с вами, чуть впереди, едет легковая машина с левым поворотником. Слева от вас полоса свободна, но в зеркале видно, что в левой полосе позади идёт машина. Как вы поступите?",
+  "o": [
+   "Прибавить скорость и проехать вперёд: вы уже на трассе, а въезжающая машина должна найти просвет сама",
+   "Перестроиться влево, если зеркала и взгляд через плечо показывают, что это безопасно",
+   "Сразу включить левый сигнал и перестроиться, рассчитывая, что водитель слева сзади притормозит",
+   "Если перестроиться нельзя, слегка сбавить скорость: въезжающая машина встроится перед вами"
+  ],
+  "m": [
+   1,
+   3
+  ],
+  "e": "Учебник: дайте въезжающим безопасно влиться, а если рядом никого нет, перейдите на полосу левее (стр. 20, 22). Перед этим проверьте зеркала и слепую зону и убедитесь, что вас никто не обгоняет (стр. 23). Сигнал не даёт права на полосу, и идущей сзади машине вы не должны мешать. Если перестроиться нельзя, сбавьте скорость и пропустите въезжающую машину перед собой; разгоняться, чтобы её не пустить, нельзя.",
+  "src": "стр. 20: «If you are approaching the entrance ramp to a highway, allow entering traffic to merge safely.»; стр. 22: «Make room for entering vehicles on a roadway that has two or more lanes. If there is no one next to you, move over a lane.»; стр. 23: «Make sure that nobody is about to pass you.»; «You must turn your head and look to see vehicles in your blind spot.»",
+  "doubt": "Ближайший существующий: Q564 (правая полоса, въезд справа, слева свободно — верно «перестроиться левее»); Q171, Q173, Q212 (сами вы въезжаете с рампы). D270 — усложнение Q564: добавлена машина сзади в левой полосе (по зеркалу) и второй верный ответ «если нельзя — сбавить скорость и пропустить». Лучше принять D270 вместо копии Q564 (или картинку 270 вместо картинки Q564). UNVERIFIED: закон о том, кто уступает на полосе разгона, в sources не найден; ответ по учебнику. Расстояние до машины в левой полосе в q не названо (по картинке оно по оценке 25–60 м). Вид назад: ry=50.",
+  "en": {
+   "q": "A clear day, a highway with two lanes in your direction, you are in the right one at about 55 mph. An entrance ramp joins from the right: a car on the acceleration lane, almost level with you and slightly ahead, has its left turn signal on. The lane to your left is free alongside, but in the mirror you see a car behind you in the left lane. Which are correct?",
+   "o": [
+    "Speed up and move ahead: you are already on the highway, and the merging car must find a gap itself",
+    "Move to the left lane if mirrors and a look over your shoulder show it is safe",
+    "Signal left and change lanes at once, counting on the driver behind on the left to slow down",
+    "If you cannot change lanes, slow down slightly: the merging car will fit in ahead of you"
+   ]
+  },
+  "speed": 55,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 0,
+  "key": "D272",
+  "pic": 272,
+  "short": "Что верно?",
+  "q": "Ясный день, горная дорога с одной полосой в каждую сторону, начинается длинный крутой спуск. Справа жёлтый ромбовидный знак с грузовиком на склоне и табличка под ним. Далеко внизу виден поворот. Вы едете около 40 миль/ч, машин нет. Что верно?",
+  "o": [
+   "Не снижать скорость до поворота внизу: тормозить нужно только перед ним, чтобы не изнашивать тормоза",
+   "Заранее сбавить скорость, не давая машине разгоняться на спуске, чтобы не тормозить резко у поворота",
+   "Проверять зеркала на спуске: сзади могут идти тяжёлые грузовики и автобусы, набравшие скорость",
+   "Ехать, как по ровной дороге: знак только предупреждает, ограничение скорости на спуске не изменилось"
+  ],
+  "m": [
+   1,
+   2
+  ],
+  "e": "Жёлтый ромб с грузовиком на склоне предупреждает о крутом спуске. На спуске машины набирают скорость, а входить в поворот нужно уже на сниженной скорости: торможение прямо в повороте может привести к заносу (стр. 25). Поэтому скорость снижают заранее, до спуска и до поворота внизу. Учебник советует на спуске проверять зеркала: большие грузовики и автобусы там могут идти слишком быстро (стр. 24). Предупреждающий знак не отменяет, а усиливает общее правило ехать так, чтобы успеть остановиться (стр. 38).",
+  "src": "стр. 24: «Check your mirrors when you are going down hills or mountains. Vehicles often build up speed going down a steep grade. Be alert for large trucks and buses that may be going too fast.»; стр. 25: «Always slow down before you enter the curve so you do not have to brake in the curve. Braking in a curve can cause the vehicle to skid.»; стр. 25: «you must slow down before a sharp curve, when the roadway is slippery, and when there is standing water on the road.»",
+  "doubt": "Ближайшие существующие: Q414 (узнать знак «Крутой спуск (Hill)», extra, не из учебника), Q81 (отказ тормозов на спуске), Q599 (парковка на спуске), Q510. Ситуации «еду по спуску к повороту» в банке нет. UNVERIFIED: знак W7-1 с табличкой уклона в учебнике не описан (Q414 помечен xt, «не из учебника»); поэтому смысл знака дан в q словами и в e; ответы опираются на стр. 24–25. Наложить: W7-1 + W7-3aP «X% GRADE» (CHECK-270-281). Вариант 3 («ехать как по ровной») неверен по общему правилу о скорости для условий (CGS §14-218a(a): не быстрее разумного для дороги).",
+  "en": {
+   "q": "A clear day, a mountain road with one lane each way, a long steep downgrade begins. On the right a yellow diamond sign shows a truck on a slope with a plaque below it giving the percent grade. Far below a bend is visible. You are driving about 40 mph, no other traffic. Which are correct?",
+   "o": [
+    "Do not slow down until the bend below: brake only before it, to save the brakes",
+    "Slow down early and do not let the car pick up speed on the downgrade, so you need not brake hard at the curve",
+    "Check your mirrors on the grade: heavy trucks and buses behind may have built up speed",
+    "Drive as on level road: the sign only warns and the speed limit on the grade did not change"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "skip",
+  "type": "multi",
+  "exam": false,
+  "topic": 8,
+  "key": "D273",
+  "pic": 273,
+  "short": "Что верно?",
+  "q": "Ясный день, трасса с двумя полосами в вашу сторону, вы в правой, около 55 миль/ч. Впереди в вашей полосе стоит легковая машина с включённой аварийной сигнализацией и поднятым капотом, рядом никого. Левая полоса впереди свободна, но в зеркале видно, что в левой полосе совсем близко позади, около 20 м, едет легковая машина. Что верно?",
+  "o": [
+   "Заранее убрать ногу с газа и сбавить скорость, чтобы выиграть время для безопасного перестроения",
+   "Включить левый сигнал и перестраиваться: ваша полоса перекрыта, поэтому идущий слева должен вас пропустить",
+   "Ехать до самой машины и перестроиться у неё: так вы дольше сохраните скорость потока",
+   "Перестроиться влево только после проверки зеркал и слепой зоны, пропустив машину слева сзади"
+  ],
+  "m": [
+   0,
+   3
+  ],
+  "e": "Стоящая впереди машина даёт запас времени, и его нужно использовать заранее, а не в последний момент: иначе придётся резко тормозить или рывком менять полосу. Перед сменой полосы проверьте зеркала и слепую зону и убедитесь, что вас никто не обгоняет (стр. 23). Сигнал права на полосу не даёт: идущий в ней водитель вас пропускать не обязан. Если по левой полосе идёт машина, пропустите её и перестраивайтесь следом. Сигнал аварийки — предупреждение о неисправной машине, не рассчитывайте, что ею кто-то управляет (стр. 39).",
+  "src": "стр. 23: «Look in your rear-view and side mirrors. Make sure there are no vehicles in the lane you want to enter. Make sure that nobody is about to pass you.»; «You must turn your head and look to see vehicles in your blind spot.»; стр. 39: «All too often, crashes occur because a driver did not see a stalled vehicle until it was too late to stop.»",
+  "doubt": "Ближайшие существующие: D254 (в этой же пачке: смена полосы на трассе, машина слева сзади в 30 м; рецензия требовала single) и Q717, Q213, Q99 (смена полосы и зеркала); Q470 (машина с аварийкой на обочине, Move Over) — другое: у нас машина стоит в полосе, Move Over (CGS §14-283b(c), «pulled over») не применялся. D273 по смыслу близок к D254; чтобы не дублировать, оставить только один из них или D273 как multi. UNVERIFIED: фраза про аварийку в e — вывод из стр. 39, прямого правила нет. Расстояние до машины сзади в q «около 20 м» взято из задания и CHECK-270-281; впереди расстояние в q не названо (на картинке 50–60 м, в задании 80). Вид назад: ry=50.",
+  "en": {
+   "q": "A clear day, a highway with two lanes in your direction, you are in the right one at about 55 mph. Ahead in your lane a car stands with hazard lights on and its hood up, nobody around. The left lane ahead is free, but in the mirror a car is right behind you in the left lane, about 20 m back. Which are correct?",
+   "o": [
+    "Ease off the gas early and slow down to gain time for a safe lane change",
+    "Signal left and move over: your lane is blocked, so the driver on the left must let you in",
+    "Drive up to the car and change lanes next to it: that way you keep traffic speed longer",
+    "Move left only after checking mirrors and blind spot, letting the car behind on the left pass first"
+   ]
+  },
+  "speed": 55,
+  "signal": "-",
+  "skip": "29.11f пользователь «на всё да»: выброшен по рецензии; повтор D254 (Q803); картинка 273 отложена"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D276",
+  "pic": 276,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, загородная дорога с одной полосой в каждую сторону. Впереди около 50 м железнодорожный переезд без шлагбаума и без красных огней: только белый крест (crossbuck) справа, на асфальте перед переездом белые буквы RXR. Справа поле, рельсы там видны; слева у путей густые кусты закрывают обзор. Машин нет. Вы едете около 35 миль/ч. Как вы поступите?",
+  "o": [
+   "Всегда останавливаться перед рельсами: знак crossbuck означает то же, что STOP",
+   "Сбавить скорость и посмотреть вдоль путей в обе стороны, прежде чем выезжать на рельсы",
+   "Смотреть вправо, где путь открыт, а слева положиться на слух: кусты всё равно закрывают обзор",
+   "Проехать с прежней скоростью, если не слышно гудка: поезд обязан подавать сигнал перед переездом"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Перед любым переездом сбавьте скорость и посмотрите вдоль путей в обе стороны: нельзя считать, что поезда нет (стр. 15). Белый крест crossbuck означает то же, что знак YIELD: поезду нужно уступить (стр. 52), поэтому скорость должна позволять остановиться, пока обзор закрыт кустами. Гудка можно не услышать, а его отсутствие не значит, что поезда нет. Полная остановка по закону обязательна, когда о поезде предупреждают мигающие огни или полицейский (CGS §14-249(a)); здесь их нет, поэтому «всегда стоять» не требуется.",
+  "src": "стр. 15: «As you approach any railroad crossing, slow down and look up and down the tracks to make sure that no trains are coming.»; «Assuming that a train is not coming is one of the leading causes of fatalities at railroad crossings.»; стр. 52: «This sign has the same meaning as a \"Yield\" sign. You must yield to crossing trains.»; CGS §14-249(a): «shall bring his or her motor vehicle to a full stop at a railroad grade crossing when warned of an approaching locomotive or a train by a law enforcement officer or flashing lights»",
+  "doubt": "Ближайшие существующие: Q275 (crossbuck без шлагбаума, поезд только что проехал), Q706 (колонна за рельсами), Q10, Q5, Q705. D276 о другом: обзор слева закрыт кустами и ловушки «crossbuck = STOP», «смотреть только туда, где видно». UNVERIFIED: что делать именно при закрытом обзоре, учебник не говорит прямо; опора — общее правило «сбавить и смотреть в обе стороны» (стр. 15) и правило остановки в пределах видимого (стр. 38). Знак R15-1 будет наложен (CHECK-270-281). Вариант 1 («всегда останавливаться») неверен: CGS §14-250 требует остановки только от автобусов, школьных и некоторых грузовых машин, не от обычных легковых. | v2 29.11f: переведён в один верный ответ (баланс single/multi). ",
+  "en": {
+   "q": "A clear day, a rural road with one lane each way. About 50 m ahead is a railroad crossing without gates or red lights: only a white crossbuck on the right and white letters RXR on the pavement. On the right there is a field and the track is visible; on the left dense bushes by the tracks block the view. No traffic. You are driving about 35 mph. What do you do?",
+   "o": [
+    "Always stop before the tracks: a crossbuck means the same as STOP",
+    "Slow down and look along the tracks both ways before going onto the rails",
+    "Look right, where the track is open, and rely on hearing to the left: the bushes block the view anyway",
+    "Keep your speed if you hear no horn: a train must sound it before the crossing"
+   ]
+  },
+  "speed": 35,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 7,
+  "key": "D281",
+  "pic": 281,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, трасса с двумя полосами в вашу сторону, вы в правой, около 55 миль/ч. Примерно в 40 м впереди посреди вашей полосы лежит большая картонная коробка. Левая полоса рядом свободна. В зеркале видна большая фура, которая идёт прямо за вами, в нескольких метрах. Как вы поступите?",
+  "o": [
+   "Затормозить как можно сильнее и остановиться перед коробкой: так вы точно её не заденете",
+   "Заранее включить сигнал, проверить зеркала и слепую зону и объехать коробку слева",
+   "Проехать прямо над коробкой, не снижая скорости: она картонная и лёгкая, а манёвр рискованнее наезда",
+   "Если приходится тормозить, сначала несколько раз коротко нажать на педаль, чтобы предупредить фуру"
+  ],
+  "m": [
+   1,
+   3
+  ],
+  "e": "Свободная соседняя полоса позволяет объехать препятствие без резкого торможения: проверьте зеркала и слепую зону, подайте сигнал и перестройтесь (стр. 23). Резкое торможение с фурой вплотную сзади опасно: ей нужно почти вдвое больше времени и места, чтобы остановиться, чем легковой машине (стр. 19). Если замедляться приходится там, где сзади этого не ждут, например из-за предмета на дороге, который водитель сзади не видит, несколько раз коротко нажмите на тормоз (стр. 39). Наезжать на неизвестный груз не стоит: что внутри, вы не знаете.",
+  "src": "стр. 39: «If you are going to stop or slow down at a place where another driver does not expect it, tap your brake pedal quickly three or four times to let those behind you know you are about to slow down.»; «Avoiding something in the road that a driver behind you cannot see, including stopped or slowing traffic.»; стр. 19: «These vehicles need nearly twice the time and room to stop as cars.»; стр. 23: «Make sure that nobody is about to pass you.»",
+  "doubt": "Ближайшие существующие: Q585 (объехать препятствие поворотом, а не тормозить), Q77 (резко замедлиться там, где не ждут), Q131, Q96, Q130; ситуаций «коробка на полосе, фура сзади» в банке нет. UNVERIFIED: учебник не говорит о картонной коробке и «наезде на лёгкий груз»: вариант 3 неверен по общему правилу избегать предметов на дороге и тому, что содержимое неизвестно (вывод, не цитата). Вид назад (фура вплотную) принят (CHECK-281r-290). В сцене впереди коробка по виду ближе 40 м — для вопроса неважно.",
+  "en": {
+   "q": "A clear day, a highway with two lanes in your direction, you are in the right one at about 55 mph. About 40 m ahead a large cardboard box lies in the middle of your lane. The lane next to you is free. In the mirror a big truck follows right behind you, a few meters back. Which are correct?",
+   "o": [
+    "Brake as hard as you can and stop before the box: that way you surely won't hit it",
+    "Signal early, check mirrors and the blind spot, and go around the box on the left",
+    "Drive straight over the box without slowing: it is cardboard and light, and swerving is riskier than hitting it",
+    "If you must brake, first tap the pedal a few times to warn the truck behind"
+   ]
+  },
+  "speed": 55,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 16,
+  "key": "D282",
+  "pic": 282,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, загородная дорога с одной полосой в каждую сторону, двойная жёлтая. В 40 м впереди в вашей полосе едет жёлтый школьный автобус: на верхней части задней стенки горят янтарные (жёлтые) огни, красные не горят. Справа у дороги на обочине стоят двое детей с рюкзаками. Вы едете около 40 миль/ч. Как вы поступите?",
+  "o": [
+   "Прибавить скорость и обогнать автобус, пока красные огни не горят: тогда останавливаться не придётся",
+   "Сбавить скорость и приготовиться остановиться: жёлтые огни предупреждают, что автобус скоро остановится",
+   "Остановиться сразу и стоять, пока жёлтые огни не погаснут: они значат то же, что красные",
+   "Подъехать вплотную к автобусу, чтобы сразу остановиться, когда загорятся красные огни"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Янтарные огни школьный автобус включает минимум за 100 футов до остановки, а потом включает красные (CGS §14-277(a)): это предупреждение — останавливаться по жёлтым огням не требуется, но разумно сбавить скорость и приготовиться. Подъезжать вплотную нельзя: остановиться нужно не ближе 10 футов, а из-за автобуса могут выйти дети. Когда загорятся красные мигающие огни, остановитесь не ближе чем за 10 футов (около 3 м) до автобуса и стойте, пока они не погаснут (CGS §14-279(a); учебник, стр. 37). Обгонять автобус, к которому у обочины идут дети, опасно.",
+  "src": "CGS §14-277(a): «the operator of any school bus equipped with amber flashing signal lights shall signal such intention by causing the amber flashing signal lights to be displayed for not less than one hundred feet before he brings the bus to a stop»; CGS §14-279(a): «shall immediately bring such vehicle to a stop not less than ten feet from the front when approaching and not less than ten feet from the rear when overtaking or following any registered school bus»; стр. 37: «You must stop for a school bus that is stopped with its red lights flashing whether it is on your side of the road, the opposite side of the road, or at an intersection you are approaching.»",
+  "doubt": "Ближайшие существующие: Q67, Q206, Q207, Q283, Q287 (все про красные огни школьного автобуса); янтарных огней в банке нет. UNVERIFIED: учебник про янтарные огни не пишет (стр. 37 только красные), опора — CGS §14-277(a) (текст прочитан в cgs-ch248). Расстояние 10 футов — из закона, в учебнике его нет (в e сказано, что оно из закона). Вариант 1 неверен не из-за запрета обгона (на двойной сплошной обгон медленной машины допустим при безопасности, CGS §14-234(b)), а потому что рядом дети и автобус вот-вот остановится; формулировка «пока красные не горят» — частая ошибка. Складной знак STOP на картинке сложен/не виден. | v2 29.11f: переведён в один верный ответ (баланс single/multi). ",
+  "en": {
+   "q": "A clear day, a rural road with one lane each way, double yellow. 40 m ahead in your lane a yellow school bus drives: amber lights flash at the top of its rear wall, the red ones are off. On the right by the road two children with backpacks stand on the shoulder. You are driving about 40 mph. What do you do?",
+   "o": [
+    "Speed up and pass the bus while the red lights are off: then you will not have to stop",
+    "Slow down and be ready to stop: the amber lights warn that the bus will stop soon",
+    "Stop at once and stay until the amber lights go off: they mean the same as red",
+    "Close up right behind the bus so you can stop as soon as the red lights come on"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 1,
+  "key": "D283",
+  "pic": 283,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, вы стоите перед железнодорожным переездом с двумя путями. Шлагбаум опущен, красные огни мигают. По одному из путей вправо уходит хвост товарного поезда, последний вагон почти скрылся. Дальний путь за ним виден плохо: его частично закрывают вагон и кусты. Как вы поступите?",
+  "o": [
+   "Тронуться, как только огни погаснут, не глядя на пути",
+   "Ждать, пока шлагбаум поднимется и огни погаснут: на втором пути может идти ещё поезд",
+   "Объехать опущенный шлагбаум по встречной полосе: ближний путь уже свободен, а на дальнем поезда не видно",
+   "Тронуться, когда шлагбаум начал подниматься, даже если огни ещё мигают: значит, поезд прошёл"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Стойте, пока шлагбаум не поднимется и огни не перестанут мигать, и даже потом посмотрите вдоль путей; объезжать опущенный шлагбаум нельзя (стр. 52; CGS §14-249(a)). Пока огни мигают, ехать нельзя, даже если шлагбаум пошёл вверх. Там, где путей несколько, прошедший поезд может скрывать другой, идущий навстречу (стр. 15). Мигающие огни относятся ко всему переезду, а не к одному поезду.",
+  "src": "стр. 52: «Stop when the lights begin to flash and before the gate lowers. Remain stopped until the gates are raised and the lights stop flashing. Do not attempt to drive around the lowered gate.»; стр. 15: «At crossings with more than one track, wait until the passing train is well down the track before starting to cross. The train that just passed may hide another one that is approaching.»; CGS §14-249(a): «shall refrain from passing over such crossing until the approaching locomotive or train has passed such crossing»",
+  "doubt": "Ближайшие существующие: Q275 (crossbuck без шлагбаума, поезд только что проехал — те же стр. 15 и 51–52), Q706 (колонна за рельсами), Q705 (полицейский у переезда). D283 про шлагбаум и мигающие огни при двух путях, поэтому не дубль; близок по сути к Q275 (при желании уменьшить повтор оставить D283 как картинку-пару к Q275). Знак R15-1 будет наложен (CHECK-281r-290). | v2 29.11f: переведён в один верный ответ (баланс single/multi). Вариант «тронуться, когда шлагбаум начал подниматься» — UNVERIFIED дословно в учебнике; опора: §14-249(a) (стоять, пока сигнал предупреждает).",
+  "en": {
+   "q": "A clear day, you stand before a railroad crossing with two tracks. The gate is down, the red lights flash. The tail of a freight train is leaving to the right on the near track, the last car almost gone. The far track behind it is hard to see: the departing car and bushes partly hide it. What do you do?",
+   "o": [
+    "Go as soon as the lights stop flashing, without looking at the tracks",
+    "Wait until the gate rises and the lights stop: another train may be coming on the second track",
+    "Drive around the lowered gate on the oncoming lane: the near track is clear and no train is visible on the far one",
+    "Remember that another train may be on the second track, hidden for now by the car and bushes"
+   ]
+  },
+  "speed": 0,
+  "signal": "-"
+ },
+ {
+  "action": "skip",
+  "type": "single",
+  "exam": true,
+  "topic": 16,
+  "key": "D284",
+  "pic": 284,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, городской перекрёсток. Вам горит зелёный сигнал, вы поворачиваете направо (машина уже немного повёрнута, сигнал включён). На улице, в которую вы поворачиваете, по пешеходному переходу идёт человек, он примерно на середине перехода. На пешеходном светофоре на той стороне мигает оранжевая ладонь. Как вы поступите?",
+  "o": [
+   "Поворачивать позади пешехода: он уже прошёл половину перехода, а мигающая ладонь значит, что время на переход почти вышло",
+   "Остановиться и пропустить пешехода: он уже на переходе и имеет приоритет, пока не дойдёт до тротуара",
+   "Проехать перед ним быстро: у вас зелёный, а мигающая ладонь предупреждает пешехода, что идти уже нельзя",
+   "Пропустить пешехода только при белой фигурке: при мигающей оранжевой ладони он должен уступить сам"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Пешеход, уже начавший переход, имеет приоритет над всеми машинами, в том числе над поворачивающими, пока не дойдёт до противоположного тротуара или островка безопасности (CGS §14-300(b)). Мигающая оранжевая ладонь означает «не начинайте переход» и приоритет уже идущего не отменяет. Зелёный сигнал для вас тоже не отменяет: перед правым поворотом проверьте, нет ли на переходе пешеходов (учебник, стр. 15; пешеходы имеют право проезда на переходе, стр. 16).",
+  "src": "CGS §14-300(b): «A pedestrian started or starting across the highway or on any such crosswalk shall have the right-of-way over all vehicles, including those making turns, until such pedestrian has reached the opposite curb or safety zone.»; стр. 15: «Do not begin your turn without checking for pedestrians crossing where you will be turning.»; стр. 16: «Generally, pedestrians have the right of way in crosswalks.»",
+  "doubt": "Ближайшие существующие: Q205 (слепой пешеход, правый поворот на зелёный), Q772 (пожилой пешеход с тростью, сзади сигналят), Q624 (верно/неверно: уступить пешеходам при правом повороте на зелёный), Q161 (слепой с собакой). Все про тот же приоритет; D284 отличается мигающей ладонью («время вышло») и вариантами про её значение. Почти повтор: если пользователь не хочет пятого вопроса про приоритет пешехода при правом повороте, D284 можно не брать. UNVERIFIED: учебник мигающую «DON'T WALK» не описывает; значение «не начинайте переход» дано по общему знанию, цитаты нет (опора — §14-300(b)). Закон о первенстве пешехода — по закону; в учебнике то же (стр. 16).",
+  "en": {
+   "q": "A clear day, a city intersection. You have a green light and are turning right (the car is already slightly turned, signal on). On the street you are turning into, a person is crossing in the crosswalk, about halfway across. The pedestrian signal on the far side shows a flashing orange hand. What do you do?",
+   "o": [
+    "Turn behind the pedestrian: he has passed half the crosswalk, and a flashing hand means his time is almost up",
+    "Stop and let the pedestrian cross: he is already in the crosswalk and has the right of way until he reaches the curb",
+    "Drive past in front of him quickly: you have a green and the flashing hand warns the pedestrian not to walk",
+    "Yield only on a white walking figure: on a flashing orange hand the pedestrian must yield himself"
+   ]
+  },
+  "speed": 8,
+  "signal": "R",
+  "skip": "29.11f пользователь «на всё да»: выброшен по рецензии; картинка 284 → Q772 (5-й вопрос про пешехода при правом повороте)"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 16,
+  "key": "D285",
+  "pic": 285,
+  "short": "Как вы поступите?",
+  "q": "Ясный день, пригородная улица с одной полосой в каждую сторону, пешеходный переход посреди квартала (белая «зебра») в 30 м впереди. По обеим сторонам перехода жёлтые знаки пешехода, под ними пара ярко мигающих жёлтых ламп. Справа на краю тротуара у перехода стоит женщина лицом к дороге, носки у самого бордюра. Вы едете около 25 миль/ч. Как вы поступите?",
+  "o": [
+   "Ехать с той же скоростью: она стоит на тротуаре, а не на переходе, и никаких знаков не подаёт",
+   "Сбавить скорость и быть готовым остановиться: она у самого края и в любой момент может шагнуть на переход",
+   "Полностью остановиться у зебры и ждать, пока она перейдёт, даже если она не двигается: так требует переход с мигающими лампами",
+   "Не снижая скорости, коротко посигналить: она увидит вас и подождёт"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Закон обязывает уступить и при необходимости замедлиться или остановиться, когда пешеход уже в переходе, или поднял руку навстречу потоку у входа, или вошёл в переход любой частью тела (CGS §14-300(c); учебник, стр. 16). Женщина у края пока не сделала ни того, ни другого, но мигающие лампы предупреждают о переходе, а водитель обязан проявлять должную осторожность (CGS §14-300d): сбавьте скорость и будьте готовы остановиться. Гудок не даёт вам права проехать первым. Останавливаться, когда никто не идёт, не требуется.",
+  "src": "CGS §14-300(c): «each operator of a vehicle shall grant the right-of-way, and slow or stop such vehicle if necessary to so grant the right-of-way, to any pedestrian crossing the roadway within such crosswalk»; «(2) steps to the curb at the entrance to the crosswalk and indicates his or her intent to cross the roadway by raising his or her hand and arm toward oncoming traffic»; CGS §14-300d: «each operator of a vehicle shall exercise due care to avoid colliding with any pedestrian or person propelling a human powered vehicle»; стр. 16: «Drivers must slow or stop your vehicle and grant the right-of-way for a pedestrian crossing at a crosswalk (marked or unmarked) when the pedestrian is within any portion of the crosswalk.»",
+  "doubt": "Ближайшие существующие: Q160 (пешеход поднял руку, колёса коляски уже на переходе), Q159, Q92, Q204; переходов с мигающими лампами в банке нет. СПОРНО: по букве CGS §14-300(c) обязанность уступить возникает, когда пешеход уже в переходе, поднял руку или ввёл часть тела; женщина у бордюра ничего из этого не сделала. Ключ строится на §14-300d (должная осторожность) и на предупреждении мигающих ламп, прямого правила о ламп-мигалках (RRFB) в учебнике нет (UNVERIFIED). Если ревьюер найдёт ответ 1 допустимым по букве закона, вопрос лучше сделать single: «Сбавить скорость и быть готовым остановиться». Одна центральная жёлтая (две полосы), в q не упомянута. | v2 29.11f: переведён в один верный ответ (баланс single/multi). ",
+  "en": {
+   "q": "A clear day, a suburban street with one lane each way, a mid-block crosswalk (white zebra) 30 m ahead. On both sides of the crossing are yellow pedestrian signs with a pair of brightly flashing yellow lamps below. On the right at the sidewalk edge by the crossing a woman stands facing the road, toes at the very edge of the curb. You are driving about 25 mph. What do you do?",
+   "o": [
+    "Keep the same speed: she is on the sidewalk, not in the crosswalk, and gives no signal",
+    "Slow down and be ready to stop: she is at the very edge and may step into the crosswalk at any moment",
+    "Stop completely at the zebra and wait until she crosses even if she does not move: a crossing with flashing lamps requires it",
+    "Without slowing, give a short horn tap: she will see you and wait"
+   ]
+  },
+  "speed": 25,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 7,
+  "key": "D289",
+  "pic": 289,
+  "short": "Что верно?",
+  "q": "Ясный день, загородная дорога с одной полосой в каждую сторону. Впереди в вашей полосе едет хэтчбек с большими стёклами: его стоп-сигналы не горят. Через его заднее и лобовое стекло видно, что у машины перед ним ярко загорелись красные стоп-сигналы. Вы едете около 40 миль/ч. Что верно?",
+  "o": [
+   "Держать скорость: у хэтчбека стоп-сигналы не горят, значит, он не тормозит",
+   "Сбавить скорость сразу, не дожидаясь стоп-сигналов хэтчбека: впереди тормозит поток",
+   "Сместиться к осевой, чтобы лучше разглядеть дорогу за хэтчбеком, и ехать дальше с той же скоростью",
+   "Замедляясь, несколько раз коротко нажать на педаль тормоза, чтобы предупредить едущих сзади"
+  ],
+  "m": [
+   1,
+   3
+  ],
+  "e": "Смотрите далеко вперёд: так не придётся резко тормозить и поворачивать (стр. 14). Стоп-сигналы машины перед хэтчбеком — готовый сигнал, что поток замедляется, ждать огней ближней машины не нужно. Водитель сзади этого не видит, поэтому, замедляясь, коротко нажмите на тормоз несколько раз (стр. 39). Прижиматься к осевой ради обзора нельзя: безопаснее ехать в середине своей полосы, не подставляясь встречным (стр. 22).",
+  "src": "стр. 14: «You can be a safer driver by looking well ahead. By doing so, you can avoid the need to stop or turn quickly.»; стр. 39: «tap your brake pedal quickly three or four times to let those behind you know you are about to slow down.»; «Avoiding something in the road that a driver behind you cannot see, including stopped or slowing traffic.»; стр. 22: «Keep as much space as you can between yourself and oncoming vehicles. This means not crowding the centerline on a two-lane road.»",
+  "doubt": "Ближайшие существующие: Q745 (проверка стоп-сигналов своей машины), Q94, Q130 (счёт секунд до машины впереди), Q172; ситуации «видно торможение через стёкла машины впереди» в банке нет. UNVERIFIED: учебник не говорит про взгляд сквозь стёкла, только «look well ahead» (стр. 14) и «tap brake» (стр. 39). Хэтчбек на картинке по виду в 12–15 м (в задании 25), на картинке красные точки различимы на 375 px; расстояние в q не названо.",
+  "en": {
+   "q": "A clear day, a rural road with one lane each way. Ahead in your lane a hatchback with large windows drives: its brake lights are off. Through its rear and front windows you can see that the car ahead of it has just lit bright red brake lights. You are driving about 40 mph. Which are correct?",
+   "o": [
+    "Keep your speed: the hatchback's brake lights are off, so it is not braking",
+    "Slow down at once without waiting for the hatchback's brake lights: traffic ahead is braking",
+    "Move toward the center line to see better past the hatchback and keep going at the same speed",
+    "While slowing, tap the brake pedal a few times to warn drivers behind"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 13,
+  "key": "D290",
+  "pic": 290,
+  "short": "Что показывает велосипедист?",
+  "q": "Ясный день, загородная дорога с одной полосой в каждую сторону. Впереди примерно в 20–25 м у правого края вашей полосы едет велосипедист в шлеме. Его левая рука поднята и согнута в локте под прямым углом, кисть смотрит вверх. Других машин нет. Вы едете около 30 миль/ч. Что показывает велосипедист?",
+  "o": [
+   "Он показывает, что останавливается или замедляется",
+   "Он собирается повернуть направо: согнутая вверх левая рука — сигнал правого поворота",
+   "Он собирается повернуть налево и просит пропустить его: поднятая левая рука показывает на левую сторону",
+   "Он просит вас обогнать его: поднятая рука показывает, что впереди свободно"
+  ],
+  "m": [
+   1
+  ],
+  "e": "Велосипедисты обязаны подавать сигналы рукой при поворотах и остановках (учебник, стр. 17). Левая рука, поднятая вверх (согнутая в локте), — сигнал правого поворота (CGS §14-244(3)); велосипедист может показать правый поворот и правой рукой, вытянутой вправо (CGS §14-286c(b)). Левый поворот показывают рукой, вытянутой влево горизонтально, остановку или снижение скорости — рукой, опущенной вниз (§14-244). Сигнала «обгоняйте» нет. Обгоняя велосипедиста, оставьте не менее трёх футов (стр. 17).",
+  "src": "стр. 17: «They are required to use hand signals as shown, when turning and stopping.»; «When approaching or passing a bicyclist slow down and pass only when you are able to give a minimum of three feet distance between your vehicle and the bicycle.»; «Do not slow down or stop quickly or turn right immediately.»; CGS §14-244: «(3) to turn right: Hand and arm extended upward.» CGS §14-244: «(3) to turn right: Hand and arm extended upward»; «(1) To stop or decrease speed: Hand and arm extended downward». CGS §14-286c(b): bicycle right turn may be signaled «by extending such person's right hand and arm horizontally».",
+  "doubt": "Ближайшие существующие: Q647 (водитель показывает рукой вниз), Q502 (велосипедист оглянулся через плечо), Q683 (перед какими манёврами сигналить), Q501, Q303. D290 — единственный вопрос про жест велосипедиста с рукой, согнутой вверх. UNVERIFIED: в учебнике стр. 17 жесты показаны рисунком («STOP / LEFT TURN / RIGHT TURN or RIGHT TURN»), в тексте извлечения подписи без описания; «согнутая под прямым углом рука вверх = правый поворот» принято по рисунку и стандартной американской системе, текстом учебника не подтверждено; закон (§14-244(3)) описывает только прямую руку вверх. Поэтому лучше проверить рисунок на стр. 17 глазами. | v2 29.11f: переведён в один верный ответ (баланс single/multi).  | v3 29.11f (рецензия): ключ по §14-244(3) (рисунок стр. 17 не открыт — UNVERIFIED)",
+  "en": {
+   "q": "A clear day, a rural road with one lane each way. About 20-25 m ahead a helmeted cyclist rides at the right edge of your lane. His left arm is raised and bent at the elbow at a right angle, hand pointing up. No other traffic. You are driving about 30 mph. Which is correct?",
+   "o": [
+    "He signals that he is stopping or slowing down",
+    "He is going to turn right: a left arm bent upward is the right-turn signal",
+    "He intends to turn left and asks you to let him go: the raised left arm points to the left side",
+    "He is asking you to pass: the raised hand shows the road ahead is clear"
+   ]
+  },
+  "speed": 30,
+  "signal": "-"
+ },
+ {
+  "action": "skip",
+  "key": "D287",
+  "pic": 287,
+  "doubt": "Пропуск: картинка 287 (съезд вправо, ромб с изогнутой стрелкой и табличкой рекомендуемой скорости, белый знак ограничения раньше) показывает ту же ситуацию, что уже есть в банке в Q722 (F134: «Впереди крутой поворот направо», табличка 25 MPH, верно «сбавить примерно до 25 ещё до поворота»), а Q342/Q43/Q46 покрывают узнавание знаков. Копию делать нельзя; хорошего нового ракурса нет (разница между белым знаком ограничения и жёлтой рекомендуемой скоростью — это ровно то, что объясняет Q722). Предложение: либо поставить картинку 287 на Q722 вместо его текущей, либо отложить. Если пользователь всё же хочет вопрос: multi «Что верно о двух знаках» (белый — максимум по закону; жёлтая табличка — рекомендуемая безопасная скорость, не ограничение и не минимум), но это второй вариант Q722."
+ }
+]
