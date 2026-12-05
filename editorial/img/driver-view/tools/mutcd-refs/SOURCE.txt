@@ -16,3 +16,6 @@ MUTCD_W7-3P («9% GRADE», two lines) and MUTCD_W7-3P-oneline — the two text l
 Added 2026-11-29i (situation pictures No.260, 280; same source, both "Public domain" via the Commons API, 960-px thumbnails): MUTCD_W8-13 (BRIDGE ICES BEFORE ROAD), MUTCD_W5-3 (ONE LANE BRIDGE).
 Added 2026-11-29i (picture No.208 v2, Q789; same source, "Public domain" via the Commons API, 960-px thumbnail): MUTCD_R1-3P (ALL WAY plaque, 3:1) and MUTCD_R1-3P-2to1 — the same plaque made 2:1 by repeating text-free rows of the red field above and below the legend (letters not stretched), to match the drawn plaque of scene No.208 v2.
 Added 2026-11-29j (situation picture No.297; same source, "Public domain" via the Commons API, 960-px thumbnail): MUTCD_W16-7PR (diagonal downward arrow plaque, pointing right).
+Added 2026-12-05 (pictures No.196, 304; same source, both "Public domain" via the Commons API): MUTCD_R10-11a (NO TURN ON RED, three lines), MUTCD_R7-8 (RESERVED PARKING
+with the wheelchair symbol and a double arrow); MUTCD_R10-11a-tall — the same sign with empty rows added in the margins and between the lines (letters not scaled),
+proportion 0.627, to fit the taller drawn sign of scene No.196 (as MUTCD_R1-3P-2to1).
