@@ -186,7 +186,7 @@ assert(a.EXQ.includes(675)&&a.EXQ.includes(646)&&a.EXQ.every(i=>a.Q[i][0]!=='К 
  // batch 7 (26.11): German-sample pictures No.113–162 → Q701–Q749 (fixes-10 F113–F162) and No.146 → Q485; No.149 (Q736) added 27.11 (scene v5); No.153 (Q740) added 26.11
  {const f10=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/rules/fixes-10.json'),'utf8'));
   for(const id of B7){assert(a.DV[id],'Batch 7 picture embedded '+id);const n=id===485?146:id<734?id-588:id-587,d=id===485?f10.find(x=>x.id===485):f10.find(x=>x.key==='F'+n);
-   if(!F11.has(id))assert.equal(a.Q[id][0],d.short,'Batch 7 short text = fixes-10 short '+id);} // re-edited later (fixes-14: Q738 short text by Eva's note) → checked against question-texts.json
+   if(id!==738)assert.equal(a.Q[id][0],d.short,'Batch 7 short text = fixes-10 short '+id);} // re-edited later (fixes-14: Q738 short text by Eva's note) → checked against question-texts.json
   assert(a.DV[736]&&a.DV[736][1]===0&&a.DV[736][2]===1&&a.DV[736][3]===1,'Q736 (No.149): scene v5 embedded 27.11 — 0 mph, hazard lights'); // No.153 (Q740) embedded 26.11
   assert(a.DV[708][2]===1&&a.DV[708][1]===0,'Q708 (No.120): 0 mph, left signal');}
  // batch 8 (27.11): pictures No.163–187 → old exam questions (map: theory-work/pictures-2026-11-25/meta/map.txt); question texts unchanged, short text = full text
@@ -463,6 +463,8 @@ assert(script.includes("${VER()}</p>`;window.scrollTo(0,0)}")&&(script.match(/\$
  assert(a.DV[566][4]==='q566r'&&a.DV[776][4]==='q776r'&&a.DV[761][4]==='q761r'&&a.DV[792][4]==='q792r','V65 own rear views');
  assert(a.DV[763][6].low&&a.DV[760][6].low&&a.DV[776][1]===0&&!a.DV[776][2]&&!a.DV[776][3],'V65 low beam on Q763/Q760; Q776 stopped without hazards (the key would show)');
  assert(a.DV[692][0]==='q692','V65 Q692 own scene file');
+ {const J=JSON.parse(fs.readFileSync(path.join(__dirname,'../editorial/img/driver-view/question-texts.json'),'utf8')).texts,DVT=JSON.parse(html.match(/const DVT=(\{[^}]*\});/)[1]);
+  for(const id of B65)assert(DVT[id]===a.Q[id][0]&&J[id]&&J[id].short===a.Q[id][0]&&J[id].full===a.Q[id][0]&&/^Картинка №\d+ /.test(J[id].picture),'V65 first picture: question text unchanged, texts entry '+id);}
  assert.deepEqual([...a.GT.map(g=>g.n)],['Формы и цвета','Регулирующие знаки (Regulatory)','Предупреждающие знаки (Warning)','Указатели и услуги (Guide)','Дорожные работы и переезды',...a.RT.slice(0,23).map(t=>t.n),'Дополнительные знаки (не из учебника)','Исправность машины'],'GT topics and indexes unchanged (progress th/d keys)');
  assert.equal(a.GT.length,30);assert(!a.GT.some(g=>/картинк/i.test(g.n)),'Photo section is not a GT topic');
  const saved={qv:JSON.stringify(a.QV),th:'[0,5,29]',d:'[1,6]',r:JSON.stringify({[P[0]]:1,[P[1]]:0,[P[2]]:1}),w:JSON.stringify([P[1]])},Lo=load(saved),b=Lo.a,n=P.length;
