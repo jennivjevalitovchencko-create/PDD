@@ -19,3 +19,5 @@ Added 2026-11-29j (situation picture No.297; same source, "Public domain" via th
 Added 2026-12-05 (pictures No.196, 304; same source, both "Public domain" via the Commons API): MUTCD_R10-11a (NO TURN ON RED, three lines), MUTCD_R7-8 (RESERVED PARKING
 with the wheelchair symbol and a double arrow); MUTCD_R10-11a-tall — the same sign with empty rows added in the margins and between the lines (letters not scaled),
 proportion 0.627, to fit the taller drawn sign of scene No.196 (as MUTCD_R1-3P-2to1).
+Added 2026-12-06 (picture No.256, Q805; same source, "Public domain" via the Commons API, 960-px thumbnail): MUTCD_W13-2 (EXIT 25 MPH advisory exit speed) and MUTCD_W13-2-wide —
+the same sign made 1.2:1 by repeating text-free columns of the yellow field inside the border on both sides (letters not stretched), to match the wide drawn sign at the gore of scene No.256.
