@@ -1,0 +1,344 @@
+[
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 2,
+  "key": "D268",
+  "pic": 268,
+  "short": "Что верно?",
+  "q": "Вы хотите встать у бордюра перед первой машиной. Размеченных мест здесь нет. Что верно?",
+  "o": [
+   "Правые колёса должны стоять не дальше 12 дюймов (30 см) от бордюра",
+   "До зебры достаточно 10 футов (3 м), как до гидранта: переход останется свободным",
+   "До зебры нужно оставить не меньше 30 футов (9 м)",
+   "Размеченных мест нет, поэтому вставать у этого бордюра нельзя"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "До размеченного перехода нужно оставить не меньше 30 футов, если нет размеченного места или расширения тротуара (CGS §14-251(b)(1)). Правые колёса должны стоять не дальше 12 дюймов от бордюра, а 10 футов — это расстояние до гидранта (§14-251(a)). Учебник (стр. 37) запрещает парковаться на самом переходе, но расстояния до него не называет.",
+  "src": "стр. 37: «No-Parking Zones … Do not park: In an intersection. On a crosswalk or sidewalk. Within 25 feet of a stop sign. Within 10 feet of a fire hydrant. More than one foot from the curb.»; CGS §14-251(b)(1): «No vehicle shall be permitted to remain parked within thirty feet of an intersection or an approach to a marked crosswalk, unless (A) … curb extension … twenty feet …, or (B) there is an available marked parking space.»; §14-251(a): «within a distance of twelve inches from the curb»",
+  "doubt": "30 футов: Supplement 2026 §14-251(b)(1), P.A. 25-65, с 01.07.2025. Ближайшие: Q622 (число), Q70, Q290, Q292 — противоречий нет.",
+  "en": {
+   "q": "You want to park at the curb in front of the first car. There are no marked spaces here. Which are correct?",
+   "o": [
+    "Your right wheels must be within 12 inches of the curb",
+    "10 feet from the crosswalk is enough, as with a hydrant: the crosswalk stays clear",
+    "You must leave at least 30 feet before the crosswalk",
+    "There are no marked spaces, so you may not park at this curb"
+   ]
+  },
+  "speed": 10,
+  "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 13,
+  "key": "D286",
+  "pic": 286,
+  "short": "Что верно?",
+  "q": "Навстречу едет машина. Что верно?",
+  "o": [
+   "Это велополоса: машинам по ней ехать нельзя, нужно держаться левее",
+   "Обгонять сейчас нельзя: сначала нужно пропустить встречную машину",
+   "Когда встречная проедет, обгонять всё равно нельзя: здесь двойная сплошная",
+   "Велосипедист может ехать и посередине полосы"
+  ],
+  "m": [
+   1,
+   3
+  ],
+  "e": "Велосипед и две стрелки над ним (sharrow) означают, что полоса общая для машин и велосипедов. Если полоса слишком узкая, чтобы ехать рядом, велосипедист не обязан держаться правого края (CGS §14-286b(a)(3)). Обгоняют его с запасом не меньше 3 футов и только когда встречная сторона свободна (§14-232); через двойную сплошную это тоже разрешено, если безопасно и видно далеко (§14-234(b)). Учебник говорит то же самое (стр. 17, 18, 22 и 44).",
+  "src": "стр. 44: «A bicycle sharrow, two chevrons painted above a bicycle symbol on the road, indicates the lane is shared. Vehicle or bicycle traffic may be in the lane.»; стр. 17: «pass only when you are able to give a minimum of three feet distance between your vehicle and the bicycle»; «There may be a good reason for the bicyclist to be riding in the travel lane»; стр. 18: «State law permits passing of … bicycles … in no passing zones. You may cross over a double yellow line in these instances; however, you must make sure you can see far enough ahead»; стр. 22: «if you are overtaking a bicycle and an oncoming vehicle is approaching, slow down and let the vehicle pass first»; CGS §14-232(a),(b); §14-234(b); §14-286b(a)(3)",
+  "doubt": "Ближайшие: Q612, Q484, Q197, Q501 — другой угол.",
+  "en": {
+   "q": "A car is coming toward you. Which are correct?",
+   "o": [
+    "This is a bike lane: cars may not use it, so keep further left",
+    "You may not pass now: let the oncoming car go by first",
+    "Once the oncoming car has gone by, you still may not pass: there is a double solid line",
+    "The bicyclist may ride in the middle of the lane too"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 3,
+  "key": "D288",
+  "pic": 288,
+  "short": "Что верно?",
+  "q": "Ночь, дорога без фонарей. Ближний свет освещает примерно 130 футов (40 м). Что верно?",
+  "o": [
+   "Бегун заметит свет ваших фар и сам отойдёт, поэтому скорость менять не нужно",
+   "Скорость слишком большая: остановиться в пределах света вы не успеете",
+   "Нужно включить дальний свет",
+   "Бегун у края дороги, а не в полосе, поэтому с ближним светом можно ехать так же быстро"
+  ],
+  "m": [
+   1,
+   2
+  ],
+  "e": "Свет фар должен показывать людей на безопасном расстоянии (CGS §14-96u). Нужно успеть остановиться в пределах света (учебник, стр. 38). При 30 миль/ч на остановку уходит около 200 футов, при 50 — около 400 (стр. 36), а вы едете 45 и видите только 130. Встречных нет, поэтому нужен дальний свет: он светит вдвое дальше и особенно важен там, где у дороги могут быть люди (стр. 38).",
+  "src": "стр. 38: «You must be able to stop within the distance you can see with your headlights.»; «Use your high beams whenever there are no oncoming vehicles. High beams let you see twice as far as low beams. It is important to use high beams on unfamiliar roads, in construction areas, or where there may be people along the side of the road.»; стр. 38: «People cannot see you unless they are looking your way.»; стр. 36: «At 50 mph, it can take you about 400 feet … At 30 mph, it can take about 200 feet to stop.»; CGS §14-96u",
+  "doubt": "130 футов — в вопросе, на картинке не измерить. Ближайшие: Q444, Q452, Q74 — другой угол.",
+  "en": {
+   "q": "Night, a road with no street lights. Your low beams light up about 130 feet. Which are correct?",
+   "o": [
+    "The runner will notice your headlights and step aside, so you need not change speed",
+    "You are going too fast: you could not stop within the distance you can see",
+    "You should turn on your high beams",
+    "The runner is at the edge, not in the lane, so you can keep this speed on low beams"
+   ]
+  },
+  "speed": 45,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 6,
+  "key": "D291",
+  "pic": 291,
+  "short": "Что верно?",
+  "q": "Вы едете по средней полосе. Что верно?",
+  "o": [
+   "Красный X лишь предупреждает: пока полоса свободна, по ней можно ехать",
+   "Перестраиваться нужно, только когда X станет жёлтым",
+   "Нужно перестроиться под зелёную стрелку, как только это безопасно",
+   "По вашей полосе сейчас могут ехать навстречу"
+  ],
+  "m": [
+   2,
+   3
+  ],
+  "e": "Красный X запрещает ехать по полосе под ним, зелёная стрелка разрешает. Это реверсивная полоса: в разное время по ней едут в разные стороны, и сейчас она отдана встречным. Перестройтесь вправо, как только это безопасно. Постоянный жёлтый X предупреждает, что полоса меняет направление и её пора освободить, а под красным ждать его нельзя. Подробнее: учебник, стр. 44.",
+  "src": "стр. 44, «Reversible Lanes»: «Some travel lanes are designed to carry traffic in one direction at certain times and in the opposite direction at other times. … Special lights are often used. A green arrow means you can use the lane beneath it; a red 'X' means you cannot. A flashing yellow 'X' means the lane is only for turning. A steady yellow 'X' means that the use of the lane is changing and you should move out of it as soon as it is safe to do so.»",
+  "doubt": "ЖДЁТ КАРТИНКУ 291 v3 (v2 не годится: встречные едут между двумя полосами с зелёной стрелкой для нас, слева жёлтая краевая). Ближайший: Q594 — про значения сигналов.",
+  "en": {
+   "q": "You are in the middle lane. Which are correct?",
+   "o": [
+    "The red X is only a warning: you may use the lane while it is clear",
+    "You only need to change lanes once the X turns yellow",
+    "Move under the green arrow as soon as it is safe",
+    "Oncoming traffic may be using your lane now"
+   ]
+  },
+  "speed": 40,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 21,
+  "key": "D292",
+  "pic": 292,
+  "short": "Как поступить?",
+  "q": "Впереди везут широкий груз, за ним едет машина сопровождения. Как вы поступите?",
+  "o": [
+   "Обгоню сразу, если встречных не видно: медленные машины можно обгонять и через двойную сплошную",
+   "Буду держать большую дистанцию",
+   "Не буду обгонять, пока груз загораживает дорогу впереди",
+   "Поеду вплотную за машиной сопровождения: её водитель предупредит об опасности"
+  ],
+  "m": [
+   1,
+   2
+  ],
+  "e": "Медленную машину можно обогнать через двойную сплошную, только если это безопасно и дорогу видно достаточно далеко (CGS §14-234(b)), а встречная сторона свободна (§14-232(b)). Здесь груз закрывает дорогу. Если держаться дальше, впереди видно больше. Учебник говорит то же самое (стр. 18 и 21).",
+  "src": "стр. 21: «Following Drivers Who Cannot See You. The drivers of trucks, buses, vans … Large vehicles also block your view of the road ahead. Falling back allows you more room to see ahead.»; стр. 18: «State law permits passing of slow moving traffic … You may cross over a double yellow line in these instances; however, you must make sure you can see far enough ahead to enable you to safely pass before attempting this passing maneuver.»; CGS §14-232(b); §14-234(b)",
+  "doubt": "Отдельных правил о сопровождении в учебнике нет — вопрос на обзор и дистанцию. Ближайшие: Q96, Q211, Q501, Q528.",
+  "en": {
+   "q": "A wide load is being moved ahead, with an escort car behind it. What will you do?",
+   "o": [
+    "Pass right away if no oncoming traffic is visible: slow vehicles may be passed even across a double solid line",
+    "Keep a longer following distance",
+    "Not pass while the load blocks the view of the road ahead",
+    "Drive right behind the escort car: its driver will warn of danger"
+   ]
+  },
+  "speed": 25,
+  "signal": "-"
+ },
+ {
+  "action": "wait",
+  "type": "multi",
+  "exam": false,
+  "topic": 3,
+  "key": "D293",
+  "pic": 293,
+  "short": "Что верно?",
+  "q": "Сумерки, навстречу приближается один огонь. Что верно?",
+  "o": [
+   "Это может быть мотоцикл или машина с одной погасшей фарой",
+   "Фара одна, значит, до неё ещё далеко и скорость можно не менять",
+   "Расстояние и скорость оценить трудно: лучше ехать медленнее",
+   "Нужно включить дальний свет и не выключать, пока не станет видно, кто едет"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Одна фара бывает у мотоцикла (CGS §14-96b(b)). У машины должны гореть две (§14-96y(a)), но одна могла погаснуть. По одному огню трудно понять, далеко ли он и быстро ли едет, поэтому лучше сбавить скорость. Ближе 500 футов нельзя слепить встречного водителя (§14-96u(1)). Учебник советует выключать дальний примерно за квартал (стр. 38) и напоминает, что мотоциклиста он слепит особенно опасно (стр. 18).",
+  "src": "стр. 5: «Judging Distances and Speeds. Even if you can see clearly, you still may not be able to judge distances or speeds very well.»; стр. 18: «Motorcycles have a much smaller profile than motor vehicles, which can make it more difficult to judge the speed and distance as they approach.»; CGS §14-96u(1): «Whenever a driver of a vehicle approaches an oncoming vehicle within five hundred feet, such driver shall use a distribution of light ... so aimed that the glaring rays are not projected into the eyes of the oncoming driver.»; стр. 18: «Always dim your headlights when approaching a motorcycle.»; стр. 38: «Dim your high beams whenever you come within about a one-block distance of an oncoming vehicle.»; CGS §14-96b(b); §14-96y(a)",
+  "doubt": "Ближайшие: Q604, Q211, Q687 — не повтор.",
+  "en": {
+   "q": "Dusk: a single light is approaching. Which are correct?",
+   "o": [
+    "It could be a motorcycle, or a car with one headlight out",
+    "There is only one light, so it is still far away and you can keep your speed",
+    "Distance and speed are hard to judge: it is better to slow down",
+    "Turn on your high beams and keep them on until you can see what is coming"
+   ]
+  },
+  "speed": 45,
+  "signal": "-",
+  "why": "ждёт исправленной картинки (Ева 07.12: «Ждать исправления картинок»)"
+ },
+ {
+  "action": "wait",
+  "type": "single",
+  "exam": true,
+  "topic": 5,
+  "key": "D294",
+  "pic": 294,
+  "short": "Где остановиться?",
+  "q": "Вам горит красный. Где нужно остановиться?",
+  "o": [
+   "Перед зеброй, не заезжая на белые полосы",
+   "У светофора: пешеходов нет, поэтому зебру можно проехать",
+   "На зебре, если на ней никого нет",
+   "В любом месте до перекрёстка: стоп-линии здесь нет"
+  ],
+  "m": [
+   0
+  ],
+  "e": "На красный нужно остановиться до перехода на ближней стороне перекрёстка, даже если на нём никого нет (CGS §14-299(b)(3)). Если перехода нет, останавливаются перед перекрёстком. Учебник (стр. 44) говорит только о стоп-линии: если она есть, останавливаются перед ней.",
+  "src": "CGS §14-299(b)(3): «Vehicular traffic facing a steady red signal alone shall stop before entering the crosswalk on the near side of the intersection or, if none, then before entering the intersection and remain standing until the next indication is shown»; стр. 44: «When required to stop because of a sign or signal, you must stop before your vehicle reaches the stop line. Crosswalks define the area where pedestrians may cross the roadway.»; стр. 46: «You must come to a complete stop at the sign, stop line, pedestrian crosswalk or curb.»",
+  "doubt": "ЖДЁТ КАРТИНКУ 294 v3 (v2: ближняя осевая смещена влево и не приходит в дальнюю). Ближайшие: Q596 (общие правила), Q91 (стоп-линия у Stop).",
+  "en": {
+   "q": "Your light is red. Where must you stop?",
+   "o": [
+    "Before the crosswalk, without driving onto the white bars",
+    "At the traffic light: there are no pedestrians, so you may drive over the crosswalk",
+    "On the crosswalk if no one is on it",
+    "Anywhere before the intersection: there is no stop line here"
+   ]
+  },
+  "speed": 20,
+  "signal": "-",
+  "why": "ждёт исправленной картинки (Ева 07.12: «Ждать исправления картинок»)"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 7,
+  "key": "D295",
+  "pic": 295,
+  "short": "Что верно?",
+  "q": "В вашей полосе едет скорая с мигалками и сиреной, до неё около 50 футов (15 м). Что верно?",
+  "o": [
+   "Нужно отстать: за ней нельзя ехать ближе 100 футов",
+   "Закон требует держаться не ближе 500 футов за любой скорой с мигалками",
+   "Можно ехать за ней на том же расстоянии: она освобождает путь, и вы проедете быстрее",
+   "Водители справа поступили верно: прижались и остановились"
+  ],
+  "m": [
+   0,
+   3
+  ],
+  "e": "За скорой с мигалками или сиреной нельзя ехать ближе 100 футов (CGS §14-283(f)), а до неё всего 50. 500 футов — это дистанция до пожарной машины, которая едет на вызов (§14-296b(a)). Когда приближается скорая с мигалками и сиреной, нужно прижаться к правому краю и остановиться (§14-283(e)). Учебник пишет, что достаточно сирены или мигалок (стр. 16), а про дистанцию говорит только, что скорым нужно больше места (стр. 21).",
+  "src": "стр. 21: «Following Emergency Vehicles. Police vehicles, ambulances, and fire trucks need more room to operate.»; стр. 16: «You must yield the right-of-way to police vehicles, fire engines, ambulances or other emergency vehicles using sirens, air horns or red or blue flashing lights. When you see or hear an emergency vehicle approaching from any direction you must pull over to the right edge of the road, or as near to the right as possible, and stop your vehicle.»; CGS §14-296b(a): «No driver of a vehicle other than one on official business relating to the emergency shall follow any fire apparatus traveling in response to a fire alarm closer than five hundred feet»; CGS §14-283(f): «following an ambulance that is using flashing lights or a siren, shall not follow such ambulance more closely than one hundred feet»; §14-283(e)",
+  "doubt": "ЖДЁТ КАРТИНКУ 295 v3 (красноватый асфальт справа похож на выделенную полосу). 100 футов проверено по тексту закона и по второму источнику. Черновик ошибочно писал, что числа для скорой нет.",
+  "en": {
+   "q": "An ambulance with flashing lights and siren is in your lane, about 50 feet ahead. Which are correct?",
+   "o": [
+    "Drop back: you may not follow it closer than 100 feet",
+    "The law requires at least 500 feet behind any ambulance with flashing lights",
+    "You may follow at this distance: it clears the way and you will get through faster",
+    "The drivers on the right did the right thing: they pulled over and stopped"
+   ]
+  },
+  "speed": 20,
+  "signal": "-"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 8,
+  "key": "D296",
+  "pic": 296,
+  "short": "Что верно?",
+  "q": "Вы поворачиваете направо. Знаков и стрелок нет. Что верно?",
+  "o": [
+   "Нужно въехать в ближнюю к вам, правую полосу",
+   "Можно въехать в любую полосу, если обе свободны",
+   "Лучше въехать в левую полосу, а вправо перестроиться потом",
+   "Во время поворота нельзя пересекать прерывистую линию"
+  ],
+  "m": [
+   0,
+   3
+  ],
+  "e": "Направо поворачивают как можно ближе к правому бордюру (CGS §14-241(a)), то есть в ближнюю полосу. Линии между полосами во время поворота не пересекают. Перестроиться можно после поворота, когда это безопасно. Учебник говорит то же самое (стр. 23).",
+  "src": "стр. 23: «Where there are no signs or lane markings to control turning, you should turn from the lane that is closest to the direction you want to go and turn into the lane closest to the one you came from. This way, you will cross the fewest lanes of traffic. When making turns, go from one lane to the other as directly as possible without crossing lane lines or interfering with traffic. Once you have completed your turn and once it is safe to do so, you can change to another lane if you need to.»; CGS §14-242(a): «No person shall turn a vehicle at an intersection unless the vehicle is in a proper position on the highway as required by section 14-241»; CGS §14-241(a): «Both the approach for a right turn and a right turn shall be made as close as practicable to the right-hand curb or edge of the highway.»",
+  "doubt": "Число полос видно только на картинке. Q678 — текстовый, про то же правило. Картинка проверена: пунктир слева от нас, мы входим в правую полосу.",
+  "en": {
+   "q": "You are turning right. There are no signs or arrows. Which are correct?",
+   "o": [
+    "Turn into the lane nearest to you, the right lane",
+    "You may turn into either lane if both are clear",
+    "It is better to turn into the left lane and move right later",
+    "Do not cross the broken line during the turn"
+   ]
+  },
+  "speed": 12,
+  "signal": "R"
+ },
+ {
+  "action": "wait",
+  "type": "multi",
+  "exam": false,
+  "topic": 16,
+  "key": "D297",
+  "pic": 297,
+  "short": "Как поступить?",
+  "q": "Пешеход сошёл с островка. Как вы поступите?",
+  "o": [
+   "Сбавлю скорость и уступлю, а если нужно, остановлюсь",
+   "Проеду первым: он только что сошёл с островка, я успею",
+   "Буду подъезжать к зебре, готовясь остановиться: о ней предупреждает и знак",
+   "Уступлю, только если он поднимет руку или посмотрит на меня: иначе первыми едут машины"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "На переходе без светофора водитель обязан уступить пешеходу на любой его части: сбавить скорость, а если нужно, остановиться (CGS §14-300(c)). Поднимать руку пешеходу, который уже на переходе, не нужно. Жёлтый ромб с пешеходом предупреждает о переходе, а стрелка под ним показывает, где он. Учебник говорит то же самое (стр. 16 и 49).",
+  "src": "стр. 16: «Drivers must slow or stop your vehicle and grant the right-of-way for a pedestrian crossing at a crosswalk (marked or unmarked) when the pedestrian is within any portion of the crosswalk.»; стр. 46: «Diamond: Warning. These signs warn you of special conditions or hazards ahead. Drive with caution and be ready to slow down or stop.»; CGS §14-300(b): «A pedestrian started or starting across the highway or on any such crosswalk shall have the right-of-way over all vehicles, including those making turns, until such pedestrian has reached the opposite curb or safety zone.»; стр. 49: «Watch for people crossing your path. Be prepared to slow down and stop. Signs may have a separate downward-pointing arrow plaque, which indicates the actual location of the crosswalk.»; CGS §14-300(c)(1)",
+  "doubt": "Сцена: signs65/297-scene.png (MUTCD W11-2 + W16-7PR). Близких нет (Q818, Q824 — другое).",
+  "en": {
+   "q": "A pedestrian has stepped off the island. What will you do?",
+   "o": [
+    "Slow down and yield, stopping if necessary",
+    "Go first: the pedestrian has only just left the island, so there is time",
+    "Approach the crosswalk ready to stop: the sign warns of it too",
+    "Yield only if the pedestrian raises a hand or looks at me: otherwise cars go first"
+   ]
+  },
+  "speed": 20,
+  "signal": "-",
+  "why": "ждёт исправленной картинки (Ева 07.12: «Ждать исправления картинок»)"
+ }
+]
