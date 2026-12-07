@@ -1,6 +1,6 @@
 [
  {
-  "action": "new",
+  "action": "wait",
   "type": "multi",
   "exam": false,
   "topic": 2,
@@ -31,7 +31,8 @@
    ]
   },
   "speed": 10,
-  "signal": "R"
+  "signal": "R",
+  "why": "ждёт ретуши: на картинке под машинами размечены места, а в вопросе «Размеченных мест здесь нет» (checker 07.12); снят с «Версии 66»"
  },
  {
   "action": "new",
@@ -40,7 +41,7 @@
   "topic": 13,
   "key": "D286",
   "pic": 286,
-  "short": "Что верно?",
+  "short": "Навстречу едет машина. Что верно?",
   "q": "Навстречу едет машина. Что верно?",
   "o": [
    "Это велополоса: машинам по ней ехать нельзя, нужно держаться левее",
@@ -74,7 +75,7 @@
   "topic": 3,
   "key": "D288",
   "pic": 288,
-  "short": "Что верно?",
+  "short": "Ночь, дорога без фонарей. Ближний свет освещает примерно 130 футов (40 м). Что верно?",
   "q": "Ночь, дорога без фонарей. Ближний свет освещает примерно 130 футов (40 м). Что верно?",
   "o": [
    "Бегун заметит свет ваших фар и сам отойдёт, поэтому скорость менять не нужно",
@@ -108,7 +109,7 @@
   "topic": 6,
   "key": "D291",
   "pic": 291,
-  "short": "Что верно?",
+  "short": "Вы едете по средней полосе. Что верно?",
   "q": "Вы едете по средней полосе. Что верно?",
   "o": [
    "Красный X лишь предупреждает: пока полоса свободна, по ней можно ехать",
@@ -122,7 +123,7 @@
   ],
   "e": "Красный X запрещает ехать по полосе под ним, зелёная стрелка разрешает. Это реверсивная полоса: в разное время по ней едут в разные стороны, и сейчас она отдана встречным. Перестройтесь вправо, как только это безопасно. Постоянный жёлтый X предупреждает, что полоса меняет направление и её пора освободить, а под красным ждать его нельзя. Подробнее: учебник, стр. 44.",
   "src": "стр. 44, «Reversible Lanes»: «Some travel lanes are designed to carry traffic in one direction at certain times and in the opposite direction at other times. … Special lights are often used. A green arrow means you can use the lane beneath it; a red 'X' means you cannot. A flashing yellow 'X' means the lane is only for turning. A steady yellow 'X' means that the use of the lane is changing and you should move out of it as soon as it is safe to do so.»",
-  "doubt": "ЖДЁТ КАРТИНКУ 291 v3 (v2 не годится: встречные едут между двумя полосами с зелёной стрелкой для нас, слева жёлтая краевая). Ближайший: Q594 — про значения сигналов.",
+  "doubt": "Ближайший: Q594 — про значения сигналов. Картинка: 291 v3 (принята 29.11k).",
   "en": {
    "q": "You are in the middle lane. Which are correct?",
    "o": [
@@ -142,7 +143,7 @@
   "topic": 21,
   "key": "D292",
   "pic": 292,
-  "short": "Как поступить?",
+  "short": "Впереди везут широкий груз, за ним едет машина сопровождения. Как вы поступите?",
   "q": "Впереди везут широкий груз, за ним едет машина сопровождения. Как вы поступите?",
   "o": [
    "Обгоню сразу, если встречных не видно: медленные машины можно обгонять и через двойную сплошную",
@@ -245,7 +246,7 @@
   "topic": 7,
   "key": "D295",
   "pic": 295,
-  "short": "Что верно?",
+  "short": "В вашей полосе едет скорая с мигалками и сиреной, до неё около 50 футов (15 м). Что верно?",
   "q": "В вашей полосе едет скорая с мигалками и сиреной, до неё около 50 футов (15 м). Что верно?",
   "o": [
    "Нужно отстать: за ней нельзя ехать ближе 100 футов",
@@ -259,7 +260,7 @@
   ],
   "e": "За скорой с мигалками или сиреной нельзя ехать ближе 100 футов (CGS §14-283(f)), а до неё всего 50. 500 футов — это дистанция до пожарной машины, которая едет на вызов (§14-296b(a)). Когда приближается скорая с мигалками и сиреной, нужно прижаться к правому краю и остановиться (§14-283(e)). Учебник пишет, что достаточно сирены или мигалок (стр. 16), а про дистанцию говорит только, что скорым нужно больше места (стр. 21).",
   "src": "стр. 21: «Following Emergency Vehicles. Police vehicles, ambulances, and fire trucks need more room to operate.»; стр. 16: «You must yield the right-of-way to police vehicles, fire engines, ambulances or other emergency vehicles using sirens, air horns or red or blue flashing lights. When you see or hear an emergency vehicle approaching from any direction you must pull over to the right edge of the road, or as near to the right as possible, and stop your vehicle.»; CGS §14-296b(a): «No driver of a vehicle other than one on official business relating to the emergency shall follow any fire apparatus traveling in response to a fire alarm closer than five hundred feet»; CGS §14-283(f): «following an ambulance that is using flashing lights or a siren, shall not follow such ambulance more closely than one hundred feet»; §14-283(e)",
-  "doubt": "ЖДЁТ КАРТИНКУ 295 v3 (красноватый асфальт справа похож на выделенную полосу). 100 футов проверено по тексту закона и по второму источнику. Черновик ошибочно писал, что числа для скорой нет.",
+  "doubt": "100 футов проверено по тексту закона и по второму источнику. Черновик ошибочно писал, что числа для скорой нет. Картинка: 295 v3 с ретушью осевой 06.12b (v4).",
   "en": {
    "q": "An ambulance with flashing lights and siren is in your lane, about 50 feet ahead. Which are correct?",
    "o": [
@@ -279,7 +280,7 @@
   "topic": 8,
   "key": "D296",
   "pic": 296,
-  "short": "Что верно?",
+  "short": "Вы поворачиваете направо. Знаков и стрелок нет. Что верно?",
   "q": "Вы поворачиваете направо. Знаков и стрелок нет. Что верно?",
   "o": [
    "Нужно въехать в ближнюю к вам, правую полосу",
