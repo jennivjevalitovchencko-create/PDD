@@ -3,7 +3,7 @@
 // Run from the repo root: node editorial/rules/build-new-15.cjs
 // Appended after the new-14 block (PDD-NEW-14-END), so they get the next free ids: Q834.. in file order (action 'new' only;
 // 'wait' entries D293, D294, D297 wait for corrected pictures; D268 waited for a retouch and was moved to the end before its release → Q840 in «Версия 67»). Never reorder or delete entries after a release — append only.
-// Types: single, multi. exam:false -> xt=1. The short text (DVT) and the pictures (DV, QV) are added by Projects/PDD/theory-work/situations-2026-11-29/tools/embed66.cjs (outside this repo).
+// Types: single, multi. exam:false -> xt=1. The short text (DVT) and the pictures (DV, QV) are added by Projects/PDD/theory-work/situations-2026-11-29/tools/embed66.cjs (Q834–Q839) and embed67.cjs (Q840) (outside this repo).
 const fs=require('node:fs'),path=require('node:path');
 const root=path.join(__dirname,'../..'),file=path.join(root,'index.html');
 const all=JSON.parse(fs.readFileSync(path.join(__dirname,'new-15.json'),'utf8'));
