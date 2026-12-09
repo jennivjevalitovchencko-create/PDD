@@ -4,7 +4,7 @@
 // Sources: app/*.jpg (compressed scenes, mirror views, dashboard) + DV and dvf() in index.html.
 // Output: img/dv/q<id>.jpg (1600 px wide, JPEG 4:4:4), the DVP map in index.html (path + ?v=<frame hash>)
 // and the precache list + cache name in sw.js. A frame is re-rendered only when its SVG changed (or --force).
-// frames-sha.json (next to this script, not deployed; 2026-12-09, checker LOW 08.12): for every frame the ?v= of its SVG and the sha256 of the JPG
+// frames-sha.json (next to this script; 2026-12-09, checker LOW 08.12): for every frame the ?v= of its SVG and the sha256 of the JPG
 // written for it — tests/integrity.cjs checks that every img/dv/q<id>.jpg is the file rendered for the current SVG (not a stale one).
 // Needs a Chromium browser (headless screenshot of the same SVG the app drew before) and ffmpeg/ffprobe on PATH:
 // Windows PC — Microsoft Edge; Linux server (eva-server, since 2026-11-18) — google-chrome; override with EDGE=<path>.
@@ -69,9 +69,11 @@ if(require.main===module){
  for(const id of Object.keys(svg)){
   const f=path.join(outDir,`q${id}.jpg`);
   if(!force&&old[id]===url[id]&&fs.existsSync(f)){console.log('unchanged Q'+id);
-   // first run of the list: take the existing file (sites verified byte for byte 08.12); later a mismatch means a stale or changed file → re-render
-   const h=fileSha(f);if(!shaList[id])shaList[id]={v:url[id],jpg:h};if(shaList[id].v===url[id]&&shaList[id].jpg===h)continue;
-   console.log('  but its JPG does not match frames-sha.json — re-rendering')}
+   // the list was started 09.12 from the files verified byte for byte against the site 08.12; a missing entry or a mismatch now means a stale
+   // or changed file → re-render. The ?v= stays the same (it follows the SVG), so a stale file that already reached the site would stay cached
+   // on installed phones — the test (tests/integrity.cjs) stops such a release before it happens.
+   const h=fileSha(f);if(shaList[id]&&shaList[id].v===url[id]&&shaList[id].jpg===h)continue;
+   console.log('  but its JPG is not in frames-sha.json or does not match it — re-rendering')}
   const {W,H}=render(id,svg[id],f),d=jpegSize(fs.readFileSync(f));shaList[id]={v:url[id],jpg:fileSha(f)};
   if(d.w!==W||d.h!==H)throw new Error('Q'+id+': JPEG size '+d.w+'x'+d.h);
   console.log(`rendered Q${id} -> img/dv/q${id}.jpg ${W}x${H} ${(fs.statSync(f).size/1024).toFixed(0)} KB`);
