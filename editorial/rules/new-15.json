@@ -136,75 +136,6 @@
   "signal": "-"
  },
  {
-  "action": "wait",
-  "type": "multi",
-  "exam": false,
-  "topic": 3,
-  "key": "D293",
-  "pic": 293,
-  "short": "Что верно?",
-  "q": "Сумерки, навстречу приближается один огонь. Что верно?",
-  "o": [
-   "Это может быть мотоцикл или машина с одной погасшей фарой",
-   "Фара одна, значит, до неё ещё далеко и скорость можно не менять",
-   "Расстояние и скорость оценить трудно: лучше ехать медленнее",
-   "Нужно включить дальний свет и не выключать, пока не станет видно, кто едет"
-  ],
-  "m": [
-   0,
-   2
-  ],
-  "e": "Одна фара бывает у мотоцикла (CGS §14-96b(b)). У машины должны гореть две (§14-96y(a)), но одна могла погаснуть. По одному огню трудно понять, далеко ли он и быстро ли едет, поэтому лучше сбавить скорость. Ближе 500 футов нельзя слепить встречного водителя (§14-96u(1)). Учебник советует выключать дальний примерно за квартал (стр. 38) и напоминает, что мотоциклиста он слепит особенно опасно (стр. 18).",
-  "src": "стр. 5: «Judging Distances and Speeds. Even if you can see clearly, you still may not be able to judge distances or speeds very well.»; стр. 18: «Motorcycles have a much smaller profile than motor vehicles, which can make it more difficult to judge the speed and distance as they approach.»; CGS §14-96u(1): «Whenever a driver of a vehicle approaches an oncoming vehicle within five hundred feet, such driver shall use a distribution of light ... so aimed that the glaring rays are not projected into the eyes of the oncoming driver.»; стр. 18: «Always dim your headlights when approaching a motorcycle.»; стр. 38: «Dim your high beams whenever you come within about a one-block distance of an oncoming vehicle.»; CGS §14-96b(b); §14-96y(a)",
-  "doubt": "Ближайшие: Q604, Q211, Q687 — не повтор.",
-  "en": {
-   "q": "Dusk: a single light is approaching. Which are correct?",
-   "o": [
-    "It could be a motorcycle, or a car with one headlight out",
-    "There is only one light, so it is still far away and you can keep your speed",
-    "Distance and speed are hard to judge: it is better to slow down",
-    "Turn on your high beams and keep them on until you can see what is coming"
-   ]
-  },
-  "speed": 45,
-  "signal": "-",
-  "why": "ждёт исправленной картинки (Ева 07.12: «Ждать исправления картинок»)"
- },
- {
-  "action": "wait",
-  "type": "single",
-  "exam": true,
-  "topic": 5,
-  "key": "D294",
-  "pic": 294,
-  "short": "Где остановиться?",
-  "q": "Вам горит красный. Где нужно остановиться?",
-  "o": [
-   "Перед зеброй, не заезжая на белые полосы",
-   "У светофора: пешеходов нет, поэтому зебру можно проехать",
-   "На зебре, если на ней никого нет",
-   "В любом месте до перекрёстка: стоп-линии здесь нет"
-  ],
-  "m": [
-   0
-  ],
-  "e": "На красный нужно остановиться до перехода на ближней стороне перекрёстка, даже если на нём никого нет (CGS §14-299(b)(3)). Если перехода нет, останавливаются перед перекрёстком. Учебник (стр. 44) говорит только о стоп-линии: если она есть, останавливаются перед ней.",
-  "src": "CGS §14-299(b)(3): «Vehicular traffic facing a steady red signal alone shall stop before entering the crosswalk on the near side of the intersection or, if none, then before entering the intersection and remain standing until the next indication is shown»; стр. 44: «When required to stop because of a sign or signal, you must stop before your vehicle reaches the stop line. Crosswalks define the area where pedestrians may cross the roadway.»; стр. 46: «You must come to a complete stop at the sign, stop line, pedestrian crosswalk or curb.»",
-  "doubt": "ЖДЁТ КАРТИНКУ 294 v3 (v2: ближняя осевая смещена влево и не приходит в дальнюю). Ближайшие: Q596 (общие правила), Q91 (стоп-линия у Stop).",
-  "en": {
-   "q": "Your light is red. Where must you stop?",
-   "o": [
-    "Before the crosswalk, without driving onto the white bars",
-    "At the traffic light: there are no pedestrians, so you may drive over the crosswalk",
-    "On the crosswalk if no one is on it",
-    "Anywhere before the intersection: there is no stop line here"
-   ]
-  },
-  "speed": 20,
-  "signal": "-",
-  "why": "ждёт исправленной картинки (Ева 07.12: «Ждать исправления картинок»)"
- },
- {
   "action": "new",
   "type": "multi",
   "exam": false,
@@ -340,5 +271,74 @@
   },
   "speed": 10,
   "signal": "R"
+ },
+ {
+  "action": "new",
+  "type": "multi",
+  "exam": false,
+  "topic": 3,
+  "key": "D293",
+  "pic": 293,
+  "short": "Что верно?",
+  "q": "Сумерки, навстречу приближается один огонь. Что верно?",
+  "o": [
+   "Это может быть мотоцикл или машина с одной погасшей фарой",
+   "Фара одна, значит, до неё ещё далеко и скорость можно не менять",
+   "Расстояние и скорость оценить трудно: лучше ехать медленнее",
+   "Нужно включить дальний свет и не выключать, пока не станет видно, кто едет"
+  ],
+  "m": [
+   0,
+   2
+  ],
+  "e": "Одна фара бывает у мотоцикла (CGS §14-96b(b)). У машины должны гореть две (§14-96y(a)), но одна могла погаснуть. По одному огню трудно понять, далеко ли он и быстро ли едет, поэтому лучше сбавить скорость. Ближе 500 футов нельзя слепить встречного водителя (§14-96u(1)). Учебник советует выключать дальний примерно за квартал (стр. 38) и напоминает, что мотоциклиста он слепит особенно опасно (стр. 18).",
+  "src": "стр. 5: «Judging Distances and Speeds. Even if you can see clearly, you still may not be able to judge distances or speeds very well.»; стр. 18: «Motorcycles have a much smaller profile than motor vehicles, which can make it more difficult to judge the speed and distance as they approach.»; CGS §14-96u(1): «Whenever a driver of a vehicle approaches an oncoming vehicle within five hundred feet, such driver shall use a distribution of light ... so aimed that the glaring rays are not projected into the eyes of the oncoming driver.»; стр. 18: «Always dim your headlights when approaching a motorcycle.»; стр. 38: «Dim your high beams whenever you come within about a one-block distance of an oncoming vehicle.»; CGS §14-96b(b); §14-96y(a)",
+  "doubt": "Ближайшие: Q604, Q211, Q687 — не повтор.",
+  "en": {
+   "q": "Dusk: a single light is approaching. Which are correct?",
+   "o": [
+    "It could be a motorcycle, or a car with one headlight out",
+    "There is only one light, so it is still far away and you can keep your speed",
+    "Distance and speed are hard to judge: it is better to slow down",
+    "Turn on your high beams and keep them on until you can see what is coming"
+   ]
+  },
+  "speed": 45,
+  "signal": "-",
+  "why": "картинка принята Евой 08.12 без правки («в порядке») → Q841, «Версия 68»"
+ },
+ {
+  "action": "new",
+  "type": "single",
+  "exam": true,
+  "topic": 5,
+  "key": "D294",
+  "pic": 294,
+  "short": "Где остановиться?",
+  "q": "Вам горит красный. Где нужно остановиться?",
+  "o": [
+   "Перед зеброй, не заезжая на белые полосы",
+   "У светофора: пешеходов нет, поэтому зебру можно проехать",
+   "На зебре, если на ней никого нет",
+   "В любом месте до перекрёстка: стоп-линии здесь нет"
+  ],
+  "m": [
+   0
+  ],
+  "e": "На красный нужно остановиться до перехода на ближней стороне перекрёстка, даже если на нём никого нет (CGS §14-299(b)(3)). Если перехода нет, останавливаются перед перекрёстком. Учебник (стр. 44) говорит только о стоп-линии: если она есть, останавливаются перед ней.",
+  "src": "CGS §14-299(b)(3): «Vehicular traffic facing a steady red signal alone shall stop before entering the crosswalk on the near side of the intersection or, if none, then before entering the intersection and remain standing until the next indication is shown»; стр. 44: «When required to stop because of a sign or signal, you must stop before your vehicle reaches the stop line. Crosswalks define the area where pedestrians may cross the roadway.»; стр. 46: «You must come to a complete stop at the sign, stop line, pedestrian crosswalk or curb.»",
+  "doubt": "Картинка 294 (free 08.12) принята Евой 09.12. Ближайшие: Q596 (общие правила), Q91 (стоп-линия у Stop).",
+  "en": {
+   "q": "Your light is red. Where must you stop?",
+   "o": [
+    "Before the crosswalk, without driving onto the white bars",
+    "At the traffic light: there are no pedestrians, so you may drive over the crosswalk",
+    "On the crosswalk if no one is on it",
+    "Anywhere before the intersection: there is no stop line here"
+   ]
+  },
+  "speed": 20,
+  "signal": "-",
+  "why": "картинка — версия бесплатного ChatGPT 08.12 (зебра до бордюров, пандусы), Ева 09.12: «оставляем» → Q842, «Версия 68»"
  }
 ]

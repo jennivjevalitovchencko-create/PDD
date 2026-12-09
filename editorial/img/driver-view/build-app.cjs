@@ -4,10 +4,12 @@
 // Sources: app/*.jpg (compressed scenes, mirror views, dashboard) + DV and dvf() in index.html.
 // Output: img/dv/q<id>.jpg (1600 px wide, JPEG 4:4:4), the DVP map in index.html (path + ?v=<frame hash>)
 // and the precache list + cache name in sw.js. A frame is re-rendered only when its SVG changed (or --force).
+// frames-sha.json (next to this script, not deployed; 2026-12-09, checker LOW 08.12): for every frame the ?v= of its SVG and the sha256 of the JPG
+// written for it — tests/integrity.cjs checks that every img/dv/q<id>.jpg is the file rendered for the current SVG (not a stale one).
 // Needs a Chromium browser (headless screenshot of the same SVG the app drew before) and ffmpeg/ffprobe on PATH:
 // Windows PC — Microsoft Edge; Linux server (eva-server, since 2026-11-18) — google-chrome; override with EDGE=<path>.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),os=require('node:os'),{execFileSync}=require('node:child_process');
-const root=path.join(__dirname,'../../..'),appDir=path.join(__dirname,'app'),outDir=path.join(root,'img/dv');
+const root=path.join(__dirname,'../../..'),appDir=path.join(__dirname,'app'),outDir=path.join(root,'img/dv'),shaFile=path.join(__dirname,'frames-sha.json');
 const EDGE=process.env.EDGE||(process.platform==='win32'?'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe':'google-chrome');
 // The server is an LXC container where Chrome's sandbox cannot start; we only render our own local files, so it runs without it there.
 const NOSANDBOX=process.platform==='linux'?['--no-sandbox']:[];
@@ -63,15 +65,20 @@ if(require.main===module){
  const reP=/const DVP=\{[^}]*\};\/\*DVP\*\//;if(!reP.test(html))throw new Error('DVP marker not found in index.html');
  const old=JSON.parse(html.match(reP)[0].slice(10,-8));
  fs.mkdirSync(outDir,{recursive:true});
+ const fileSha=f=>sha(fs.readFileSync(f)),shaList=fs.existsSync(shaFile)?JSON.parse(fs.readFileSync(shaFile,'utf8')):{};
  for(const id of Object.keys(svg)){
   const f=path.join(outDir,`q${id}.jpg`);
-  if(!force&&old[id]===url[id]&&fs.existsSync(f)){console.log('unchanged Q'+id);continue}
-  const {W,H}=render(id,svg[id],f),d=jpegSize(fs.readFileSync(f));
+  if(!force&&old[id]===url[id]&&fs.existsSync(f)){console.log('unchanged Q'+id);
+   // first run of the list: take the existing file (sites verified byte for byte 08.12); later a mismatch means a stale or changed file → re-render
+   const h=fileSha(f);if(!shaList[id])shaList[id]={v:url[id],jpg:h};if(shaList[id].v===url[id]&&shaList[id].jpg===h)continue;
+   console.log('  but its JPG does not match frames-sha.json — re-rendering')}
+  const {W,H}=render(id,svg[id],f),d=jpegSize(fs.readFileSync(f));shaList[id]={v:url[id],jpg:fileSha(f)};
   if(d.w!==W||d.h!==H)throw new Error('Q'+id+': JPEG size '+d.w+'x'+d.h);
   console.log(`rendered Q${id} -> img/dv/q${id}.jpg ${W}x${H} ${(fs.statSync(f).size/1024).toFixed(0)} KB`);
  }
  const ids=Object.keys(svg),stale=fs.readdirSync(outDir).filter(f=>/^q\d+\.jpg$/.test(f)&&!ids.includes(f.slice(1,-4)));
  if(stale.length)console.log('NOTE: files without a DV entry (not deleted):',stale.join(', '));
+ fs.writeFileSync(shaFile,JSON.stringify(Object.fromEntries(Object.keys(svg).map(id=>[id,shaList[id]])),null,1)+'\n');
  html=html.replace(reP,()=>'const DVP='+JSON.stringify(url)+';/*DVP*/');fs.writeFileSync(file,html);
  const urls=ids.map(id=>url[id]),sw=fs.readFileSync(swFile,'utf8'),reS=/const C='[^']*',P=\[[^\]]*\];\/\*PRE\*\//;
  if(!reS.test(sw))throw new Error('PRE marker not found in sw.js');
